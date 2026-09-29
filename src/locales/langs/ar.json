@@ -1,0 +1,1979 @@
+{
+  "header": {
+    "lang_ar": "ع",
+    "lang_en": "EN",
+    "lang_tooltip_ar": "التبديل إلى اللغة العربية",
+    "lang_tooltip_en": "التبديل إلى اللغة الإنجليزية"
+  },
+  "mainMenu": "القائمة الرئيسية",
+  "navigation": {
+    "dashboard": "لوحة التحكم",
+    "homeDashboard": "الرئيسية / نظرة عامة",
+    "clinics": "العيادات",
+    "clinic_settings": "إعدادات العيادة",
+    "users": "المستخدمون",
+    "groups": "المجموعات",
+    "leads": "العملاء المحتملون",
+    "customers": "العملاء",
+    "appointments": "المواعيد",
+    "prescriptions": "الروشتات الطبية",
+    "medical_records": "السجلات الطبية",
+    "services": "الخدمات",
+    "invoices": "الفواتير",
+    "payments": "المدفوعات",
+    "expenses": "المصروفات",
+    "ads_management": "إدارة الإعلانات",
+    "branches": "الفروع",
+    "doctors": "الأطباء",
+    "patients": "المرضى",
+    "reminders": "التذكيرات والمتابعات",
+    "assignees": "المُعيَّنون",
+    "communication": "التواصل",
+    "content_publish": "نشر المحتوى",
+    "facebook": "فيسبوك",
+    "instagram": "إنستغرام",
+    "todo_list": "قائمة المهام",
+    "campaigns": "الحملات",
+    "emails": "البريد الإلكتروني",
+    "whatsapp": "واتساب",
+    "activities": "الأنشطة",
+    "reports": "التقارير",
+    "ai_call_agent": "وكيل المكالمات الذكي",
+    "leads_scraper": "جامع العملاء المحتملين",
+    "knowledge_bank": "بنك المعرفة",
+    "knowledge_base": "قاعدة المعرفة",
+    "assignee_information": "معلومات المُعيَّن",
+    "offers_list": "قائمة العروض",
+    "accounting": "المحاسبة",
+    "settings": "الإعدادات",
+    "account_settings": "إعدادات الحساب"
+  },
+  "pages": {
+    "home_dashboard_title": "لوحة التحكم: نظرة عامة",
+    "app_title": "لوحة تحكم CRM: الرئيسية",
+    "branch_list_title": "لوحة التحكم: قائمة الفروع",
+    "doctor_list_title": "لوحة التحكم: قائمة الأطباء",
+    "doctor_details_title": "لوحة التحكم: تفاصيل الطبيب",
+    "patient_list_title": "لوحة التحكم: قائمة المرضى",
+    "patient_details_title": "لوحة التحكم: تفاصيل المريض",
+    "appointment_list_title": "لوحة التحكم: قائمة المواعيد",
+    "appointment_details_title": "لوحة التحكم: تفاصيل الموعد",
+    "prescription_list_title": "لوحة التحكم: قائمة الروشتات",
+    "prescription_details_title": "لوحة التحكم: تفاصيل الروشتة",
+    "medical_record_list_title": "لوحة التحكم: قائمة السجلات الطبية",
+    "medical_record_details_title": "لوحة التحكم: تفاصيل السجل الطبي",
+    "service_list_title": "لوحة التحكم: قائمة الخدمات",
+    "service_details_title": "لوحة التحكم: تفاصيل الخدمة",
+    "invoice_list_title": "لوحة التحكم: قائمة الفواتير",
+    "invoice_details_title": "لوحة التحكم: تفاصيل الفاتورة",
+    "payment_list_title": "لوحة التحكم: قائمة المدفوعات",
+    "payment_details_title": "لوحة التحكم: تفاصيل الدفعة",
+    "expense_list_title": "لوحة التحكم: قائمة المصروفات",
+    "expense_details_title": "لوحة التحكم: تفاصيل المصروف",
+    "clinic_list_title": "لوحة التحكم: قائمة العيادات",
+    "clinic_settings_title": "لوحة التحكم: إعدادات العيادة",
+    "user_list_title": "لوحة التحكم: قائمة المستخدمين",
+    "groups_list_title": "لوحة التحكم: قائمة المجموعات",
+    "communications_list_title": "لوحة التحكم: قائمة التواصل",
+    "leads_list_title": "لوحة التحكم: قائمة العملاء المحتملين",
+    "leads_details_title": "لوحة التحكم: تفاصيل العميل المحتمل",
+    "customers_list_title": "لوحة التحكم: العملاء",
+    "invoices_list_title": "لوحة التحكم: المحاسبة - الفواتير",
+    "account_settings_list_title": "لوحة التحكم: إعدادات الحساب",
+    "reports_list_title": "لوحة التحكم: التقارير",
+    "content_publish_facebook_title": "لوحة التحكم: نشر المحتوى · فيسبوك",
+    "content_publish_facebook_comments_title": "لوحة التحكم: نشر المحتوى · فيسبوك · التعليقات",
+    "content_publish_facebook_insights_title": "لوحة التحكم: نشر المحتوى · فيسبوك · الإحصائيات",
+    "content_publish_instagram_title": "لوحة التحكم: نشر المحتوى · إنستغرام",
+    "content_publish_instagram_comments_title": "لوحة التحكم: نشر المحتوى · إنستغرام · التعليقات",
+    "content_publish_instagram_insights_title": "لوحة التحكم: نشر المحتوى · إنستغرام · الإحصائيات",
+    "ads_management_list_accounts_title": "لوحة التحكم: إدارة الإعلانات - قائمة الحسابات",
+    "ads_management_campaigns_title": "لوحة التحكم: إدارة الإعلانات - الحملات",
+    "ads_management_campaign_details_title": "لوحة التحكم: إدارة الإعلانات - تفاصيل الحملة - مجموعات الإعلانات",
+    "ads_management_ads_title": "لوحة التحكم: إدارة الإعلانات - تفاصيل الحملة - مجموعات الإعلانات - الإعلانات",
+    "ads_management_meta_leads_title": "لوحة التحكم: إدارة الإعلانات - تفاصيل الحملة - مجموعات الإعلانات - الإعلانات - عملاء Meta المحتملون"
+  },
+  "table_pagination": {
+    "show": "عرض",
+    "results": "نتائج"
+  },
+  "home": {
+    "users": "المستخدمون",
+    "leads": "العملاء المحتملون",
+    "appointments": "المواعيد",
+    "assignees": "المُعيَّنون",
+    "in_last_7_days": "خلال آخر 7 أيام",
+    "pinned_reports": "التقارير المثبتة",
+    "chart_deleted_successfully": "تم حذف الرسم البياني بنجاح",
+    "something_went_wrong": "حدث خطأ ما!!",
+    "delete_confirmation": "تأكيد الحذف",
+    "delete_confirm_message": "هل أنت متأكد أنك تريد الحذف؟",
+    "yes_delete": "نعم، احذف",
+    "tooltip_users": "{{count}} مستخدم",
+    "tooltip_leads": "{{count}} عميل محتمل",
+    "tooltip_appointments": "{{count}} موعد",
+    "tooltip_assignees": "{{count}} مُعيَّن"
+  },
+  "home_dashboard": {
+    "title": "لوحة التحكم الرئيسية",
+    "overview": "نظرة عامة",
+    "period": "الفترة",
+    "currency": "ج.م",
+    "metrics": {
+      "total_patients": "إجمالي المرضى",
+      "new_patients": "مرضى جدد هذا الشهر",
+      "todays_appointments": "مواعيد اليوم",
+      "revenue": "إيرادات هذا الشهر",
+      "net_profit": "صافي أرباح الشهر",
+      "outstanding": "المستحقات المتبقية",
+      "expenses": "مصروفات هذا الشهر",
+      "completed_appointments": "المواعيد المكتملة",
+      "cancelled_appointments": "المواعيد الملغاة",
+      "no_show_appointments": "حالات عدم الحضور",
+      "all_time": "كل الأوقات",
+      "this_month": "هذا الشهر",
+      "today": "اليوم",
+      "pending_invoices": "فواتير غير مدفوعة"
+    },
+    "charts": {
+      "revenue_trend": {
+        "title": "اتجاه الإيرادات",
+        "subtitle": "التدفق اليومي للإيرادات للشهر المحدد",
+        "series_revenue": "الإيراد"
+      },
+      "doctor_performance": {
+        "title": "أداء الأطباء",
+        "subtitle": "أفضل الأطباء حسب الإيرادات والمواعيد المنجزة",
+        "series_revenue": "الإيرادات",
+        "series_appointments": "المواعيد"
+      },
+      "revenue_by_branch": {
+        "title": "الإيرادات حسب الفرع",
+        "subtitle": "توزيع الإيرادات عبر فروع العيادة",
+        "series_revenue": "الإيراد"
+      },
+      "top_services": {
+        "title": "أفضل الخدمات",
+        "subtitle": "الخدمات الأكثر تحقيقاً للإيرادات",
+        "series_revenue": "الإيراد",
+        "times_used": "مرات الاستخدام"
+      },
+      "appointment_status": {
+        "title": "تفاصيل حالات المواعيد",
+        "subtitle": "نسب حالات المواعيد خلال الشهر",
+        "completed": "مكتمل",
+        "cancelled": "ملغي",
+        "no_show": "لم يحضر"
+      }
+    },
+    "filters": {
+      "title": "تصفية",
+      "month": "الشهر",
+      "year": "السنة",
+      "branch": "الفرع",
+      "all_branches": "جميع الفروع",
+      "all_months": "جميع الشهور",
+      "reset": "إعادة الضبط",
+      "apply": "تطبيق"
+    },
+    "months": {
+      "1": "يناير",
+      "2": "فبراير",
+      "3": "مارس",
+      "4": "أبريل",
+      "5": "مايو",
+      "6": "يونيو",
+      "7": "يوليو",
+      "8": "أغسطس",
+      "9": "سبتمبر",
+      "10": "أكتوبر",
+      "11": "نوفمبر",
+      "12": "ديسمبر"
+    },
+    "empty": {
+      "no_data": "لا توجد بيانات متاحة لهذه الفترة",
+      "no_doctors": "لا توجد بيانات أداء للأطباء",
+      "no_services": "لا توجد خدمات مسجلة",
+      "no_branches": "لا توجد بيانات إيرادات للفروع"
+    },
+    "errors": {
+      "fetch_failed": "فشل تحميل إحصائيات لوحة التحكم. يرجى المحاولة مرة أخرى."
+    }
+  },
+  "dashboard": {
+    "title": "لوحة التحكم",
+    "welcome_back": "مرحباً بعودتك",
+    "highlights": {
+      "this_month": "هذا الشهر",
+      "pending_companies": "{{count}} شركة قيد الانتظار",
+      "total_sellers": "إجمالي البائعين",
+      "total_buyers": "إجمالي المشترين",
+      "pending_document": "مستندات معلقة",
+      "total_pnpl_request": "إجمالي طلبات الدفع الآجل",
+      "pending_requests": "طلبات معلقة",
+      "risk_assessments": "تقييمات المخاطر",
+      "total_transactions": "إجمالي المعاملات",
+      "total_transaction_value": "إجمالي قيمة المعاملات",
+      "overdue_transactions": "معاملات متأخرة"
+    },
+    "pnpl_request_status": {
+      "title": "حالة طلبات الدفع الآجل",
+      "subtitle": "توزيع حالات طلبات التمويل",
+      "pending": "قيد الانتظار",
+      "rejected": "مرفوض",
+      "approved": "موافق عليه",
+      "req_count": "{{count}} طلب"
+    },
+    "risk_distribution": {
+      "title": "توزيع المخاطر",
+      "subtitle": "استنادًا إلى {{count}} تقييمًا",
+      "a_low": "أ – مخاطر منخفضة",
+      "c_high": "ج – مخاطر عالية",
+      "b_moderate": "ب – مخاطر متوسطة",
+      "d_critical": "د – مخاطر حرجة"
+    },
+    "transactions_over_time": {
+      "title": "المعاملات عبر الزمن",
+      "subtitle_monthly": "عدد المعاملات شهريًا",
+      "subtitle_yearly": "عدد المعاملات سنويًا",
+      "monthly": "شهري",
+      "yearly": "سنوي",
+      "period_label": "الفترة",
+      "series_column": "المعاملات",
+      "series_line": "الاتجاه"
+    },
+    "industry_distribution": {
+      "title": "توزيع القطاعات الأعلى",
+      "buyer_title": "قطاع المشترين",
+      "seller_title": "قطاع البائعين",
+      "industries": {
+        "construction": "البناء",
+        "finance": "المالية",
+        "technology": "التقنية",
+        "manufacturing": "التصنيع",
+        "retail": "التجزئة",
+        "others": "أخرى"
+      }
+    },
+    "recent_activities": {
+      "title": "النشاطات الأخيرة",
+      "subtitle": "آخر تحديثات النظام",
+      "card_1_title": "قدّم أحمد طلب الدفع الآجل – شركة أ",
+      "card_1_time": "منذ 5 دقائق",
+      "card_2_title": "وافقت سارة على الدفع – 45 ألف ر.س – شركة ب",
+      "card_2_time": "منذ 20 دقيقة",
+      "card_3_title": "أكمل علي تقييم المخاطر – شركة ج",
+      "card_3_time": "منذ ساعة"
+    }
+  },
+  "users": {
+    "title": "المستخدمون",
+    "new_user": "مستخدم جديد",
+    "search_placeholder": "ابحث بالاسم والايميل",
+    "sort_by": "ترتيب حسب",
+    "direction": "الاتجاه",
+    "ascending": "تصاعدي",
+    "descending": "تنازلي",
+    "not_found": "لايوجد مستخدمين",
+    "password_popup_current_label": "الباسورد الحالى",
+    "password_popup_new_label": "الباسورد الجديد",
+    "table": {
+      "user": "المستخدم",
+      "gender": "الجنس",
+      "email": "البريد الإلكتروني",
+      "status": "الحالة",
+      "role": "المسؤوليه",
+      "phone": "الموبايل"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى",
+      "unknown": "~"
+    },
+    "status": {
+      "activated": "مفعّل",
+      "deactivated": "معطّل"
+    },
+    "sort": {
+      "none": "بدون",
+      "id": "المعرف",
+      "username": "اسم المستخدم",
+      "email": "البريد الإلكتروني",
+      "full_name": "الاسم الكامل",
+      "is_active": "حالة التفعيل",
+      "date_joined": "تاريخ الانضمام"
+    },
+    "toast": {
+      "user_deactivated_toast": "تم تعطيل المستخدم بنجاح",
+      "user_reactivate_toast": "تم تفعيل المستخدم بنجاح",
+      "user_deleted_toast": "تم حذف اليوزر بنجاح"
+    },
+    "filter_popup": {
+      "title": "تصفية المستخدمين",
+      "fields": {
+        "role": {
+          "label": "الدور / الصلاحية",
+          "placeholder": "اختر الدور"
+        },
+        "status": {
+          "label": "الحالة",
+          "placeholder": "اختر الحالة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق الفلتر"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "activate": "تفعيل",
+      "assign_permission": "تعيين صلاحية",
+      "deactivate": "تعطيل",
+      "edit": "تعديل",
+      "assign_to_group": "تعيين إلى مجموعة",
+      "change_password": "تغيير كلمة المرور",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "تأكيد الحذف",
+      "delete_message": "هل أنت متأكد أنك تريد حذف هذا المستخدم؟",
+      "yes_delete": "نعم، احذف",
+      "deactivate_title": "تعطيل المستخدم",
+      "deactivate_message": "هل أنت متأكد أنك تريد تعطيل هذا المستخدم؟",
+      "yes_deactivate": "نعم، عطّل",
+      "reactivate_title": "إعادة تفعيل المستخدم",
+      "reactivate_message": "هل أنت متأكد أنك تريد إعادة تفعيل هذا المستخدم؟",
+      "yes_reactivate": "نعم، أعد التفعيل"
+    },
+    "form": {
+      "add_new_user": "إضافة مستخدم جديد",
+      "edit_user": "تعديل المستخدم",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "phone": "رقم الهاتف",
+      "password": "كلمة المرور",
+      "clinic": "العيادة",
+      "role": "الصلاحية / الدور",
+      "add_new_user_btn": "إضافة مستخدم جديد",
+      "user_created_successfully": "تم إنشاء المستخدم بنجاح",
+      "user_updated_successfully": "تم تحديث المستخدم بنجاح"
+    },
+    "filter": {
+      "search_placeholder": "البحث باسم المستخدم...",
+      "sort_by_date": "ترتيب حسب التاريخ",
+      "sort_by_referrals": "ترتيب حسب الإحالات"
+    },
+    "password_popup": {
+      "title": "تغيير كلمة مرور المستخدم",
+      "label": "كلمة المرور",
+      "changed_successfully": "تم تغيير كلمة المرور بنجاح"
+    },
+    "details": {
+      "gender_label": "الجنس",
+      "branches_label": "الفروع",
+      "departments_label": "الأقسام",
+      "availability": "التوفر",
+      "title": "تفاصيل المستخدم",
+      "branch": "الفرع",
+      "last_login": "آخر تسجيل دخول",
+      "password_changed_at": "تاريخ تغيير كلمة المرور",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث",
+      "days": {
+        "saturday": "السبت",
+        "sunday": "الأحد",
+        "monday": "الاثنين",
+        "tuesday": "الثلاثاء",
+        "wednesday": "الأربعاء",
+        "thursday": "الخميس",
+        "friday": "الجمعة"
+      }
+    },
+    "permissions": {
+      "title": "تعيين صلاحية",
+      "list_permissions": "قائمة الصلاحيات",
+      "search_placeholder": "البحث في الصلاحيات",
+      "all_permissions": "جميع الصلاحيات",
+      "select_all": "تحديد الكل",
+      "loading": "جاري تحميل الصلاحيات...",
+      "no_available": "لا توجد صلاحيات متاحة",
+      "no_search_results": "لم يتم العثور على صلاحيات مطابقة للبحث",
+      "updated_successfully": "تم تحديث صلاحيات المستخدم بنجاح",
+      "categories": {
+        "create": "إنشاء",
+        "read": "قراءة",
+        "update": "تحديث",
+        "delete": "حذف",
+        "other": "أخرى"
+      }
+    }
+  },
+  "clinics": {
+    "title": "العيادات",
+    "new_clinic": "عيادة جديدة",
+    "search_placeholder": "البحث باسم العيادة...",
+    "not_found": "لم يتم العثور على عيادات",
+    "settings": {
+      "title": "إعدادات العيادة",
+      "subtitle": "إدارة وتحديث بيانات العيادة",
+      "tabs": {
+        "clinic_info": "بيانات العيادة"
+      }
+    },
+    "toast": {
+      "clinic_deactivated_toast": "تم إلغاء تفعيل العيادة بنجاح",
+      "clinic_reactivate_toast": "تمت إعادة تفعيل العيادة بنجاح",
+      "clinic_deleted_toast": "تم إلغاء تفعيل العيادة بنجاح"
+    },
+    "table": {
+      "clinic": "العيادة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "taxNumber": "الرقم الضريبي",
+      "status": "الحالة"
+    },
+    "status": {
+      "activated": "مفعل",
+      "deactivated": "معطل"
+    },
+    "filter_popup": {
+      "title": "تصفية العيادات",
+      "fields": {
+        "status": {
+          "label": "الحالة",
+          "placeholder": "اختر الحالة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "activate": "تفعيل",
+      "deactivate": "إلغاء التفعيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "تأكيد الحذف",
+      "delete_message": "هل أنت متأكد من رغبتك في إلغاء تفعيل هذه العيادة؟",
+      "yes_delete": "نعم، حذف",
+      "deactivate_title": "إلغاء تفعيل العيادة",
+      "deactivate_message": "هل أنت متأكد من رغبتك في إلغاء تفعيل هذه العيادة؟",
+      "yes_deactivate": "نعم، إلغاء التفعيل",
+      "reactivate_title": "إعادة تفعيل العيادة",
+      "reactivate_message": "هل أنت متأكد من رغبتك في إعادة تفعيل هذه العيادة؟",
+      "yes_reactivate": "نعم، إعادة التفعيل"
+    },
+    "form": {
+      "add_new_clinic": "إضافة عيادة جديدة",
+      "edit_clinic": "تعديل العيادة",
+      "name": "الاسم",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "taxNumber": "الرقم الضريبي",
+      "logo": "رابط الشعار",
+      "add_new_clinic_btn": "إضافة عيادة جديدة",
+      "clinic_created_successfully": "تم إنشاء العيادة بنجاح",
+      "clinic_updated_successfully": "تم تحديث العيادة بنجاح",
+      "phone_invalid": "رقم هاتف مصري غير صالح"
+    },
+    "details": {
+      "title": "تفاصيل العيادة",
+      "name": "اسم العيادة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "taxNumber": "الرقم الضريبي",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    }
+  },
+  "branches": {
+    "title": "الفروع",
+    "new_branch": "فرع جديد",
+    "search_placeholder": "البحث باسم الفرع...",
+    "not_found": "لم يتم العثور على فروع",
+    "toast": {
+      "branch_created_toast": "تم إنشاء الفرع بنجاح",
+      "branch_updated_toast": "تم تحديث الفرع بنجاح",
+      "branch_deleted_toast": "تم حذف الفرع بنجاح"
+    },
+    "table": {
+      "branch": "الفرع",
+      "clinic": "العيادة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "working_hours": "ساعات العمل",
+      "working_days": "أيام العمل",
+      "status":"الحاله"
+    },
+    "filter_popup": {
+      "title": "تصفية الفروع",
+      "fields": {
+        "clinic": {
+          "label": "العيادة",
+          "placeholder": "اختر العيادة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "حذف الفرع",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذا الفرع نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، حذف"
+    },
+    "form": {
+      "add_new_branch": "إضافة فرع جديد",
+      "edit_branch": "تعديل الفرع",
+      "clinic": "العيادة",
+      "clinic_placeholder": "اختر العيادة",
+      "name": "اسم الفرع",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "working_days": "أيام العمل",
+      "work_start_time": "وقت بدء العمل",
+      "work_end_time": "وقت انتهاء العمل",
+      "add_new_branch_btn": "إضافة فرع جديد",
+      "branch_created_successfully": "تم إنشاء الفرع بنجاح",
+      "branch_updated_successfully": "تم تحديث الفرع بنجاح",
+      "phone_invalid": "رقم هاتف مصري غير صالح"
+    },
+    "details": {
+      "title": "تفاصيل الفرع",
+      "name": "اسم الفرع",
+      "clinic": "العيادة",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "working_days": "أيام العمل",
+      "working_hours": "ساعات العمل",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    },
+    "days": {
+      "saturday": "السبت",
+      "sunday": "الأحد",
+      "monday": "الإثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة"
+    }
+  },
+  "doctors": {
+    "title": "الأطباء",
+    "new_doctor": "طبيب جديد",
+    "search_placeholder": "البحث باسم الطبيب أو التخصص...",
+    "not_found": "لم يتم العثور على أطباء",
+    "toast": {
+      "doctor_created_toast": "تم إنشاء الطبيب بنجاح",
+      "doctor_updated_toast": "تم تحديث بيانات الطبيب بنجاح",
+      "doctor_deleted_toast": "تم حذف الطبيب بنجاح"
+    },
+    "table": {
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "specialty": "التخصص",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "fees": "الرسوم",
+      "consultation_fee": "الكشف",
+      "follow_up_fee": "الإعادة",
+      "working_hours": "ساعات العمل",
+      "working_days": "أيام العمل",
+      "status": "الحالة"
+    },
+    "filter_popup": {
+      "title": "تصفية الأطباء",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "specialty": {
+          "label": "التخصص",
+          "placeholder": "أدخل التخصص"
+        },
+        "status": {
+          "label": "الحالة",
+          "placeholder": "اختر الحالة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "حذف الطبيب",
+      "delete_message": "هل أنت متأكد من رغبتك في إلغاء تفعيل/حذف هذا الطبيب؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، حذف"
+    },
+    "form": {
+      "add_new_doctor": "إضافة طبيب جديد",
+      "edit_doctor": "تعديل بيانات الطبيب",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "name": "اسم الطبيب",
+      "specialty": "التخصص",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "qualification": "المؤهل العلمي",
+      "license_number": "رقم الترخيص",
+      "gender": "الجنس",
+      "gender_placeholder": "اختر الجنس",
+      "male": "ذكر",
+      "female": "أنثى",
+      "date_of_birth": "تاريخ الميلاد",
+      "address": "العنوان",
+      "bio": "نبذة / وصف",
+      "consultation_fee": "سعر الكشف",
+      "follow_up_fee": "سعر الإعادة",
+      "working_days": "أيام العمل",
+      "work_start_time": "بداية العمل",
+      "work_end_time": "نهاية العمل",
+      "create_login_account": "إنشاء حساب تسجيل دخول للطبيب",
+      "password": "كلمة المرور",
+      "is_active": "الحالة النشطة",
+      "add_new_doctor_btn": "إضافة طبيب",
+      "doctor_created_successfully": "تمت إضافة الطبيب بنجاح",
+      "doctor_updated_successfully": "تم تحديث الطبيب بنجاح",
+      "phone_invalid": "رقم هاتف مصري غير صالح",
+      "password_min_6": "يجب ألا تقل كلمة المرور عن 6 أحرف",
+      "email_required_for_account": "البريد الإلكتروني مطلوب عند إنشاء حساب",
+      "password_required_for_account": "كلمة المرور مطلوبة عند إنشاء حساب"
+    },
+    "details": {
+      "title": "تفاصيل الطبيب",
+      "name": "اسم الطبيب",
+      "branch": "الفرع",
+      "specialty": "التخصص",
+      "email": "البريد الإلكتروني",
+      "phone": "الهاتف",
+      "qualification": "المؤهل",
+      "license_number": "رقم الترخيص",
+      "gender": "الجنس",
+      "date_of_birth": "تاريخ الميلاد",
+      "address": "العنوان",
+      "bio": "نبذة",
+      "consultation_fee": "سعر الكشف",
+      "follow_up_fee": "سعر الإعادة",
+      "working_days": "أيام العمل",
+      "working_hours": "ساعات العمل",
+      "status": "الحالة",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث" ,
+      "back_to_doctors": "العودة إلى الأطباء",
+  "professional_info": "المعلومات المهنية",
+  "contact_info": "معلومات الاتصال"
+    },
+    "days": {
+      "saturday": "السبت",
+      "sunday": "الأحد",
+      "monday": "الإثنين",
+      "tuesday": "الثلاثاء",
+      "wednesday": "الأربعاء",
+      "thursday": "الخميس",
+      "friday": "الجمعة"
+    },
+    "status": {
+      "active": "نشط",
+      "inactive": "غير نشط"
+    }
+  },
+  "patients": {
+    "title": "المرضى",
+    "new_patient": "مريض جديد",
+    "search_placeholder": "البحث باسم المريض...",
+    "not_found": "لم يتم العثور على مرضى",
+    "toast": {
+      "patient_created_toast": "تمت إضافة المريض بنجاح",
+      "patient_updated_toast": "تم تحديث بيانات المريض بنجاح",
+      "patient_deleted_toast": "تم حذف المريض بنجاح"
+    },
+    "table": {
+      "patient": "المريض",
+      "branch": "الفرع",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "gender": "الجنس",
+      "date_of_birth": "تاريخ الميلاد",
+      "age": "العمر",
+      "marital_status": "الحالة الاجتماعية",
+      "national_id": "الرقم القومي",
+      "created_by": "أضيف بواسطة"
+    },
+    "filter_popup": {
+      "title": "تصفية المرضى",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "حذف المريض",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذا المريض نهائيًا؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، حذف"
+    },
+    "form": {
+      "add_new_patient": "إضافة مريض جديد",
+      "edit_patient": "تعديل بيانات المريض",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "name": "اسم المريض",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "gender": "الجنس",
+      "gender_placeholder": "اختر الجنس",
+      "male": "ذكر",
+      "female": "أنثى",
+      "date_of_birth": "تاريخ الميلاد",
+      "marital_status": "الحالة الاجتماعية",
+      "marital_status_placeholder": "اختر الحالة الاجتماعية",
+      "single": "أعزب",
+      "married": "متزوج",
+      "national_id": "الرقم القومي",
+      "address": "العنوان",
+      "notes": "ملاحظات",
+      "photo": "صورة المريض",
+      "add_new_patient_btn": "إضافة مريض",
+      "patient_created_successfully": "تمت إضافة المريض بنجاح",
+      "patient_updated_successfully": "تم تحديث بيانات المريض بنجاح",
+      "phone_invalid": "رقم هاتف مصري غير صالح",
+      "national_id_invalid": "يجب أن يتكون الرقم القومي من 14 رقمًا بالضبط"
+    },
+    "details": {
+      "title": "تفاصيل المريض",
+      "name": "اسم المريض",
+      "branch": "الفرع",
+      "phone": "الهاتف",
+      "email": "البريد الإلكتروني",
+      "gender": "الجنس",
+      "date_of_birth": "تاريخ الميلاد",
+      "age": "العمر",
+      "marital_status": "الحالة الاجتماعية",
+      "national_id": "الرقم القومي",
+      "address": "العنوان",
+      "notes": "ملاحظات",
+      "created_by": "أضيف بواسطة",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    },
+    "gender": {
+      "male": "ذكر",
+      "female": "أنثى"
+    },
+    "marital_status": {
+      "single": "أعزب",
+      "married": "متزوج"
+    },
+    "statement": {
+      "tabTitle": "كشف الحساب المالي",
+      "summary": {
+        "totalBilled": "إجمالي الفواتير",
+        "totalPaid": "إجمالي المدفوع",
+        "balanceDue": "المبلغ المتبقي",
+        "cleared": "خالٍ من المديونية",
+        "due": "مستحق الدفع"
+      },
+      "timelineTitle": "سجل المعاملات المالية",
+      "invoice": "فاتورة",
+      "payment": "سند قبض / دفعة",
+      "date": "التاريخ",
+      "reference": "المرجع",
+      "doctor": "الطبيب",
+      "service": "الخدمة",
+      "services": "الخدمات",
+      "billed": "المطلوب",
+      "paid": "المدفوع",
+      "remaining": "المتبقي",
+      "method": "طريقة الدفع",
+      "status": "الحالة",
+      "empty": "لا توجد معاملات مالية مسجلة لهذا المريض",
+      "empty_desc": "لم يتم تسجيل أي فواتير أو سندات قبض لهذا المريض حتى الآن.",
+      "error": "فشل تحميل كشف الحساب المالي"
+    }
+  },
+  "appointments": {
+    "title": "المواعيد",
+    "new_appointment": "موعد جديد",
+    "quick_medical_record": "سجل طبي سريع",
+    "quick_record_modal": {
+      "title": "إنشاء سجل طبي من موعد مؤكد",
+      "subtitle": "اختر موعداً مؤكداً لاستخراج بيانات المريض والطبيب الأساسية تلقائياً في سجل طبي جديد.",
+      "select_appointment": "الموعد المؤكد",
+      "appointment_placeholder": "اختر موعداً مؤكداً...",
+      "no_confirmed_appointments": "لا توجد مواعيد مؤكدة متاحة حالياً",
+      "appointment_info": "ملخص الموعد",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "date_time": "التاريخ والوقت",
+      "reason": "سبب الزيارة",
+      "record_details": "بيانات السجل الطبي",
+      "title_label": "عنوان السجل",
+      "title_placeholder": "مثال: استشارة متابعة",
+      "visit_date": "تاريخ الزيارة",
+      "diagnosis": "التشخيص (اختياري)",
+      "diagnosis_placeholder": "أدخل التشخيص الأولي أو التقييم الطبي...",
+      "notes": "الملاحظات السريرية (اختياري)",
+      "notes_placeholder": "أدخل الملاحظات السريرية أو توصيات الفحص...",
+      "attachments_notice": "ملاحظة: لا يمكن رفع المرفقات والصور في هذه النافذة السريعة. يمكنك إضافة المرفقات لاحقاً مباشرة من صفحة تفاصيل/تعديل السجل الطبي.",
+      "create_btn": "إنشاء السجل الطبي",
+      "success_toast": "تم إنشاء السجل الطبي بنجاح من بيانات الموعد"
+    },
+    "search_placeholder": "البحث باسم المريض أو الطبيب...",
+    "not_found": "لم يتم العثور على مواعيد",
+    "toast": {
+      "appointment_created_toast": "تم حجز الموعد بنجاح",
+      "appointment_updated_toast": "تم تحديث بيانات الموعد بنجاح",
+      "appointment_cancelled_toast": "تم إلغاء الموعد بنجاح"
+    },
+    "table": {
+      "appointment": "الموعد",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "duration": "المدة",
+      "type": "نوع الكشف",
+      "fee": "الرسوم",
+      "status": "الحالة"
+    },
+    "filter_popup": {
+      "title": "تصفية المواعيد",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "doctor": {
+          "label": "الطبيب",
+          "placeholder": "اختر الطبيب"
+        },
+        "patient": {
+          "label": "المريض",
+          "placeholder": "اختر المريض"
+        },
+        "status": {
+          "label": "الحالة",
+          "placeholder": "اختر الحالة"
+        },
+        "type": {
+          "label": "النوع",
+          "placeholder": "اختر النوع"
+        },
+        "date": {
+          "label": "التاريخ",
+          "placeholder": "اختر التاريخ"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "cancel": "إلغاء الموعد"
+    },
+    "confirm": {
+      "cancel_title": "إلغاء الموعد",
+      "cancel_message": "هل أنت متأكد من رغبتك في إلغاء هذا الموعد؟",
+      "yes_cancel": "نعم، إلغاء"
+    },
+    "form": {
+      "add_new_appointment": "حجز موعد جديد",
+      "edit_appointment": "تعديل بيانات الموعد",
+      "patient": "المريض",
+      "patient_placeholder": "اختر المريض",
+      "doctor": "الطبيب",
+      "doctor_placeholder": "اختر الطبيب",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "date": "تاريخ الموعد",
+      "start_time": "وقت البدء",
+      "end_time": "وقت الانتهاء",
+      "duration": "المدة (بالدقائق)",
+      "type": "نوع الحجز",
+      "type_placeholder": "اختر نوع الحجز",
+      "status": "الحالة",
+      "status_placeholder": "اختر الحالة",
+      "fee": "الرسوم (جنيه)",
+      "reason": "سبب الزيارة",
+      "notes": "ملاحظات",
+      "add_new_appointment_btn": "تأكيد الحجز",
+      "appointment_created_successfully": "تم تسجيل الموعد بنجاح",
+      "appointment_updated_successfully": "تم تحديث بيانات الموعد بنجاح",
+      "duration_min_5": "يجب أن تكون المدة 5 دقائق على الأقل",
+      "fee_min_0": "لا يمكن أن تكون الرسوم سالبة",
+      "day_unavailable": "الطبيب المحدد غير متاح في هذا اليوم",
+      "time_unavailable": "الوقت المحدد خارج ساعات عمل الطبيب",
+      "doctor_schedule": "جدول مواعيد الطبيب",
+      "working_hours": "ساعات العمل",
+      "working_days": "أيام العمل",
+      "doctor_busy_error": "الطبيب لديه موعد محجوز بالفعل خلال هذه الفترة الزمنية. يرجى اختيار موعد آخر."
+    },
+    "summary": {
+      "total_appointments": "إجمالي المواعيد",
+      "all_appointments": "جميع المواعيد المسجلة",
+      "completed": "المواعيد المكتملة",
+      "completed_desc": "زيارات تم إنجازها",
+      "upcoming": "المواعيد القادمة / المجدولة",
+      "upcoming_desc": "مواعيد مؤكدة وقيد الانتظار",
+      "cancelled": "المواعيد الملغاة",
+      "no_show": "لم يحضر"
+    },
+    "details": {
+      "title": "تفاصيل الموعد",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "date": "التاريخ",
+      "time": "الوقت",
+      "duration": "المدة",
+      "type": "النوع",
+      "status": "الحالة",
+      "fee": "الرسوم",
+      "reason": "سبب الزيارة",
+      "notes": "ملاحظات",
+      "created_by": "تم الحجز بواسطة",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    },
+    "status": {
+      "scheduled": "مجدول",
+      "confirmed": "مؤكد",
+      "checked_in": "حضر",
+      "in_progress": "قيد الكشف",
+      "completed": "مكتمل",
+      "cancelled": "ملغي",
+      "no_show": "لم يحضر"
+    },
+    "type": {
+      "consultation": "كشف",
+      "follow_up": "إعادة",
+      "treatment": "علاج",
+      "procedure": "إجراء طبي",
+      "emergency": "طوارئ",
+      "other": "أخرى"
+    }
+  },
+
+  "prescriptions": {
+    "title": "الروشتات الطبية",
+    "new_prescription": "روشتة جديدة",
+    "search_placeholder": "البحث باسم المريض أو الطبيب...",
+    "not_found": "لم يتم العثور على روشتات",
+    "toast": {
+      "prescription_created_toast": "تم إنشاء الروشتة بنجاح",
+      "prescription_updated_toast": "تم تحديث الروشتة بنجاح",
+      "prescription_deleted_toast": "تم حذف الروشتة بنجاح",
+      "whatsapp_sent_toast": "تم إرسال الروشتة عبر واتساب بنجاح",
+      "pdf_generated_toast": "تم إنشاء ملف PDF للروشتة بنجاح"
+    },
+    "table": {
+      "prescription": "الروشتة",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "prescription_date": "تاريخ الروشتة",
+      "medicines": "الأدوية",
+      "medicines_count": "{{count}} أدوية"
+    },
+    "filter_popup": {
+      "title": "تصفية الروشتات",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "doctor": {
+          "label": "الطبيب",
+          "placeholder": "اختر الطبيب"
+        },
+        "patient": {
+          "label": "المريض",
+          "placeholder": "اختر المريض"
+        },
+        "date": {
+          "label": "تاريخ الروشتة",
+          "placeholder": "اختر التاريخ"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف الروشتة",
+      "download_pdf": "تحميل PDF",
+      "view_pdf": "معاينة PDF",
+      "send_whatsapp": "إرسال عبر واتساب"
+    },
+    "confirm": {
+      "delete_title": "حذف الروشتة",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذه الروشتة نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، حذف"
+    },
+    "form": {
+      "add_new_prescription": "إضافة روشتة جديدة",
+      "edit_prescription": "تعديل الروشتة",
+      "patient": "المريض",
+      "patient_placeholder": "اختر المريض",
+      "doctor": "الطبيب",
+      "doctor_placeholder": "اختر الطبيب",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "prescription_date": "تاريخ الروشتة",
+      "medicines": "الأدوية",
+      "add_medicine": "إضافة دواء",
+      "remove_medicine": "حذف",
+      "medicine_name": "اسم الدواء",
+      "medicine_name_placeholder": "أدخل اسم الدواء",
+      "times_per_day": "عدد المرات يومياً",
+      "at_least_one_medicine": "يجب أن تحتوي الروشتة على دواء واحد على الأقل",
+      "medicine_name_required": "اسم الدواء مطلوب",
+      "times_per_day_min": "عدد المرات يجب أن يكون 1 على الأقل",
+      "add_new_prescription_btn": "إنشاء الروشتة",
+      "prescription_created_successfully": "تم إنشاء الروشتة بنجاح",
+      "prescription_updated_successfully": "تم تحديث الروشتة بنجاح"
+    },
+    "details": {
+      "title": "تفاصيل الروشتة",
+      "prescription_id": "رقم الروشتة",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "date": "تاريخ الروشتة",
+      "medicines": "الأدوية الموصوفة",
+      "medicine_name": "اسم الدواء",
+      "times_per_day": "عدد المرات يومياً",
+      "times_daily": "{{count}} مرات يومياً",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    },
+    "whatsapp_dialog": {
+      "title": "إرسال الروشتة عبر واتساب",
+      "description": "إرسال تفاصيل الروشتة مباشرة إلى هاتف المريض أو رقم مخصص عبر واتساب.",
+      "phone_label": "رقم هاتف واتساب",
+      "phone_placeholder": "مثال: +201012345678",
+      "phone_required": "رقم الهاتف مطلوب",
+      "send_button": "إرسال عبر واتساب",
+      "open_chat": "فتح محادثة واتساب"
+    }
+  },
+
+  "reminders": {
+    "title": "التذكيرات والمتابعات",
+    "new_reminder": "إضافة تذكير",
+    "details_title": "تفاصيل التذكير",
+    "search_placeholder": "بحث باسم المريض أو نص الرسالة...",
+    "empty_column": "اسحب البطاقات هنا",
+    "sent_at": "تاريخ الإرسال",
+    "tabs": {
+      "all": "جميع التذكيرات",
+      "due": "المستحقة اليوم / المتأخرة"
+    },
+    "status": {
+      "pending": "قيد الانتظار",
+      "sent": "تم الإرسال",
+      "cancelled": "ملغي"
+    },
+    "badges": {
+      "due": "مستحق اليوم",
+      "sent": "تم الإرسال"
+    },
+    "types": {
+      "appointment": "موعد",
+      "follow_up": "متابعة طبية",
+      "custom": "مخصص"
+    },
+    "actions": {
+      "create": "إنشاء تذكير",
+      "send_whatsapp": "إرسال عبر واتساب",
+      "mark_as_sent": "تحديد كمكتمل / مرسل",
+      "cancel_reminder": "إلغاء التذكير",
+      "confirm_cancel": "نعم، إلغاء التذكير"
+    },
+    "form": {
+      "add_title": "إضافة تذكير جديد",
+      "edit_title": "تعديل التذكير",
+      "patient": "المريض",
+      "select_patient": "اختر المريض",
+      "branch": "الفرع",
+      "select_branch": "اختر الفرع",
+      "doctor": "الطبيب (اختياري)",
+      "select_doctor": "اختر الطبيب",
+      "type": "نوع التذكير",
+      "appointment": "الموعد المرتبط",
+      "select_appointment": "اختر الموعد",
+      "reminder_date": "تاريخ استحقاق التذكير",
+      "message": "نص الرسالة (اختياري)",
+      "message_placeholder": "اتركه فارغاً ليتم توليد رسالة واتساب مهنية تلقائياً"
+    },
+    "whatsapp_dialog": {
+      "title": "إرسال التذكير عبر واتساب",
+      "description": "إرسال إشعار تذكير فوري ومهني مباشرة إلى المريض عبر واتساب.",
+      "phone_label": "رقم هاتف المستلم",
+      "phone_placeholder": "مثال: 01012345678",
+      "send_button": "إرسال عبر واتساب"
+    },
+    "cancel_dialog": {
+      "title": "إلغاء التذكير",
+      "content": "هل أنت متأكد من رغبتك في إلغاء هذا التذكير؟ يمكنك عرضه تحت عمود الملغيات في أي وقت."
+    },
+    "toast": {
+      "created": "تم إنشاء التذكير بنجاح",
+      "updated": "تم تعديل التذكير بنجاح",
+      "cancelled": "تم إلغاء التذكير بنجاح",
+      "status_updated": "تم تحديث حالة التذكير بنجاح",
+      "whatsapp_sent": "تم إرسال التذكير عبر واتساب بنجاح"
+    }
+  },
+
+  "medical_records": {
+    "title": "السجلات الطبية",
+    "new_record": "سجل طبي جديد",
+    "search_placeholder": "البحث بالعنوان، التشخيص، أو الملاحظات...",
+    "not_found": "لم يتم العثور على سجلات طبية",
+    "toast": {
+      "record_created_toast": "تم إنشاء السجل الطبي بنجاح",
+      "record_updated_toast": "تم تحديث السجل الطبي بنجاح",
+      "record_deleted_toast": "تم نقل السجل الطبي إلى سلة المحذوفات",
+      "record_restored_toast": "تمت استعادة السجل الطبي بنجاح",
+      "attachment_deleted_toast": "تم حذف المرفق بنجاح"
+    },
+    "table": {
+      "record": "السجل",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "clinic": "العيادة",
+      "branch": "الفرع",
+      "visit_date": "تاريخ الزيارة",
+      "diagnosis": "التشخيص",
+      "attachments": "المرفقات",
+      "attachments_count": "{{count}} ملفات",
+      "is_printed": "تمت الطباعة",
+      "status": "الحالة",
+      "active": "نشط",
+      "deleted": "محذوف"
+    },
+    "filter_popup": {
+      "title": "تصفية السجلات الطبية",
+      "fields": {
+        "clinic": {
+          "label": "العيادة",
+          "placeholder": "اختر العيادة"
+        },
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "patient": {
+          "label": "المريض",
+          "placeholder": "اختر المريض"
+        },
+        "doctor": {
+          "label": "الطبيب",
+          "placeholder": "اختر الطبيب"
+        },
+        "date": {
+          "label": "تاريخ الزيارة",
+          "placeholder": "اختر التاريخ"
+        },
+        "is_printed": {
+          "label": "حالة الطباعة",
+          "placeholder": "جميع الحالات",
+          "all": "الكل",
+          "printed": "تمت الطباعة",
+          "not_printed": "لم تتم الطباعة"
+        },
+        "scope": {
+          "label": "حالة السجل",
+          "placeholder": "اختر النطاق",
+          "active_only": "النشطة فقط",
+          "all_records": "الكل (يشمل المحذوفة)",
+          "deleted_only": "المحذوفة فقط"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "نقل إلى سلة المحذوفات",
+      "restore": "استعادة السجل"
+    },
+    "confirm": {
+      "delete_title": "نقل السجل إلى سلة المحذوفات",
+      "delete_message": "هل أنت متأكد من رغبتك في نقل هذا السجل الطبي إلى سلة المحذوفات؟ يمكنك استعادته لاحقاً.",
+      "yes_delete": "نعم، نقل للمحذوفات",
+      "restore_title": "استعادة السجل الطبي",
+      "restore_message": "هل أنت متأكد من رغبتك في استعادة هذا السجل الطبي للحالة النشطة؟",
+      "yes_restore": "نعم، استعادة",
+      "delete_attachment_title": "حذف المرفق",
+      "delete_attachment_message": "هل أنت متأكد من رغبتك في حذف هذا الملف المرفق نهائياً؟",
+      "yes_delete_attachment": "نعم، حذف الملف"
+    },
+    "form": {
+      "add_new_record": "إضافة سجل طبي جديد",
+      "edit_record": "تعديل السجل الطبي",
+      "clinic": "العيادة",
+      "clinic_placeholder": "اختر العيادة",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع (اختياري)",
+      "patient": "المريض",
+      "patient_placeholder": "اختر المريض",
+      "doctor": "الطبيب",
+      "doctor_placeholder": "اختر الطبيب",
+      "appointment": "الموعد المرتبط",
+      "appointment_placeholder": "اختر الموعد (اختياري)",
+      "title": "عنوان السجل",
+      "title_placeholder": "مثال: فحص دوري أو استشارة متابعة",
+      "visit_date": "تاريخ الزيارة",
+      "diagnosis": "التشخيص",
+      "diagnosis_placeholder": "أدخل تشخيص الحالة...",
+      "note": "الملاحظات والنتائج",
+      "note_placeholder": "أدخل الملاحظات السريرية التفصيلية...",
+      "is_printed": "تعليم كمطبوع",
+      "attachments": "المرفقات",
+      "attachments_dropzone_title": "رفع المرفقات (صور، ملفات PDF - حتى 10 ملفات)",
+      "existing_attachments": "المرفقات الحالية",
+      "new_attachments": "الملفات الجديدة للرفع",
+      "max_attachments_warning": "يمكنك رفع ما يصل إلى 10 ملفات كحد أقصى.",
+      "add_new_record_btn": "إنشاء السجل",
+      "record_created_successfully": "تم إنشاء السجل الطبي بنجاح",
+      "record_updated_successfully": "تم تحديث السجل الطبي بنجاح"
+    },
+    "details": {
+      "title": "تفاصيل السجل الطبي",
+      "record_id": "رقم السجل",
+      "patient_info": "بيانات المريض",
+      "doctor_info": "بيانات الطبيب",
+      "clinic_info": "بيانات العيادة",
+      "visit_date": "تاريخ الزيارة",
+      "diagnosis": "التشخيص",
+      "notes": "الملاحظات والنتائج",
+      "print_status": "حالة الطباعة",
+      "printed": "تمت الطباعة",
+      "not_printed": "لم تتم الطباعة",
+      "record_status": "حالة السجل",
+      "deleted_at": "تاريخ الحذف",
+      "attachments": "المرفقات",
+      "no_attachments": "لا توجد مرفقات لهذا السجل",
+      "download_file": "تحميل الملف",
+      "delete_attachment": "حذف المرفق",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث"
+    }
+  },
+
+  "services": {
+    "title": "الخدمات",
+    "new_service": "خدمة جديدة",
+    "search_placeholder": "البحث عن اسم الخدمة...",
+    "not_found": "لم يتم العثور على خدمات",
+    "toast": {
+      "service_created_toast": "تم إنشاء الخدمة بنجاح",
+      "service_updated_toast": "تم تحديث الخدمة بنجاح",
+      "service_deleted_toast": "تم حذف الخدمة بنجاح"
+    },
+    "categories": {
+      "all": "جميع الفئات",
+      "general": "عام",
+      "consultation": "استشارة",
+      "dental": "أسنان",
+      "lab": "مختبر",
+      "surgery": "جراحة",
+      "radiology": "أشعة",
+      "pediatrics": "أطفال",
+      "dermatology": "جلدية",
+      "other": "أخرى"
+    },
+    "table": {
+      "name": "الخدمة",
+      "category": "الفئة",
+      "branch": "الفرع",
+      "price": "السعر",
+      "duration": "المدة",
+      "description": "الوصف",
+      "minutes": " دقيقة",
+      "actions": "الإجراءات"
+    },
+    "filter_popup": {
+      "title": "تصفية الخدمات",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "category": {
+          "label": "الفئة",
+          "placeholder": "اختر الفئة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "حذف الخدمة",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذه الخدمة نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، احذف"
+    },
+    "form": {
+      "add_new_service": "إضافة خدمة جديدة",
+      "edit_service": "تعديل الخدمة",
+      "name": "اسم الخدمة",
+      "name_placeholder": "أدخل اسم الخدمة (مثل: كشف أسنان)",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "category": "الفئة",
+      "category_placeholder": "اختر الفئة",
+      "price": "السعر",
+      "price_placeholder": "0.00",
+      "duration": "المدة (بالدقائق)",
+      "duration_placeholder": "30",
+      "description": "الوصف",
+      "description_placeholder": "أدخل وصف اختياري للخدمة...",
+      "cancel": "إلغاء",
+      "create": "إنشاء الخدمة",
+      "update": "حفظ التغييرات",
+      "validation": {
+        "name_required": "اسم الخدمة مطلوب",
+        "name_min": "يجب أن يتكون الاسم من حرفين على الأقل",
+        "name_max": "يجب ألا يتجاوز الاسم 100 حرف",
+        "branch_required": "الفرع مطلوب",
+        "price_required": "السعر مطلوب",
+        "price_number": "يجب أن يكون السعر رقماً",
+        "price_min": "لا يمكن أن يكون السعر سالباً",
+        "duration_number": "يجب أن تكون المدة رقماً",
+        "duration_min": "لا يمكن أن تكون المدة سالبة"
+      }
+    },
+    "details": {
+      "title": "تفاصيل الخدمة",
+      "service_info": "معلومات الخدمة",
+      "name": "اسم الخدمة",
+      "category": "الفئة",
+      "price": "السعر",
+      "duration": "المدة",
+      "branch_info": "معلومات الفرع",
+      "branch": "الفرع",
+      "phone": "الهاتف",
+      "address": "العنوان",
+      "description": "الوصف",
+      "no_description": "لا يوجد وصف متوفر",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث",
+      "edit_service": "تعديل الخدمة",
+      "close": "إغلاق"
+    }
+  },
+
+  "invoices": {
+    "title": "الفواتير",
+    "new_invoice": "فاتورة جديدة",
+    "search_placeholder": "البحث برقم الفاتورة...",
+    "not_found": "لم يتم العثور على فواتير",
+    "toast": {
+      "invoice_created_toast": "تم إنشاء الفاتورة بنجاح",
+      "invoice_updated_toast": "تم تحديث الفاتورة بنجاح",
+      "invoice_deleted_toast": "تم حذف الفاتورة بنجاح",
+      "pdf_generated_toast": "تم تحميل ملف الفاتورة PDF بنجاح"
+    },
+    "status": {
+      "all": "جميع الحالات",
+      "unpaid": "غير مدفوعة",
+      "partially_paid": "مدفوعة جزئياً",
+      "paid": "مدفوعة"
+    },
+    "table": {
+      "invoice_number": "رقم الفاتورة",
+      "patient": "المريض",
+      "doctor": "الطبيب",
+      "branch": "الفرع",
+      "service": "الخدمة",
+      "price": "السعر",
+      "discount": "الخصم",
+      "total": "الإجمالي",
+      "paid": "المدفوع",
+      "remaining": "المتبقي",
+      "status": "الحالة",
+      "issue_date": "تاريخ الإصدار",
+      "actions": "الإجراءات"
+    },
+    "filter_popup": {
+      "title": "تصفية الفواتير",
+      "fields": {
+        "patient": {
+          "label": "المريض",
+          "placeholder": "اختر المريض"
+        },
+        "doctor": {
+          "label": "الطبيب",
+          "placeholder": "اختر الطبيب"
+        },
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "service": {
+          "label": "الخدمة",
+          "placeholder": "اختر الخدمة"
+        },
+        "status": {
+          "label": "حالة الفاتورة",
+          "placeholder": "اختر الحالة"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "download_pdf": "تحميل الفاتورة PDF",
+      "view_pdf": "معاينة الفاتورة PDF"
+    },
+    "confirm": {
+      "delete_title": "حذف الفاتورة",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذه الفاتورة نهائياً؟ لا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، احذف"
+    },
+    "form": {
+      "add_new_invoice": "إضافة فاتورة جديدة",
+      "edit_invoice": "تعديل الفاتورة",
+      "patient": "المريض",
+      "patient_placeholder": "اختر المريض",
+      "doctor": "الطبيب",
+      "doctor_placeholder": "اختر الطبيب (اختياري)",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "appointment": "الموعد",
+      "appointment_placeholder": "اختر الموعد (اختياري)",
+      "service": "الخدمة",
+      "service_placeholder": "اختر الخدمة",
+      "price": "السعر",
+      "price_placeholder": "0.00",
+      "discount": "الخصم",
+      "discount_placeholder": "0.00",
+      "total": "المبلغ الإجمالي",
+      "paid_amount": "المبلغ المدفوع",
+      "paid_amount_placeholder": "0.00",
+      "remaining_amount": "المبلغ المتبقي",
+      "notes": "الملاحظات",
+      "notes_placeholder": "أدخل ملاحظات إضافية للفاتورة...",
+      "cancel": "إلغاء",
+      "create": "إنشاء الفاتورة",
+      "update": "حفظ التغييرات",
+      "validation": {
+        "patient_required": "المريض مطلوب",
+        "branch_required": "الفرع مطلوب",
+        "service_required": "الخدمة مطلوبة",
+        "price_required": "السعر مطلوب",
+        "price_number": "يجب أن يكون السعر رقماً",
+        "price_min": "لا يمكن أن يكون السعر سالباً",
+        "discount_number": "يجب أن يكون الخصم رقماً",
+        "discount_min": "لا يمكن أن يكون الخصم سالباً",
+        "paid_amount_number": "يجب أن يكون المبلغ المدفوع رقماً",
+        "paid_amount_min": "لا يمكن أن يكون المبلغ المدفوع سالباً"
+      }
+    },
+    "details": {
+      "title": "تفاصيل الفاتورة",
+      "invoice_info": "معلومات الفاتورة",
+      "invoice_number": "رقم الفاتورة",
+      "issue_date": "تاريخ الإصدار",
+      "status": "حالة السداد",
+      "patient_info": "بيانات المريض",
+      "doctor_info": "بيانات الطبيب",
+      "branch_info": "بيانات الفرع",
+      "appointment_info": "بيانات الموعد",
+      "service_info": "الخدمة المقدمة",
+      "financial_summary": "الملخص المالي",
+      "price": "سعر الخدمة",
+      "discount": "الخصم",
+      "total": "صافي الإجمالي",
+      "paid_amount": "المبلغ المدفوع",
+      "remaining_amount": "المتبقي للاستحقاق",
+      "notes": "الملاحظات",
+      "no_notes": "لا توجد ملاحظات مسجلة",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "تاريخ التحديث",
+      "download_pdf": "تحميل الفاتورة PDF",
+      "close": "إغلاق"
+    }
+  },
+
+  "payments": {
+    "title": "المدفوعات",
+    "new_payment": "دفعة جديدة",
+    "search_placeholder": "البحث بالدفعة أو المريض...",
+    "not_found": "لم يتم العثور على مدفوعات",
+    "methods": {
+      "all": "جميع الطرق",
+      "cash": "نقداً",
+      "card": "بطاقة ائتمان / خصم",
+      "bank_transfer": "تحويل بنكي",
+      "online": "دفع إلكتروني"
+    },
+    "toast": {
+      "payment_created_toast": "تم تسجيل الدفعة بنجاح",
+      "payment_updated_toast": "تم تحديث الدفعة بنجاح",
+      "payment_deleted_toast": "تم حذف الدفعة بنجاح"
+    },
+    "table": {
+      "payment_id": "رقم الدفعة",
+      "patient": "المريض",
+      "invoice": "الفاتورة",
+      "amount": "المبلغ المدفوع",
+      "method": "طريقة الدفع",
+      "date": "تاريخ الدفع",
+      "actions": "الإجراءات"
+    },
+    "filter_popup": {
+      "title": "تصفية المدفوعات",
+      "fields": {
+        "invoice": {
+          "label": "الفاتورة",
+          "placeholder": "اختر الفاتورة"
+        },
+        "patient": {
+          "label": "المريض",
+          "placeholder": "اختر المريض"
+        },
+        "payment_method": {
+          "label": "طريقة الدفع",
+          "placeholder": "اختر الطريقة"
+        },
+        "start_date": {
+          "label": "من تاريخ"
+        },
+        "end_date": {
+          "label": "إلى تاريخ"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف"
+    },
+    "confirm": {
+      "delete_title": "حذف الدفعة",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذه الدفعة نهائياً؟ سيتم تعديل رصيد الفاتورة المرتبطة ولا يمكن التراجع عن هذا الإجراء.",
+      "yes_delete": "نعم، احذف"
+    },
+    "form": {
+      "add_new_payment": "تسجيل دفعة جديدة",
+      "edit_payment": "تعديل الدفعة",
+      "invoice": "الفاتورة",
+      "invoice_placeholder": "اختر الفاتورة",
+      "patient": "المريض",
+      "patient_placeholder": "اختر المريض",
+      "amount": "مبلغ الدفعة",
+      "amount_placeholder": "0.00",
+      "payment_method": "طريقة الدفع",
+      "payment_method_placeholder": "اختر طريقة الدفع",
+      "payment_date": "تاريخ الدفع",
+      "notes": "الملاحظات",
+      "notes_placeholder": "أدخل ملاحظات إضافية على الدفعة...",
+      "cancel": "إلغاء",
+      "create": "تسجيل الدفعة",
+      "update": "حفظ التغييرات",
+      "invoice_summary": {
+        "title": "ملخص الفاتورة المحددة",
+        "total": "إجمالي الفاتورة",
+        "already_paid": "المدفوع مسبقاً",
+        "remaining_due": "المتبقي للاستحقاق"
+      },
+      "validation": {
+        "invoice_required": "الفاتورة مطلوبة",
+        "patient_required": "المريض مطلوب",
+        "amount_required": "المبلغ مطلوب",
+        "amount_number": "يجب أن يكون المبلغ رقماً",
+        "amount_min": "يجب أن يكون المبلغ 1 على الأقل",
+        "amount_exceeds_remaining": "لا يمكن أن يتجاوز المبلغ الرصيد المتبقي على الفاتورة"
+      }
+    },
+    "details": {
+      "title": "تفاصيل الدفعة",
+      "payment_info": "بيانات الدفعة",
+      "payment_id": "رقم الدفعة",
+      "payment_date": "تاريخ الدفع",
+      "payment_method": "طريقة الدفع",
+      "amount_paid": "المبلغ المدفوع",
+      "invoice_info": "بيانات الفاتورة المرتبطة",
+      "invoice_number": "رقم الفاتورة",
+      "invoice_status": "حالة الفاتورة",
+      "invoice_total": "إجمالي الفاتورة",
+      "invoice_remaining": "المتبقي للاستحقاق",
+      "patient_info": "بيانات المريض",
+      "notes": "الملاحظات",
+      "no_notes": "لا توجد ملاحظات مسجلة",
+      "created_by": "سُجّلت بواسطة",
+      "created_at": "تاريخ التسجيل",
+      "updated_at": "تاريخ التحديث",
+      "close": "إغلاق"
+    }
+  },
+
+  "expenses": {
+    "title": "المصروفات",
+    "new_expense": "مصروف جديد",
+    "search_placeholder": "البحث في المصروفات بالعنوان أو الوصف...",
+    "not_found": "لم يتم العثور على مصروفات",
+    "summary": {
+      "total_expenses": "إجمالي المصروفات",
+      "total_count": "عدد المعاملات",
+      "top_category": "أعلى تصنيف",
+      "top_payment_method": "طريقة الدفع الأكثر استخداماً",
+      "no_data": "لا توجد بيانات مصروفات"
+    },
+    "categories": {
+      "all": "جميع التصنيفات",
+      "rent": "إيجار",
+      "salaries": "رواتب وأجور",
+      "utilities": "مرافق وفواتير",
+      "medical_supplies": "مستلزمات طبية",
+      "office_supplies": "أدوات ومستلزمات مكتبية",
+      "maintenance": "صيانة وتشغيل",
+      "marketing": "تسويق ودعاية",
+      "taxes": "ضرائب ورسوم",
+      "other": "أخرى"
+    },
+    "methods": {
+      "all": "جميع الطرق",
+      "cash": "نقداً (كاش)",
+      "card": "بطاقة بنكية",
+      "bank_transfer": "تحويل بنكي",
+      "check": "شيك",
+      "online": "دفع إلكتروني",
+      "other": "أخرى"
+    },
+    "toast": {
+      "expense_created_toast": "تم تسجيل المصروف بنجاح",
+      "expense_updated_toast": "تم تحديث بيانات المصروف بنجاح",
+      "expense_deleted_toast": "تم حذف المصروف بنجاح"
+    },
+    "table": {
+      "expense_id": "رقم المرجع",
+      "title": "عنوان المصروف",
+      "branch": "الفرع",
+      "amount": "المبلغ",
+      "category": "التصنيف",
+      "date": "التاريخ",
+      "method": "طريقة الدفع",
+      "receipt": "الإيصال",
+      "actions": "الإجراءات"
+    },
+    "filter_popup": {
+      "title": "تصفية المصروفات",
+      "fields": {
+        "branch": {
+          "label": "الفرع",
+          "placeholder": "اختر الفرع"
+        },
+        "category": {
+          "label": "التصنيف",
+          "placeholder": "اختر التصنيف"
+        },
+        "payment_method": {
+          "label": "طريقة الدفع",
+          "placeholder": "اختر طريقة الدفع"
+        },
+        "start_date": {
+          "label": "من تاريخ"
+        },
+        "end_date": {
+          "label": "إلى تاريخ"
+        }
+      },
+      "buttons": {
+        "clear_all": "مسح الكل",
+        "cancel": "إلغاء",
+        "filter": "تطبيق التصفية"
+      }
+    },
+    "actions": {
+      "view_details": "عرض التفاصيل",
+      "edit": "تعديل",
+      "delete": "حذف",
+      "view_receipt": "عرض الإيصال"
+    },
+    "confirm": {
+      "delete_title": "حذف المصروف نهائياً",
+      "delete_message": "هل أنت متأكد من رغبتك في حذف هذا المصروف نهائياً؟ هذا الإجراء لا يمكن التراجع عنه وسيقوم بحذف صورة الإيصال المرفقة.",
+      "yes_delete": "نعم، احذف"
+    },
+    "form": {
+      "add_new_expense": "إضافة مصروف جديد",
+      "edit_expense": "تعديل المصروف",
+      "branch": "الفرع",
+      "branch_placeholder": "اختر الفرع",
+      "title": "عنوان المصروف",
+      "title_placeholder": "مثال: إيجار العيادة، فاتورة الكهرباء...",
+      "amount": "المبلغ",
+      "amount_placeholder": "0.00",
+      "category": "التصنيف",
+      "category_placeholder": "اختر التصنيف (اختياري)",
+      "date": "تاريخ المصروف",
+      "payment_method": "طريقة الدفع",
+      "payment_method_placeholder": "اختر طريقة الدفع (اختياري)",
+      "receipt_number": "رقم الإيصال / الفاتورة",
+      "receipt_number_placeholder": "مثال: REC-10293 (اختياري)",
+      "description": "الوصف / الملاحظات",
+      "description_placeholder": "أدخل أي تفاصيل أو ملاحظات إضافية (اختياري)...",
+      "receipt_image": "صورة الإيصال",
+      "receipt_image_placeholder": "اسحب وأفلت صورة الإيصال هنا، أو اضغط للتصفح",
+      "receipt_image_hint": "الصيغ المدعومة: *.jpeg, *.jpg, *.png, *.webp (بحد أقصى 10 ميجابايت)",
+      "remove_image": "حذف صورة الإيصال",
+      "cancel": "إلغاء",
+      "create": "تسجيل المصروف",
+      "update": "حفظ التعديلات",
+      "validation": {
+        "branch_required": "الفرع مطلوب",
+        "title_required": "عنوان المصروف مطلوب",
+        "amount_required": "المبلغ مطلوب",
+        "amount_number": "يجب أن يكون المبلغ رقماً صالحاً",
+        "amount_min": "يجب أن يكون المبلغ أكبر من 0"
+      }
+    },
+    "details": {
+      "title": "تفاصيل المصروف",
+      "expense_info": "بيانات المصروف",
+      "expense_ref": "رقم المرجع",
+      "amount": "المبلغ الإجمالي",
+      "branch": "الفرع",
+      "category": "التصنيف",
+      "date": "تاريخ المصروف",
+      "payment_method": "طريقة الدفع",
+      "receipt_number": "رقم الإيصال",
+      "description": "الوصف / الملاحظات",
+      "no_description": "لا يوجد وصف مدخل",
+      "receipt_image": "مرفق الإيصال",
+      "no_receipt": "لا يوجد إيصال مرفق",
+      "view_original_image": "عرض الإيصال بالحجم الكامل",
+      "created_by": "سُجِّل بواسطة",
+      "created_at": "تاريخ التسجيل",
+      "updated_at": "تاريخ التحديث",
+      "close": "إغلاق"
+    }
+  },
+
+  "common": {
+    "darkMode": "الوضع المظلم",
+    "activated": "مفعّل",
+    "deactivated": "غير نشط",
+    "cancel": "إلغاء",
+    "currency":"جنيه",
+     "uploaded":"تم الرفع ",
+    "uploading":"جارى الرفع",
+"view":"التفاصيل" ,
+"edit":"تعديل" ,
+"status":"الحالات" ,
+"close":"اغلاق" ,
+"total":"الإجمالي",
+    "logout": "تسجيل الخروج",
+    "home": "الصفحه الرئيسيه",
+    "notifications": "الاشعارات",
+    "mark_read": "تعليم كمقروء",
+    "mark_all_read": "تعليم الكل مقروء",
+    "unread": "غير مقروء",
+    "all_read": "لا توجد إشعارات جديدة",
+    "no_notifications": "لا توجد إشعارات",
+    "no_notifications_desc": "ليس لديك أي إشعارات في الوقت الحالي.",
+    "all_notifications_marked_read": "تم تعليم جميع الإشعارات كمقروءة",
+    "failed_to_mark_all_read": "فشل في تعليم الكل كمقروء",
+    "save": "حفظ",
+    "preview": "مشاهده",
+    "upload": "رفع الملف",
+    "toast_create_template": "تم انشاء القالب بنجاح",
+    "update": "تحديث",
+    "save_changes": "حفظ التغييرات",
+    "filter": "تصفية",
+    "clear": "مسح",
+    "delete": "حذف",
+    "add": "إضافة",
+    "yes_delete": "نعم، احذف",
+    "delete_confirmation": "تأكيد الحذف",
+    "delete_confirm_message": "هل أنت متأكد أنك تريد الحذف؟",
+    "something_went_wrong": "حدث خطأ ما!!",
+    "check_form_fields": "يرجى التحقق من حقول النموذج",
+    "required_field": "هذا الحقل مطلوب",
+    "email_required": "البريد الإلكتروني مطلوب",
+    "email_invalid": "يجب أن يكون البريد الإلكتروني عنوان بريد إلكتروني صالح",
+    "password_min_length": "يجب أن تحتوي كلمة المرور على 8 أحرف على الأقل",
+    "create": "إنشاء",
+    "refresh": "تحديث",
+    "retry": "إعادة المحاولة",
+    "open_actions": "فتح الإجراءات",
+    "load_more": "تحميل المزيد",
+    "toast_err": "حدث خطأ من فضلك افحص الحقول ",
+    "search_placeholder": "بحث...",
+    "or": "او",
+    "created_at": "تاريخ الإنشاء :",
+    "field_req": "هذا الحقل مطلوب",
+    "no_templates_found": "لاتوجد قوالب ",
+    "min_2_chars": "يجب ألا يقل عن حرفين",
+    "max_100_chars": "يجب ألا يزيد عن 100 حرف"
+  },
+
+  "auth": {
+    "login": {
+      "page_title": "تسجيل الدخول",
+      "title": "تسجيل الدخول",
+      "subtitle": "من فضلك أدخل البيانات التالية للوصول إلى لوحة التحكم",
+      "fields": {
+        "email": {
+          "label": "البريد الإلكتروني",
+          "placeholder": "أدخل البريد الإلكتروني"
+        },
+        "password": {
+          "label": "كلمة المرور",
+          "placeholder": "أدخل كلمة المرور"
+        }
+      },
+      "forgot_password": "نسيت كلمة المرور؟",
+      "submit": "تسجيل الدخول",
+      "errors": {
+        "email_required": "البريد الإلكتروني مطلوب",
+        "password_required": "كلمة المرور مطلوبة"
+      }
+    },
+    "forgot_password": {
+      "page_title": "نسيت كلمة المرور",
+      "title": "نسيت كلمة المرور",
+      "subtitle": "لا تقلق، سنرسل لك تعليمات إعادة التعيين",
+      "fields": {
+        "email": {
+          "label": "البريد الإلكتروني",
+          "placeholder": "أدخل البريد الإلكتروني"
+        }
+      },
+      "submit": "إرسال",
+      "return_to": "العودة إلى",
+      "login_link": "تسجيل الدخول",
+      "errors": {
+        "email_required": "البريد الإلكتروني مطلوب",
+        "invalid_email": "البريد الإلكتروني غير صالح"
+      },
+      "toast": {
+        "otp_sent_successfully": "تم إرسال رمز التحقق بنجاح"
+      }
+    },
+
+    "otp": {
+      "page_title": "رمز التحقق",
+      "title": "رمز التحقق",
+      "subtitle": "أدخل رمز التحقق الذي تم إرساله إلى بريدك الإلكتروني",
+      "fields": {
+        "email": {
+          "label": "البريد الإلكتروني",
+          "placeholder": "أدخل البريد الإلكتروني"
+        },
+        "otp": {
+          "label": "رمز التحقق",
+          "placeholder": "أدخل رمز التحقق"
+        }
+      },
+      "submit": "إرسال",
+      "errors": {
+        "email_required": "البريد الإلكتروني مطلوب",
+        "invalid_email": "البريد الإلكتروني غير صالح",
+        "otp_required": "رمز التحقق مطلوب"
+      },
+      "toast": {
+        "otp_added_successfully": "تم إضافة رمز التحقق بنجاح"
+      }
+    },
+
+    "change_password": {
+      "page_title": "تغيير كلمه المرور",
+      "title": "تغيير كلمة المرور",
+      "subtitle": "يمكنك الآن تحديث كلمة المرور الخاصة بك",
+      "fields": {
+        "password": {
+          "label": "كلمة المرور",
+          "placeholder": "أدخل كلمة المرور"
+        },
+        "confirm_password": {
+          "label": "تأكيد كلمة المرور",
+          "placeholder": "أدخل تأكيد كلمة المرور"
+        }
+      },
+      "submit": "إرسال",
+      "errors": {
+        "password_required": "كلمة المرور مطلوبة",
+        "confirm_password_required": "تأكيد كلمة المرور مطلوب",
+        "passwords_must_match": "كلمتا المرور غير متطابقتين"
+      },
+      "toast": {
+        "password_changed_successfully": "تم تغيير كلمة المرور بنجاح"
+      }
+    }
+  }
+}

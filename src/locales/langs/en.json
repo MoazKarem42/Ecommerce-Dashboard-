@@ -1,0 +1,1982 @@
+{
+  "header": {
+    "lang_ar": "AR",
+    "lang_en": "EN",
+    "lang_tooltip_en": "Switch to English language",
+    "lang_tooltip_ar": "Switch to Arabic language"
+  },
+  "mainMenu": "Main Menu",
+  "navigation": {
+    "dashboard": "Dashboard",
+    "homeDashboard": "Home / Overview",
+    "clinics": "Clinics",
+    "clinic_settings": "Clinic Settings",
+    "users": "Users",
+    "groups": "Groups",
+    "leads": "Leads",
+    "customers": "Customers",
+    "appointments": "Appointments",
+    "prescriptions": "Prescriptions",
+    "medical_records": "Medical Records",
+    "services": "Services",
+    "invoices": "Invoices",
+    "payments": "Payments",
+    "expenses": "Expenses",
+    "ads_management": "Ads Management",
+    "branches": "Branches",
+    "doctors": "Doctors",
+    "patients": "Patients",
+    "reminders": "Reminders & Follow-ups",
+    "assignees": "Assignees",
+    "communication": "Communication",
+    "content_publish": "Content publish",
+    "facebook": "Facebook",
+    "instagram": "Instagram",
+    "todo_list": "To Do List",
+    "campaigns": "Campaigns",
+    "emails": "Emails",
+    "whatsapp": "Whatsapp",
+    "activities": "Activities",
+    "reports": "Reports",
+    "ai_call_agent": "AI Call Agent",
+    "leads_scraper": "Leads Scraper",
+    "knowledge_bank": "Knowledge Bank",
+    "knowledge_base": "Knowledge Base",
+    "assignee_information": "Assignee information",
+    "offers_list": "Offers List",
+    "accounting": "Accounting",
+    "settings": "Settings",
+    "account_settings": "Account Settings"
+  },
+  "pages": {
+    "home_dashboard_title": "Dashboard: Overview",
+    "app_title": "CRM Dashboard: App",
+    "branch_list_title": "Dashboard: Branch List",
+    "doctor_list_title": "Dashboard: Doctor List",
+    "doctor_details_title": "Dashboard: Doctor Details",
+    "patient_list_title": "Dashboard: Patient List",
+    "patient_details_title": "Dashboard: Patient Details",
+    "appointment_list_title": "Dashboard: Appointment List",
+    "appointment_details_title": "Dashboard: Appointment Details",
+    "prescription_list_title": "Dashboard: Prescription List",
+    "prescription_details_title": "Dashboard: Prescription Details",
+    "medical_record_list_title": "Dashboard: Medical Record List",
+    "medical_record_details_title": "Dashboard: Medical Record Details",
+    "service_list_title": "Dashboard: Service List",
+    "service_details_title": "Dashboard: Service Details",
+    "invoice_list_title": "Dashboard: Invoice List",
+    "invoice_details_title": "Dashboard: Invoice Details",
+    "payment_list_title": "Dashboard: Payment List",
+    "payment_details_title": "Dashboard: Payment Details",
+    "expense_list_title": "Dashboard: Expense List",
+    "expense_details_title": "Dashboard: Expense Details",
+    "clinic_list_title": "Dashboard: Clinic List",
+    "clinic_settings_title": "Dashboard: Clinic Settings",
+    "user_list_title": "Dashboard: User List",
+    "groups_list_title": "Dashboard: Groups List",
+    "communications_list_title": "Dashboard: Communications List",
+    "leads_list_title": "Dashboard: Leads List",
+    "leads_details_title": "Dashboard: Lead Details",
+    "customers_list_title": "Dashboard: Customers",
+    "invoices_list_title": "Dashboard: Accounting - Invoices",
+    "account_settings_list_title": "Dashboard: Account Settings",
+    "reports_list_title": "Dashboard: Reports",
+    "content_publish_facebook_title": "Dashboard: Content publish · Facebook",
+    "content_publish_facebook_comments_title": "Dashboard: Content publish · Facebook · Comments",
+    "content_publish_facebook_insights_title": "Dashboard: Content publish · Facebook · Insights",
+    "content_publish_instagram_title": "Dashboard: Content publish · Instagram",
+    "content_publish_instagram_comments_title": "Dashboard: Content publish · Instagram · Comments",
+    "content_publish_instagram_insights_title": "Dashboard: Content publish · Instagram · Insights",
+    "ads_management_list_accounts_title": "Dashboard: Ads Management - List Accounts",
+    "ads_management_campaigns_title": "Dashboard: Ads Management - Campaigns",
+    "ads_management_campaign_details_title": "Dashboard: Ads Management - Campaign Details - Ad Sets",
+    "ads_management_ads_title": "Dashboard: Ads Management - Campaign Details - Ad Sets - Ads",
+    "ads_management_meta_leads_title": "Dashboard: Ads Management - Campaign Details - Ad Sets - Ads - Meta Leads"
+  },
+  "table_pagination": {
+    "show": "Show",
+    "results": "Results"
+  },
+  "home": {
+    "users": "Users",
+    "leads": "Leads",
+    "appointments": "Appointments",
+    "assignees": "Assignees",
+    "in_last_7_days": "in last 7 Days",
+    "pinned_reports": "Pinned Reports",
+    "chart_deleted_successfully": "Chart Deleted Successfully",
+    "something_went_wrong": "Something went wrong!!",
+    "delete_confirmation": "Delete Confirmation",
+    "delete_confirm_message": "Are you sure want to delete?",
+    "yes_delete": "Yes, Delete",
+    "tooltip_users": "{{count}} users",
+    "tooltip_leads": "{{count}} leads",
+    "tooltip_appointments": "{{count}} appointments",
+    "tooltip_assignees": "{{count}} assignees"
+  },
+  "home_dashboard": {
+    "title": "Home Dashboard",
+    "overview": "Overview",
+    "period": "Period",
+    "currency": "EGP",
+    "metrics": {
+      "total_patients": "Total Patients",
+      "new_patients": "New Patients This Month",
+      "todays_appointments": "Today's Appointments",
+      "revenue": "Revenue This Month",
+      "net_profit": "Net Profit This Month",
+      "outstanding": "Outstanding Balance",
+      "expenses": "Expenses This Month",
+      "completed_appointments": "Completed Appointments",
+      "cancelled_appointments": "Cancelled Appointments",
+      "no_show_appointments": "No-show Appointments",
+      "all_time": "All Time",
+      "this_month": "This Month",
+      "today": "Today",
+      "pending_invoices": "Unpaid Invoices"
+    },
+    "charts": {
+      "revenue_trend": {
+        "title": "Revenue Trend",
+        "subtitle": "Daily revenue flow for the selected month",
+        "series_revenue": "Revenue"
+      },
+      "doctor_performance": {
+        "title": "Doctor Performance",
+        "subtitle": "Top doctors by revenue and completed appointments",
+        "series_revenue": "Revenue",
+        "series_appointments": "Appointments"
+      },
+      "revenue_by_branch": {
+        "title": "Revenue by Branch",
+        "subtitle": "Revenue contribution across clinic branches",
+        "series_revenue": "Revenue"
+      },
+      "top_services": {
+        "title": "Top Services",
+        "subtitle": "Most utilized services by billed revenue",
+        "series_revenue": "Revenue",
+        "times_used": "Times Used"
+      },
+      "appointment_status": {
+        "title": "Appointment Status Breakdown",
+        "subtitle": "Proportion of appointment statuses this month",
+        "completed": "Completed",
+        "cancelled": "Cancelled",
+        "no_show": "No-show"
+      }
+    },
+    "filters": {
+      "title": "Filters",
+      "month": "Month",
+      "year": "Year",
+      "branch": "Branch",
+      "all_branches": "All Branches",
+      "all_months": "All Months",
+      "reset": "Reset Filters",
+      "apply": "Apply"
+    },
+    "months": {
+      "1": "January",
+      "2": "February",
+      "3": "March",
+      "4": "April",
+      "5": "May",
+      "6": "June",
+      "7": "July",
+      "8": "August",
+      "9": "September",
+      "10": "October",
+      "11": "November",
+      "12": "December"
+    },
+    "empty": {
+      "no_data": "No data available for this period",
+      "no_doctors": "No doctor performance data found",
+      "no_services": "No top services recorded",
+      "no_branches": "No branch revenue records"
+    },
+    "errors": {
+      "fetch_failed": "Failed to load dashboard statistics. Please try again."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome_back": "Welcome back",
+    "highlights": {
+      "this_month": "this month",
+      "pending_companies": "{{count}} pending companies",
+      "total_sellers": "Total Sellers",
+      "total_buyers": "Total Buyer",
+      "pending_document": "Pending Document",
+      "total_pnpl_request": "Total PNPL Request",
+      "pending_requests": "Pending Requests",
+      "risk_assessments": "Risk Assessments",
+      "total_transactions": "Total Transactions",
+      "total_transaction_value": "Total Transaction Value",
+      "overdue_transactions": "Overdue Transactions"
+    },
+    "pnpl_request_status": {
+      "title": "PNPL Request Status",
+      "subtitle": "Distribution of financing request statuses",
+      "pending": "Pending",
+      "rejected": "Rejected",
+      "approved": "Approved",
+      "req_count": "{{count}} Req"
+    },
+    "risk_distribution": {
+      "title": "Risk Distribution",
+      "subtitle": "Based on {{count}} assessments",
+      "a_low": "A-Low Risk",
+      "c_high": "C – High Risk",
+      "b_moderate": "B – Moderate Risk",
+      "d_critical": "D – Critical Risk"
+    },
+    "transactions_over_time": {
+      "title": "Transactions Over Time",
+      "subtitle_monthly": "Number of transactions per month",
+      "subtitle_yearly": "Number of transactions per year",
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "period_label": "Period",
+      "series_column": "Transactions",
+      "series_line": "Trend"
+    },
+    "industry_distribution": {
+      "title": "Top Industry Distribution",
+      "buyer_title": "Buyer Industry",
+      "seller_title": "Seller Industry",
+      "industries": {
+        "construction": "Construction",
+        "finance": "Finance",
+        "technology": "Technology",
+        "manufacturing": "Manufacturing",
+        "retail": "Retail",
+        "others": "Others"
+      }
+    },
+    "recent_activities": {
+      "title": "Recent Activities",
+      "subtitle": "Recent system updates",
+      "card_1_title": "Ahmed submitted PNPL request – Company A",
+      "card_1_time": "5 min ago",
+      "card_2_title": "Sara approved payment – SAR 45K – Company B",
+      "card_2_time": "20 min ago",
+      "card_3_title": "Ali completed risk assessment – Company C",
+      "card_3_time": "1 hour ago"
+    }
+  },
+  "users": {
+    "title": "Users",
+    "new_user": "New User",
+    "search_placeholder": "Search by name and email",
+    "sort_by": "Sort By",
+    "direction": "Direction",
+    "ascending": "Ascending",
+    "descending": "Descending",
+    "not_found": "No users found",
+    "password_popup_current_label": "Current Password",
+    "password_popup_new_label": "New Password",
+    "toast": {
+      "user_deactivated_toast": "User deactivated successfully",
+      "user_reactivate_toast": "User reactivated successfully",
+      "user_deleted_toast": "User deleted successfully"
+    },
+    "table": {
+      "user": "User",
+      "gender": "Gender",
+      "email": "Email",
+      "status": "Status",
+      "role": "Role",
+      "phone": "Phone"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "unknown": "~"
+    },
+    "status": {
+      "activated": "Activated",
+      "deactivated": "Deactivated"
+    },
+    "sort": {
+      "none": "None",
+      "id": "ID",
+      "username": "Username",
+      "email": "Email",
+      "full_name": "Full Name",
+      "is_active": "Active Status",
+      "date_joined": "Date Joined"
+    },
+    "filter_popup": {
+      "title": "Filter Users",
+      "fields": {
+        "role": {
+          "label": "Role",
+          "placeholder": "Select Role"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select Status"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "activate": "Activate",
+      "assign_permission": "Assign Permission",
+      "deactivate": "Deactivate",
+      "edit": "Edit",
+      "delete": "Delete",
+      "assign_to_group": "Assign to group",
+      "change_password": "Change Password"
+    },
+
+    "confirm": {
+      "delete_title": "Delete Confirmation",
+      "delete_message": "Are you sure want to delete this user?",
+      "yes_delete": "Yes, Delete",
+      "deactivate_title": "Deactivate User",
+      "deactivate_message": "Are you sure you want to deactivate this user?",
+      "yes_deactivate": "Yes, Deactivate",
+      "reactivate_title": "Reactivate User",
+      "reactivate_message": "Are you sure you want to reactivate this user?",
+      "yes_reactivate": "Yes, Reactivate"
+    },
+    "form": {
+      "add_new_user": "Add New User",
+      "edit_user": "Edit User",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "password": "Password",
+      "role": "Role",
+      "clinic": "Clinic",
+      "add_new_user_btn": "Add New User",
+      "user_created_successfully": "User created successfully",
+      "user_updated_successfully": "User updated successfully"
+    },
+    "filter": {
+      "search_placeholder": "Search by user name...",
+      "sort_by_date": "Sort by date",
+      "sort_by_referrals": "Sort by referrals"
+    },
+    "password_popup": {
+      "title": "Change User Password",
+      "label": "Password",
+      "changed_successfully": "Password changed successfully"
+    },
+    "details": {
+      "gender_label": "Gender",
+      "branches_label": "Branches",
+      "departments_label": "Departments",
+      "availability": "Availability",
+      "title": "User Details",
+      "branch": "Branch",
+      "last_login": "Last Login",
+      "password_changed_at": "Password Changed At",
+      "created_at": "Created At",
+      "updated_at": "Updated At",
+      "days": {
+        "saturday": "Saturday",
+        "sunday": "Sunday",
+        "monday": "Monday",
+        "tuesday": "Tuesday",
+        "wednesday": "Wednesday",
+        "thursday": "Thursday",
+        "friday": "Friday"
+      }
+    },
+    "permissions": {
+      "title": "Assign Permission",
+      "list_permissions": "List Permissions",
+      "search_placeholder": "Search Permissions",
+      "all_permissions": "All Permissions",
+      "select_all": "Select All",
+      "loading": "Loading permissions...",
+      "no_available": "No permission available",
+      "no_search_results": "No permissions found matching your search",
+      "updated_successfully": "User permissions updated successfully",
+      "categories": {
+        "create": "Create",
+        "read": "Read",
+        "update": "Update",
+        "delete": "Delete",
+        "other": "Other"
+      }
+    }
+  },
+  "clinics": {
+    "title": "Clinics",
+    "new_clinic": "New Clinic",
+    "search_placeholder": "Search by clinic name...",
+    "not_found": "No clinics found",
+    "settings": {
+      "title": "Clinic Settings",
+      "subtitle": "Manage and update your clinic details",
+      "tabs": {
+        "clinic_info": "Clinic Information"
+      }
+    },
+    "toast": {
+      "clinic_deactivated_toast": "Clinic deactivated successfully",
+      "clinic_reactivate_toast": "Clinic reactivated successfully",
+      "clinic_deleted_toast": "Clinic deactivated successfully"
+    },
+    "table": {
+      "clinic": "Clinic",
+      "email": "Email",
+      "phone": "Phone",
+      "taxNumber": "Tax Number",
+      "status": "Status"
+    },
+    "status": {
+      "activated": "Activated",
+      "deactivated": "Deactivated"
+    },
+    "filter_popup": {
+      "title": "Filter Clinics",
+      "fields": {
+        "status": {
+          "label": "Status",
+          "placeholder": "Select Status"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "activate": "Activate",
+      "deactivate": "Deactivate",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Confirmation",
+      "delete_message": "Are you sure you want to deactivate this clinic?",
+      "yes_delete": "Yes, Delete",
+      "deactivate_title": "Deactivate Clinic",
+      "deactivate_message": "Are you sure you want to deactivate this clinic?",
+      "yes_deactivate": "Yes, Deactivate",
+      "reactivate_title": "Reactivate Clinic",
+      "reactivate_message": "Are you sure you want to reactivate this clinic?",
+      "yes_reactivate": "Yes, Reactivate"
+    },
+    "form": {
+      "add_new_clinic": "Add New Clinic",
+      "edit_clinic": "Edit Clinic",
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone",
+      "taxNumber": "Tax Number",
+      "logo": "Logo URL",
+      "add_new_clinic_btn": "Add New Clinic",
+      "clinic_created_successfully": "Clinic created successfully",
+      "clinic_updated_successfully": "Clinic updated successfully",
+      "phone_invalid": "Invalid Egyptian phone number"
+    },
+    "details": {
+      "title": "Clinic Details",
+      "name": "Clinic Name",
+      "email": "Email",
+      "phone": "Phone",
+      "taxNumber": "Tax Number",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    }
+  },
+  "branches": {
+    "title": "Branches",
+    "new_branch": "New Branch",
+    "search_placeholder": "Search by branch name...",
+    "not_found": "No branches found",
+    "toast": {
+      "branch_created_toast": "Branch created successfully",
+      "branch_updated_toast": "Branch updated successfully",
+      "branch_deleted_toast": "Branch deleted successfully"
+    },
+    "table": {
+      "branch": "Branch",
+      "clinic": "Clinic",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "working_hours": "Working Hours",
+      "working_days": "Working Days" ,
+      "status":"Status"
+    },
+    "filter_popup": {
+      "title": "Filter Branches",
+      "fields": {
+        "clinic": {
+          "label": "Clinic",
+          "placeholder": "Select Clinic"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Branch",
+      "delete_message": "Are you sure you want to permanently delete this branch? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_branch": "Add New Branch",
+      "edit_branch": "Edit Branch",
+      "clinic": "Clinic",
+      "clinic_placeholder": "Select Clinic",
+      "name": "Branch Name",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "working_days": "Working Days",
+      "work_start_time": "Work Start Time",
+      "work_end_time": "Work End Time",
+      "add_new_branch_btn": "Add New Branch",
+      "branch_created_successfully": "Branch created successfully",
+      "branch_updated_successfully": "Branch updated successfully",
+      "phone_invalid": "Invalid Egyptian phone number"
+    },
+    "details": {
+      "title": "Branch Details",
+      "name": "Branch Name",
+      "clinic": "Clinic",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "working_days": "Working Days",
+      "working_hours": "Working Hours",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    },
+    "days": {
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday"
+    }
+  },
+  "doctors": {
+    "title": "Doctors",
+    "new_doctor": "New Doctor",
+    "search_placeholder": "Search by doctor name or specialty...",
+    "not_found": "No doctors found",
+    "toast": {
+      "doctor_created_toast": "Doctor created successfully",
+      "doctor_updated_toast": "Doctor updated successfully",
+      "doctor_deleted_toast": "Doctor deleted successfully"
+    },
+    "table": {
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "specialty": "Specialty",
+      "phone": "Phone",
+      "email": "Email",
+      "fees": "Fees",
+      "consultation_fee": "Consultation",
+      "follow_up_fee": "Follow-Up",
+      "working_hours": "Working Hours",
+      "working_days": "Working Days",
+      "status": "Status"
+    },
+    "filter_popup": {
+      "title": "Filter Doctors",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "specialty": {
+          "label": "Specialty",
+          "placeholder": "Enter Specialty"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select Status"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Doctor",
+      "delete_message": "Are you sure you want to deactivate/delete this doctor? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_doctor": "Add New Doctor",
+      "edit_doctor": "Edit Doctor",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "name": "Doctor Name",
+      "specialty": "Specialty",
+      "email": "Email",
+      "phone": "Phone",
+      "qualification": "Qualification",
+      "license_number": "License Number",
+      "gender": "Gender",
+      "gender_placeholder": "Select Gender",
+      "male": "Male",
+      "female": "Female",
+      "date_of_birth": "Date of Birth",
+      "address": "Address",
+      "bio": "Bio / Description",
+      "consultation_fee": "Consultation Fee",
+      "follow_up_fee": "Follow-Up Fee",
+      "working_days": "Working Days",
+      "work_start_time": "Work Start Time",
+      "work_end_time": "Work End Time",
+      "create_login_account": "Create Login Account for Doctor",
+      "password": "Password",
+      "is_active": "Active Status",
+      "add_new_doctor_btn": "Add New Doctor",
+      "doctor_created_successfully": "Doctor created successfully",
+      "doctor_updated_successfully": "Doctor updated successfully",
+      "phone_invalid": "Invalid Egyptian phone number",
+      "password_min_6": "Password must be at least 6 characters",
+      "email_required_for_account": "Email is required when creating an account",
+      "password_required_for_account": "Password is required when creating an account"
+    },
+    "details": {
+      "title": "Doctor Details",
+      "name": "Doctor Name",
+      "branch": "Branch",
+      "specialty": "Specialty",
+      "email": "Email",
+      "phone": "Phone",
+      "qualification": "Qualification",
+      "license_number": "License Number",
+      "gender": "Gender",
+      "date_of_birth": "Date of Birth",
+      "address": "Address",
+      "bio": "Bio",
+      "consultation_fee": "Consultation Fee",
+      "follow_up_fee": "Follow-Up Fee",
+      "working_days": "Working Days",
+      "working_hours": "Working Hours",
+      "status": "Status",
+      "created_at": "Created At",
+      "updated_at": "Updated At" ,
+    
+  "back_to_doctors": "Back to Doctors",
+  "professional_info": "Professional Information",
+  "contact_info": "Contact Information"
+
+    },
+    "days": {
+      "saturday": "Saturday",
+      "sunday": "Sunday",
+      "monday": "Monday",
+      "tuesday": "Tuesday",
+      "wednesday": "Wednesday",
+      "thursday": "Thursday",
+      "friday": "Friday"
+    },
+    "status": {
+      "active": "Active",
+      "inactive": "Inactive"
+    }
+  },
+  "patients": {
+    "title": "Patients",
+    "new_patient": "New Patient",
+    "search_placeholder": "Search by patient name...",
+    "not_found": "No patients found",
+    "toast": {
+      "patient_created_toast": "Patient created successfully",
+      "patient_updated_toast": "Patient updated successfully",
+      "patient_deleted_toast": "Patient deleted successfully"
+    },
+    "table": {
+      "patient": "Patient",
+      "branch": "Branch",
+      "phone": "Phone",
+      "email": "Email",
+      "gender": "Gender",
+      "date_of_birth": "Date of Birth",
+      "age": "Age",
+      "marital_status": "Marital Status",
+      "national_id": "National ID",
+      "created_by": "Created By"
+    },
+    "filter_popup": {
+      "title": "Filter Patients",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Patient",
+      "delete_message": "Are you sure you want to permanently delete this patient? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_patient": "Add New Patient",
+      "edit_patient": "Edit Patient",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "name": "Patient Name",
+      "phone": "Phone",
+      "email": "Email",
+      "gender": "Gender",
+      "gender_placeholder": "Select Gender",
+      "male": "Male",
+      "female": "Female",
+      "date_of_birth": "Date of Birth",
+      "marital_status": "Marital Status",
+      "marital_status_placeholder": "Select Marital Status",
+      "single": "Single",
+      "married": "Married",
+      "national_id": "National ID",
+      "address": "Address",
+      "notes": "Notes",
+      "photo": "Patient Photo",
+      "add_new_patient_btn": "Add New Patient",
+      "patient_created_successfully": "Patient created successfully",
+      "patient_updated_successfully": "Patient updated successfully",
+      "phone_invalid": "Invalid Egyptian phone number",
+      "national_id_invalid": "National ID must be exactly 14 digits"
+    },
+    "details": {
+      "title": "Patient Details",
+      "name": "Patient Name",
+      "branch": "Branch",
+      "phone": "Phone",
+      "email": "Email",
+      "gender": "Gender",
+      "date_of_birth": "Date of Birth",
+      "age": "Age",
+      "marital_status": "Marital Status",
+      "national_id": "National ID",
+      "address": "Address",
+      "notes": "Notes",
+      "created_by": "Created By",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    },
+    "gender": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "marital_status": {
+      "single": "Single",
+      "married": "Married"
+    },
+    "statement": {
+      "tabTitle": "Account Statement",
+      "summary": {
+        "totalBilled": "Total Billed",
+        "totalPaid": "Total Paid",
+        "balanceDue": "Balance Due",
+        "cleared": "Cleared",
+        "due": "Due"
+      },
+      "timelineTitle": "Financial Timeline",
+      "invoice": "Invoice",
+      "payment": "Payment",
+      "date": "Date",
+      "reference": "Reference",
+      "doctor": "Doctor",
+      "service": "Service",
+      "services": "Services",
+      "billed": "Billed",
+      "paid": "Paid",
+      "remaining": "Remaining",
+      "method": "Payment Method",
+      "status": "Status",
+      "empty": "No financial transactions found for this patient",
+      "empty_desc": "There are no invoices or payment receipts recorded yet.",
+      "error": "Failed to load account statement"
+    }
+  },
+  "appointments": {
+    "title": "Appointments",
+    "new_appointment": "New Appointment",
+    "quick_medical_record": "Quick Medical Record",
+    "quick_record_modal": {
+      "title": "Create Medical Record from Appointment",
+      "subtitle": "Select a confirmed appointment to automatically extract core patient and doctor details into a new medical record.",
+      "select_appointment": "Confirmed Appointment",
+      "appointment_placeholder": "Choose a confirmed appointment...",
+      "no_confirmed_appointments": "No confirmed appointments available",
+      "appointment_info": "Appointment Summary",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "date_time": "Date & Time",
+      "reason": "Reason",
+      "record_details": "Medical Record Details",
+      "title_label": "Record Title",
+      "title_placeholder": "e.g. Follow-up Consultation",
+      "visit_date": "Visit Date",
+      "diagnosis": "Diagnosis (Optional)",
+      "diagnosis_placeholder": "Enter patient diagnosis or clinical assessment...",
+      "notes": "Clinical Notes (Optional)",
+      "notes_placeholder": "Enter clinical observations, prescription advice, or examination notes...",
+      "attachments_notice": "Note: File and image attachments are not supported in this quick modal. You can add attachments later directly from the Medical Record edit page.",
+      "create_btn": "Create Medical Record",
+      "success_toast": "Medical record created successfully from appointment"
+    },
+    "search_placeholder": "Search by patient or doctor name...",
+    "not_found": "No appointments found",
+    "toast": {
+      "appointment_created_toast": "Appointment created successfully",
+      "appointment_updated_toast": "Appointment updated successfully",
+      "appointment_cancelled_toast": "Appointment cancelled successfully"
+    },
+    "table": {
+      "appointment": "Appointment",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "date": "Date",
+      "time": "Time",
+      "duration": "Duration",
+      "type": "Type",
+      "fee": "Fee",
+      "status": "Status"
+    },
+    "filter_popup": {
+      "title": "Filter Appointments",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "doctor": {
+          "label": "Doctor",
+          "placeholder": "Select Doctor"
+        },
+        "patient": {
+          "label": "Patient",
+          "placeholder": "Select Patient"
+        },
+        "status": {
+          "label": "Status",
+          "placeholder": "Select Status"
+        },
+        "type": {
+          "label": "Type",
+          "placeholder": "Select Type"
+        },
+        "date": {
+          "label": "Date",
+          "placeholder": "Select Date"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "cancel": "Cancel Appointment"
+    },
+    "confirm": {
+      "cancel_title": "Cancel Appointment",
+      "cancel_message": "Are you sure you want to cancel this appointment?",
+      "yes_cancel": "Yes, Cancel"
+    },
+    "form": {
+      "add_new_appointment": "Add New Appointment",
+      "edit_appointment": "Edit Appointment",
+      "patient": "Patient",
+      "patient_placeholder": "Select Patient",
+      "doctor": "Doctor",
+      "doctor_placeholder": "Select Doctor",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "date": "Appointment Date",
+      "start_time": "Start Time",
+      "end_time": "End Time",
+      "duration": "Duration (Minutes)",
+      "type": "Appointment Type",
+      "type_placeholder": "Select Type",
+      "status": "Status",
+      "status_placeholder": "Select Status",
+      "fee": "Fee (EGP)",
+      "reason": "Reason for Visit",
+      "notes": "Notes",
+      "add_new_appointment_btn": "Book Appointment",
+      "appointment_created_successfully": "Appointment booked successfully",
+      "appointment_updated_successfully": "Appointment updated successfully",
+      "duration_min_5": "Duration must be at least 5 minutes",
+      "fee_min_0": "Fee cannot be negative",
+      "day_unavailable": "Selected doctor is not available on this day",
+      "time_unavailable": "Selected time is outside the doctor's working hours",
+      "doctor_schedule": "Doctor Schedule",
+      "working_hours": "Working Hours",
+      "working_days": "Working Days",
+      "doctor_busy_error": "The doctor already has an appointment scheduled during this time slot. Please select another time."
+    },
+    "summary": {
+      "total_appointments": "Total Appointments",
+      "all_appointments": "All recorded visits",
+      "completed": "Completed",
+      "completed_desc": "Completed visits",
+      "upcoming": "Upcoming / Scheduled",
+      "upcoming_desc": "Scheduled & confirmed",
+      "cancelled": "Cancelled",
+      "no_show": "No-show"
+    },
+    "details": {
+      "title": "Appointment Details",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "date": "Date",
+      "time": "Time",
+      "duration": "Duration",
+      "type": "Type",
+      "status": "Status",
+      "fee": "Fee",
+      "reason": "Reason",
+      "notes": "Notes",
+      "created_by": "Booked By",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    },
+    "status": {
+      "scheduled": "Scheduled",
+      "confirmed": "Confirmed",
+      "checked_in": "Checked In",
+      "in_progress": "In Progress",
+      "completed": "Completed",
+      "cancelled": "Cancelled",
+      "no_show": "No Show"
+    },
+    "type": {
+      "consultation": "Consultation",
+      "follow_up": "Follow-Up",
+      "treatment": "Treatment",
+      "procedure": "Procedure",
+      "emergency": "Emergency",
+      "other": "Other"
+    }
+  },
+
+  "prescriptions": {
+    "title": "Prescriptions",
+    "new_prescription": "New Prescription",
+    "search_placeholder": "Search by patient or doctor name...",
+    "not_found": "No prescriptions found",
+    "toast": {
+      "prescription_created_toast": "Prescription created successfully",
+      "prescription_updated_toast": "Prescription updated successfully",
+      "prescription_deleted_toast": "Prescription deleted successfully",
+      "whatsapp_sent_toast": "Prescription sent via WhatsApp successfully",
+      "pdf_generated_toast": "Prescription PDF generated successfully"
+    },
+    "table": {
+      "prescription": "Prescription",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "prescription_date": "Prescription Date",
+      "medicines": "Medicines",
+      "medicines_count": "{{count}} Medicines"
+    },
+    "filter_popup": {
+      "title": "Filter Prescriptions",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "doctor": {
+          "label": "Doctor",
+          "placeholder": "Select Doctor"
+        },
+        "patient": {
+          "label": "Patient",
+          "placeholder": "Select Patient"
+        },
+        "date": {
+          "label": "Prescription Date",
+          "placeholder": "Select Date"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete Prescription",
+      "download_pdf": "Download PDF",
+      "view_pdf": "View PDF",
+      "send_whatsapp": "Send via WhatsApp"
+    },
+    "confirm": {
+      "delete_title": "Delete Prescription",
+      "delete_message": "Are you sure you want to permanently delete this prescription? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_prescription": "Add New Prescription",
+      "edit_prescription": "Edit Prescription",
+      "patient": "Patient",
+      "patient_placeholder": "Select Patient",
+      "doctor": "Doctor",
+      "doctor_placeholder": "Select Doctor",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "prescription_date": "Prescription Date",
+      "medicines": "Medicines",
+      "add_medicine": "Add Medicine",
+      "remove_medicine": "Remove",
+      "medicine_name": "Medicine Name",
+      "medicine_name_placeholder": "Enter medicine name",
+      "times_per_day": "Times Per Day",
+      "at_least_one_medicine": "Prescription must contain at least one medicine",
+      "medicine_name_required": "Medicine name is required",
+      "times_per_day_min": "Times per day must be at least 1",
+      "add_new_prescription_btn": "Create Prescription",
+      "prescription_created_successfully": "Prescription created successfully",
+      "prescription_updated_successfully": "Prescription updated successfully"
+    },
+    "details": {
+      "title": "Prescription Details",
+      "prescription_id": "Prescription ID",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "date": "Prescription Date",
+      "medicines": "Prescribed Medicines",
+      "medicine_name": "Medicine Name",
+      "times_per_day": "Times Per Day",
+      "times_daily": "{{count}} times / day",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    },
+    "whatsapp_dialog": {
+      "title": "Send Prescription via WhatsApp",
+      "description": "Send prescription details directly to the patient's phone or a custom phone number via WhatsApp.",
+      "phone_label": "WhatsApp Phone Number",
+      "phone_placeholder": "e.g. +201012345678",
+      "phone_required": "Phone number is required",
+      "send_button": "Send via WhatsApp",
+      "open_chat": "Open WhatsApp Chat"
+    }
+  },
+
+  "reminders": {
+    "title": "Reminders & Follow-ups",
+    "new_reminder": "Add Reminder",
+    "details_title": "Reminder Details",
+    "search_placeholder": "Search patient or message...",
+    "empty_column": "Drag cards here",
+    "sent_at": "Sent At",
+    "tabs": {
+      "all": "All Reminders",
+      "due": "Due Today / Overdue"
+    },
+    "status": {
+      "pending": "Pending",
+      "sent": "Sent",
+      "cancelled": "Cancelled"
+    },
+    "badges": {
+      "due": "Due Today",
+      "sent": "Sent"
+    },
+    "types": {
+      "appointment": "Appointment",
+      "follow_up": "Follow-up",
+      "custom": "Custom"
+    },
+    "actions": {
+      "create": "Create Reminder",
+      "send_whatsapp": "Send WhatsApp",
+      "mark_as_sent": "Mark as Sent",
+      "cancel_reminder": "Cancel Reminder",
+      "confirm_cancel": "Yes, Cancel Reminder"
+    },
+    "form": {
+      "add_title": "Add Reminder",
+      "edit_title": "Edit Reminder",
+      "patient": "Patient",
+      "select_patient": "Select Patient",
+      "branch": "Branch",
+      "select_branch": "Select Branch",
+      "doctor": "Doctor (Optional)",
+      "select_doctor": "Select Doctor",
+      "type": "Reminder Type",
+      "appointment": "Linked Appointment",
+      "select_appointment": "Select Appointment",
+      "reminder_date": "Reminder Due Date",
+      "message": "Custom Message (Optional)",
+      "message_placeholder": "Leave empty to auto-generate a professional WhatsApp notification message"
+    },
+    "whatsapp_dialog": {
+      "title": "Send Reminder via WhatsApp",
+      "description": "Send an automated, professional WhatsApp reminder notification directly to the patient.",
+      "phone_label": "Recipient Phone Number",
+      "phone_placeholder": "e.g. 01012345678",
+      "send_button": "Send via WhatsApp"
+    },
+    "cancel_dialog": {
+      "title": "Cancel Reminder",
+      "content": "Are you sure you want to cancel this reminder? You can reactivate or view it under the Cancelled column anytime."
+    },
+    "toast": {
+      "created": "Reminder created successfully",
+      "updated": "Reminder updated successfully",
+      "cancelled": "Reminder cancelled successfully",
+      "status_updated": "Reminder status updated successfully",
+      "whatsapp_sent": "WhatsApp reminder sent successfully"
+    }
+  },
+
+  "medical_records": {
+    "title": "Medical Records",
+    "new_record": "New Medical Record",
+    "search_placeholder": "Search title, diagnosis, or notes...",
+    "not_found": "No medical records found",
+    "toast": {
+      "record_created_toast": "Medical record created successfully",
+      "record_updated_toast": "Medical record updated successfully",
+      "record_deleted_toast": "Medical record moved to trash",
+      "record_restored_toast": "Medical record restored successfully",
+      "attachment_deleted_toast": "Attachment deleted successfully"
+    },
+    "table": {
+      "record": "Record",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "clinic": "Clinic",
+      "branch": "Branch",
+      "visit_date": "Visit Date",
+      "diagnosis": "Diagnosis",
+      "attachments": "Attachments",
+      "attachments_count": "{{count}} Files",
+      "is_printed": "Printed",
+      "status": "Status",
+      "active": "Active",
+      "deleted": "Deleted"
+    },
+    "filter_popup": {
+      "title": "Filter Medical Records",
+      "fields": {
+        "clinic": {
+          "label": "Clinic",
+          "placeholder": "Select Clinic"
+        },
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "patient": {
+          "label": "Patient",
+          "placeholder": "Select Patient"
+        },
+        "doctor": {
+          "label": "Doctor",
+          "placeholder": "Select Doctor"
+        },
+        "date": {
+          "label": "Visit Date",
+          "placeholder": "Select Date"
+        },
+        "is_printed": {
+          "label": "Print Status",
+          "placeholder": "All Statuses",
+          "all": "All",
+          "printed": "Printed",
+          "not_printed": "Not Printed"
+        },
+        "scope": {
+          "label": "Record Status",
+          "placeholder": "Select Scope",
+          "active_only": "Active Only",
+          "all_records": "All (Include Deleted)",
+          "deleted_only": "Deleted Only"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "restore": "Restore Record"
+    },
+    "confirm": {
+      "delete_title": "Move Record to Trash",
+      "delete_message": "Are you sure you want to move this medical record to the trash? You can restore it later.",
+      "yes_delete": "Yes, Delete",
+      "restore_title": "Restore Medical Record",
+      "restore_message": "Are you sure you want to restore this medical record to active status?",
+      "yes_restore": "Yes, Restore",
+      "delete_attachment_title": "Delete Attachment",
+      "delete_attachment_message": "Are you sure you want to permanently delete this attachment file?",
+      "yes_delete_attachment": "Yes, Delete File"
+    },
+    "form": {
+      "add_new_record": "Add New Medical Record",
+      "edit_record": "Edit Medical Record",
+      "clinic": "Clinic",
+      "clinic_placeholder": "Select Clinic",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch (Optional)",
+      "patient": "Patient",
+      "patient_placeholder": "Select Patient",
+      "doctor": "Doctor",
+      "doctor_placeholder": "Select Doctor",
+      "appointment": "Associated Appointment",
+      "appointment_placeholder": "Select Appointment (Optional)",
+      "title": "Record Title",
+      "title_placeholder": "e.g. Annual Checkup or Follow-up Consultation",
+      "visit_date": "Visit Date",
+      "diagnosis": "Diagnosis",
+      "diagnosis_placeholder": "Enter patient diagnosis...",
+      "note": "Notes & Observations",
+      "note_placeholder": "Enter detailed clinical notes...",
+      "is_printed": "Mark as Printed",
+      "attachments": "Attachments",
+      "attachments_dropzone_title": "Upload Attachments (Images, PDFs - Max 10)",
+      "existing_attachments": "Current Attachments",
+      "new_attachments": "New Files to Upload",
+      "max_attachments_warning": "You can upload up to 10 files in total.",
+      "add_new_record_btn": "Create Record",
+      "record_created_successfully": "Medical record created successfully",
+      "record_updated_successfully": "Medical record updated successfully"
+    },
+    "details": {
+      "title": "Medical Record Details",
+      "record_id": "Record ID",
+      "patient_info": "Patient Information",
+      "doctor_info": "Doctor Information",
+      "clinic_info": "Clinic Information",
+      "visit_date": "Visit Date",
+      "diagnosis": "Diagnosis",
+      "notes": "Notes & Findings",
+      "print_status": "Print Status",
+      "printed": "Printed",
+      "not_printed": "Not Printed",
+      "record_status": "Record Status",
+      "deleted_at": "Deleted At",
+      "attachments": "Attachments",
+      "no_attachments": "No attachments uploaded for this record",
+      "download_file": "Download File",
+      "delete_attachment": "Delete Attachment",
+      "created_at": "Created At",
+      "updated_at": "Updated At"
+    }
+  },
+
+  "services": {
+    "title": "Services",
+    "new_service": "New Service",
+    "search_placeholder": "Search service name...",
+    "not_found": "No services found",
+    "toast": {
+      "service_created_toast": "Service created successfully",
+      "service_updated_toast": "Service updated successfully",
+      "service_deleted_toast": "Service deleted successfully"
+    },
+    "categories": {
+      "all": "All Categories",
+      "general": "General",
+      "consultation": "Consultation",
+      "dental": "Dental",
+      "lab": "Laboratory",
+      "surgery": "Surgery",
+      "radiology": "Radiology",
+      "pediatrics": "Pediatrics",
+      "dermatology": "Dermatology",
+      "other": "Other"
+    },
+    "table": {
+      "name": "Service",
+      "category": "Category",
+      "branch": "Branch",
+      "price": "Price",
+      "duration": "Duration",
+      "description": "Description",
+      "minutes": "mins",
+      "actions": "Actions"
+    },
+    "filter_popup": {
+      "title": "Filter Services",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "category": {
+          "label": "Category",
+          "placeholder": "Select Category"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Service",
+      "delete_message": "Are you sure you want to permanently delete this service? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_service": "Add New Service",
+      "edit_service": "Edit Service",
+      "name": "Service Name",
+      "name_placeholder": "Enter service name (e.g. Dental Checkup)",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "category": "Category",
+      "category_placeholder": "Select Category",
+      "price": "Price",
+      "price_placeholder": "0.00",
+      "duration": "Duration (Minutes)",
+      "duration_placeholder": "30",
+      "description": "Description",
+      "description_placeholder": "Enter optional service description...",
+      "cancel": "Cancel",
+      "create": "Create Service",
+      "update": "Save Changes",
+      "validation": {
+        "name_required": "Service name is required",
+        "name_min": "Name must be at least 2 characters",
+        "name_max": "Name must not exceed 100 characters",
+        "branch_required": "Branch is required",
+        "price_required": "Price is required",
+        "price_number": "Price must be a valid number",
+        "price_min": "Price cannot be negative",
+        "duration_number": "Duration must be a number",
+        "duration_min": "Duration cannot be negative"
+      }
+    },
+    "details": {
+      "title": "Service Details",
+      "service_info": "Service Information",
+      "name": "Service Name",
+      "category": "Category",
+      "price": "Price",
+      "duration": "Duration",
+      "branch_info": "Branch Information",
+      "branch": "Branch",
+      "phone": "Phone",
+      "address": "Address",
+      "description": "Description",
+      "no_description": "No description provided",
+      "created_at": "Created At",
+      "updated_at": "Updated At",
+      "edit_service": "Edit Service",
+      "close": "Close"
+    }
+  },
+
+  "invoices": {
+    "title": "Invoices",
+    "new_invoice": "New Invoice",
+    "search_placeholder": "Search invoice number...",
+    "not_found": "No invoices found",
+    "toast": {
+      "invoice_created_toast": "Invoice created successfully",
+      "invoice_updated_toast": "Invoice updated successfully",
+      "invoice_deleted_toast": "Invoice deleted successfully",
+      "pdf_generated_toast": "Invoice PDF downloaded successfully"
+    },
+    "status": {
+      "all": "All Statuses",
+      "unpaid": "Unpaid",
+      "partially_paid": "Partially Paid",
+      "paid": "Paid"
+    },
+    "table": {
+      "invoice_number": "Invoice #",
+      "patient": "Patient",
+      "doctor": "Doctor",
+      "branch": "Branch",
+      "service": "Service",
+      "price": "Price",
+      "discount": "Discount",
+      "total": "Total",
+      "paid": "Paid",
+      "remaining": "Remaining",
+      "status": "Status",
+      "issue_date": "Issue Date",
+      "actions": "Actions"
+    },
+    "filter_popup": {
+      "title": "Filter Invoices",
+      "fields": {
+        "patient": {
+          "label": "Patient",
+          "placeholder": "Select Patient"
+        },
+        "doctor": {
+          "label": "Doctor",
+          "placeholder": "Select Doctor"
+        },
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "service": {
+          "label": "Service",
+          "placeholder": "Select Service"
+        },
+        "status": {
+          "label": "Invoice Status",
+          "placeholder": "Select Status"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "download_pdf": "Download PDF",
+      "view_pdf": "View PDF"
+    },
+    "confirm": {
+      "delete_title": "Delete Invoice",
+      "delete_message": "Are you sure you want to permanently delete this invoice? This action cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_invoice": "Add New Invoice",
+      "edit_invoice": "Edit Invoice",
+      "patient": "Patient",
+      "patient_placeholder": "Select Patient",
+      "doctor": "Doctor",
+      "doctor_placeholder": "Select Doctor (Optional)",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "appointment": "Appointment",
+      "appointment_placeholder": "Select Appointment (Optional)",
+      "service": "Service",
+      "service_placeholder": "Select Service",
+      "price": "Price",
+      "price_placeholder": "0.00",
+      "discount": "Discount",
+      "discount_placeholder": "0.00",
+      "total": "Total Amount",
+      "paid_amount": "Paid Amount",
+      "paid_amount_placeholder": "0.00",
+      "remaining_amount": "Remaining Balance",
+      "notes": "Notes",
+      "notes_placeholder": "Enter optional invoice notes...",
+      "cancel": "Cancel",
+      "create": "Create Invoice",
+      "update": "Save Changes",
+      "validation": {
+        "patient_required": "Patient is required",
+        "branch_required": "Branch is required",
+        "service_required": "Service is required",
+        "price_required": "Price is required",
+        "price_number": "Price must be a valid number",
+        "price_min": "Price cannot be negative",
+        "discount_number": "Discount must be a valid number",
+        "discount_min": "Discount cannot be negative",
+        "paid_amount_number": "Paid amount must be a valid number",
+        "paid_amount_min": "Paid amount cannot be negative"
+      }
+    },
+    "details": {
+      "title": "Invoice Details",
+      "invoice_info": "Invoice Information",
+      "invoice_number": "Invoice #",
+      "issue_date": "Issue Date",
+      "status": "Payment Status",
+      "patient_info": "Patient Details",
+      "doctor_info": "Doctor Details",
+      "branch_info": "Branch Details",
+      "appointment_info": "Appointment Details",
+      "service_info": "Service Rendered",
+      "financial_summary": "Financial Summary",
+      "price": "Unit Price",
+      "discount": "Discount",
+      "total": "Net Total",
+      "paid_amount": "Paid Amount",
+      "remaining_amount": "Balance Due",
+      "notes": "Notes",
+      "no_notes": "No notes provided",
+      "created_at": "Created At",
+      "updated_at": "Updated At",
+      "download_pdf": "Download PDF",
+      "close": "Close"
+    }
+  },
+
+  "payments": {
+    "title": "Payments",
+    "new_payment": "New Payment",
+    "search_placeholder": "Search payment or patient...",
+    "not_found": "No payments found",
+    "methods": {
+      "all": "All Methods",
+      "cash": "Cash",
+      "card": "Credit/Debit Card",
+      "bank_transfer": "Bank Transfer",
+      "online": "Online Payment"
+    },
+    "toast": {
+      "payment_created_toast": "Payment recorded successfully",
+      "payment_updated_toast": "Payment updated successfully",
+      "payment_deleted_toast": "Payment deleted successfully"
+    },
+    "table": {
+      "payment_id": "Payment #",
+      "patient": "Patient",
+      "invoice": "Invoice",
+      "amount": "Amount Paid",
+      "method": "Payment Method",
+      "date": "Payment Date",
+      "actions": "Actions"
+    },
+    "filter_popup": {
+      "title": "Filter Payments",
+      "fields": {
+        "invoice": {
+          "label": "Invoice",
+          "placeholder": "Select Invoice"
+        },
+        "patient": {
+          "label": "Patient",
+          "placeholder": "Select Patient"
+        },
+        "payment_method": {
+          "label": "Payment Method",
+          "placeholder": "Select Method"
+        },
+        "start_date": {
+          "label": "From Date"
+        },
+        "end_date": {
+          "label": "To Date"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirm": {
+      "delete_title": "Delete Payment",
+      "delete_message": "Are you sure you want to permanently delete this payment? This action will adjust the invoice balance and cannot be undone.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_payment": "Record New Payment",
+      "edit_payment": "Edit Payment",
+      "invoice": "Invoice",
+      "invoice_placeholder": "Select Invoice",
+      "patient": "Patient",
+      "patient_placeholder": "Select Patient",
+      "amount": "Payment Amount",
+      "amount_placeholder": "0.00",
+      "payment_method": "Payment Method",
+      "payment_method_placeholder": "Select Payment Method",
+      "payment_date": "Payment Date",
+      "notes": "Notes",
+      "notes_placeholder": "Enter optional payment notes...",
+      "cancel": "Cancel",
+      "create": "Record Payment",
+      "update": "Save Changes",
+      "invoice_summary": {
+        "title": "Linked Invoice Summary",
+        "total": "Total Amount",
+        "already_paid": "Already Paid",
+        "remaining_due": "Remaining Balance"
+      },
+      "validation": {
+        "invoice_required": "Invoice is required",
+        "patient_required": "Patient is required",
+        "amount_required": "Amount is required",
+        "amount_number": "Amount must be a valid number",
+        "amount_min": "Amount must be at least 1",
+        "amount_exceeds_remaining": "Amount cannot exceed the invoice remaining balance"
+      }
+    },
+    "details": {
+      "title": "Payment Details",
+      "payment_info": "Payment Information",
+      "payment_id": "Payment #",
+      "payment_date": "Payment Date",
+      "payment_method": "Payment Method",
+      "amount_paid": "Amount Paid",
+      "invoice_info": "Linked Invoice Details",
+      "invoice_number": "Invoice #",
+      "invoice_status": "Invoice Status",
+      "invoice_total": "Invoice Total",
+      "invoice_remaining": "Remaining Balance Due",
+      "patient_info": "Patient Details",
+      "notes": "Notes",
+      "no_notes": "No notes recorded",
+      "created_by": "Recorded By",
+      "created_at": "Created At",
+      "updated_at": "Updated At",
+      "close": "Close"
+    }
+  },
+
+  "expenses": {
+    "title": "Expenses",
+    "new_expense": "New Expense",
+    "search_placeholder": "Search expenses by title or description...",
+    "not_found": "No expenses found",
+    "summary": {
+      "total_expenses": "Total Expenses",
+      "total_count": "Total Transactions",
+      "top_category": "Top Category",
+      "top_payment_method": "Top Payment Method",
+      "no_data": "No expense data"
+    },
+    "categories": {
+      "all": "All Categories",
+      "rent": "Rent",
+      "salaries": "Salaries",
+      "utilities": "Utilities",
+      "medical_supplies": "Medical Supplies",
+      "office_supplies": "Office Supplies",
+      "maintenance": "Maintenance",
+      "marketing": "Marketing",
+      "taxes": "Taxes",
+      "other": "Other"
+    },
+    "methods": {
+      "all": "All Methods",
+      "cash": "Cash",
+      "card": "Credit/Debit Card",
+      "bank_transfer": "Bank Transfer",
+      "check": "Check",
+      "online": "Online",
+      "other": "Other"
+    },
+    "toast": {
+      "expense_created_toast": "Expense created successfully",
+      "expense_updated_toast": "Expense updated successfully",
+      "expense_deleted_toast": "Expense deleted successfully"
+    },
+    "table": {
+      "expense_id": "Ref #",
+      "title": "Title",
+      "branch": "Branch",
+      "amount": "Amount",
+      "category": "Category",
+      "date": "Date",
+      "method": "Payment Method",
+      "receipt": "Receipt",
+      "actions": "Actions"
+    },
+    "filter_popup": {
+      "title": "Filter Expenses",
+      "fields": {
+        "branch": {
+          "label": "Branch",
+          "placeholder": "Select Branch"
+        },
+        "category": {
+          "label": "Category",
+          "placeholder": "Select Category"
+        },
+        "payment_method": {
+          "label": "Payment Method",
+          "placeholder": "Select Method"
+        },
+        "start_date": {
+          "label": "From Date"
+        },
+        "end_date": {
+          "label": "To Date"
+        }
+      },
+      "buttons": {
+        "clear_all": "Clear All",
+        "cancel": "Cancel",
+        "filter": "Apply Filter"
+      }
+    },
+    "actions": {
+      "view_details": "View Details",
+      "edit": "Edit",
+      "delete": "Delete",
+      "view_receipt": "View Receipt"
+    },
+    "confirm": {
+      "delete_title": "Delete Expense",
+      "delete_message": "Are you sure you want to permanently delete this expense? This action cannot be undone and will remove the receipt image.",
+      "yes_delete": "Yes, Delete"
+    },
+    "form": {
+      "add_new_expense": "Add New Expense",
+      "edit_expense": "Edit Expense",
+      "branch": "Branch",
+      "branch_placeholder": "Select Branch",
+      "title": "Expense Title",
+      "title_placeholder": "e.g. Clinic Rent, Electricity Bill...",
+      "amount": "Amount",
+      "amount_placeholder": "0.00",
+      "category": "Category",
+      "category_placeholder": "Select Category (Optional)",
+      "date": "Expense Date",
+      "payment_method": "Payment Method",
+      "payment_method_placeholder": "Select Payment Method (Optional)",
+      "receipt_number": "Receipt Number",
+      "receipt_number_placeholder": "e.g. REC-10293 (Optional)",
+      "description": "Description",
+      "description_placeholder": "Enter additional details or notes (Optional)...",
+      "receipt_image": "Receipt Image",
+      "receipt_image_placeholder": "Drop receipt image here, or browse",
+      "receipt_image_hint": "Allowed *.jpeg, *.jpg, *.png, *.webp (max 10MB)",
+      "remove_image": "Remove Receipt",
+      "cancel": "Cancel",
+      "create": "Create Expense",
+      "update": "Save Changes",
+      "validation": {
+        "branch_required": "Branch is required",
+        "title_required": "Title is required",
+        "amount_required": "Amount is required",
+        "amount_number": "Amount must be a valid number",
+        "amount_min": "Amount must be at least 0.01"
+      }
+    },
+    "details": {
+      "title": "Expense Details",
+      "expense_info": "Expense Information",
+      "expense_ref": "Reference #",
+      "amount": "Total Amount",
+      "branch": "Branch",
+      "category": "Category",
+      "date": "Expense Date",
+      "payment_method": "Payment Method",
+      "receipt_number": "Receipt Number",
+      "description": "Description / Notes",
+      "no_description": "No description provided",
+      "receipt_image": "Receipt Attachment",
+      "no_receipt": "No receipt image attached",
+      "view_original_image": "Open Full Receipt",
+      "created_by": "Recorded By",
+      "created_at": "Created At",
+      "updated_at": "Updated At",
+      "close": "Close"
+    }
+  },
+
+  "common": {
+    "darkMode": "Dark Mode",
+    "activated": "Activated",
+    "deactivated": "Deactivated",
+    "uploaded":"Uploaded",
+    "uploading":"Uploading",
+    "view":"View Details" ,
+"edit":"Edit" ,
+"status":"Status" ,
+"close":"Close" ,
+"total":"Total",
+    "currency":"EGP",
+    "cancel": "Cancel",
+    "save": "Save",
+    "update": "Update",
+    "logout": "Logout",
+    "home": "Home",
+    "mark_read": "Mark as read",
+    "mark_all_read": "Mark all as read",
+    "notifications": "Notifications",
+    "unread": "unread",
+    "all_read": "All caught up",
+    "no_notifications": "No notifications",
+    "no_notifications_desc": "You have no notifications at this time.",
+    "all_notifications_marked_read": "All notifications marked as read",
+    "failed_to_mark_all_read": "Failed to mark all as read",
+    "toast_create_template": "Template created successfully",
+    "preview": "Preview",
+    "upload": "Upload File",
+    "save_changes": "Save Changes",
+    "filter": "Filter",
+    "clear": "Clear",
+    "delete": "Delete",
+    "add": "Add",
+    "yes_delete": "Yes, Delete",
+    "delete_confirmation": "Delete Confirmation",
+    "delete_confirm_message": "Are you sure want to delete?",
+    "something_went_wrong": "Something went wrong!!",
+    "check_form_fields": "Please check the form fields",
+    "required_field": "This field is required",
+    "email_required": "Email is required",
+    "email_invalid": "Email must be a valid email address",
+    "password_min_length": "Password must contain at least 8 characters",
+    "create": "Create",
+    "refresh": "Refresh",
+    "retry": "Retry",
+    "open_actions": "Open actions",
+    "load_more": "Load More",
+    "toast_err": "Something went wrong , check the form fields ",
+    "search_placeholder": "Search...",
+    "or": "OR",
+    "created_at": "Created At ",
+    "field_req": "This field is required",
+    "no_templates_found": "No templates found",
+    "min_2_chars": "Must be at least 2 characters",
+    "max_100_chars": "Must be at most 100 characters"
+  },
+
+  "auth": {
+    "login": {
+      "page_title": "Jwt : Login",
+      "title": "Login",
+      "subtitle": "Please enter below details to access the dashboard",
+      "fields": {
+        "email": {
+          "label": "Email Address",
+          "placeholder": "Enter Email Address"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Enter Password"
+        }
+      },
+      "forgot_password": "Forgot password?",
+      "submit": "Login",
+      "errors": {
+        "email_required": "Email Address is required",
+        "password_required": "Password is required"
+      }
+    },
+    "forgot_password": {
+      "page_title": " Jwt : Forget Password",
+      "title": "Forgot Password",
+      "subtitle": "No worries, we'll send you reset instructions",
+      "fields": {
+        "email": {
+          "label": "Email Address",
+          "placeholder": "Enter Email Address"
+        }
+      },
+      "submit": "Submit",
+      "return_to": "Return to",
+      "login_link": "Login",
+      "errors": {
+        "email_required": "Email Address is required",
+        "invalid_email": "Invalid email"
+      },
+      "toast": {
+        "otp_sent_successfully": "Otp Sent successfully"
+      }
+    },
+
+    "otp": {
+      "page_title": "Jwt : Otp",
+      "title": "Otp",
+      "subtitle": "Enter the OTP that was sent to your email",
+      "fields": {
+        "email": {
+          "label": "Email Address",
+          "placeholder": "Enter Email Address"
+        },
+        "otp": {
+          "label": "Otp",
+          "placeholder": "Enter Otp"
+        }
+      },
+      "submit": "Submit",
+      "errors": {
+        "email_required": "Email Address is required",
+        "invalid_email": "Invalid email",
+        "otp_required": "Otp is required"
+      },
+      "toast": {
+        "otp_added_successfully": "Otp added successfully"
+      }
+    },
+
+    "change_password": {
+      "page_title": "Jwt : Change Password",
+      "title": "Change Password",
+      "subtitle": "You can now update your password",
+      "fields": {
+        "password": {
+          "label": "Password",
+          "placeholder": "Enter Password"
+        },
+        "confirm_password": {
+          "label": "Confirm Password",
+          "placeholder": "Enter Confirm Password"
+        }
+      },
+      "submit": "Submit",
+      "errors": {
+        "password_required": "Password is required",
+        "confirm_password_required": "Confirm password is required",
+        "passwords_must_match": "Passwords must match"
+      },
+      "toast": {
+        "password_changed_successfully": "Password Changed successfully"
+      }
+    }
+  }
+}

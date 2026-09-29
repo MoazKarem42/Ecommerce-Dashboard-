@@ -1,59 +1,39 @@
 import { yupResolver } from '@hookform/resolvers/yup';
 import { useForm } from 'react-hook-form';
 import * as Yup from 'yup';
-
-import { useBoolean } from 'src/hooks/use-boolean';
 import { useSnackbar } from 'notistack';
 import { useEffect, useMemo, useState } from 'react';
 
 import UserApiEndpoints from 'src/services/user/api';
 import { queryClient } from 'src/utils/react-query';
-import { useTranslate } from 'src/locales';
-import { ROLES } from '@/constants/helpers';
 import { useAuthContext } from 'src/auth/hooks';
-import { useGetAllClinics } from '@/services/clinic/queries';
+import { handleApiError } from 'src/utils/api-error';
 
-export default function useUserCreateEditPopup({ handleClose, open, data, isSuperAdmin }) {
-  const { t } = useTranslate();
-  const { clinicId } = useAuthContext();
+export default function useUserCreateEditPopup({ handleClose, open, data }) {
+  const { user: currentUser } = useAuthContext();
   const [loading, setLoading] = useState(false);
+  const [errorMsg, setErrorMsg] = useState('');
   const { enqueueSnackbar } = useSnackbar();
-  const password = useBoolean();
 
-  const { data: clinicsData } = useGetAllClinics({ enabled: isSuperAdmin });
-  // console.log("clinicsDataclinicsDataclinicsDataclinicsData", clinicsData);
-  const clinicOptions = useMemo(() => {
-    if (!isSuperAdmin || !clinicsData?.data) return [];
-    return clinicsData?.data?.map((clinic) => ({
-      label: clinic.name,
-      value: clinic._id,
-    }));
-  }, [isSuperAdmin, clinicsData]);
+  const isCurrentUser = Boolean(
+    currentUser && data && (currentUser._id === data._id || currentUser.id === data._id || currentUser.email === data.email)
+  );
 
-  const roleOptions = useMemo(() => {
-    if (isSuperAdmin) {
-      return [{ label: 'Super Admin', value: 'superadmin' }, ...ROLES];
-    }
-    return ROLES;
-  }, [isSuperAdmin]);
+  const roleOptions = [
+    { label: 'User', value: 'user' },
+    { label: 'Admin', value: 'admin' },
+    { label: 'Manager', value: 'manager' },
+  ];
 
   const UserSchema = useMemo(
     () =>
       Yup.object().shape({
-        name: Yup.string().required(t('common.required_field')),
-        email: Yup.string().required(t('common.email_required')).email(t('common.email_invalid')),
-        phone: Yup.string().required(t('common.required_field')),
-        role: Yup.string().required(t('common.required_field')),
-        ...(isSuperAdmin && {
-          clinicId: Yup.string().required(t('common.required_field')),
-        }),
-        ...(!data && {
-          password: Yup.string()
-            .required(t('common.required_field'))
-            .min(6, t('common.password_min_length')),
-        }),
+        name: Yup.string().required('Name is required').min(2, 'Name must be at least 2 characters'),
+        email: Yup.string().required('Email is required').email('Must be a valid email'),
+        phone: Yup.string().required('Phone number is required'),
+        role: Yup.string(),
       }),
-    [data, t, isSuperAdmin]
+    []
   );
 
   const methods = useForm({
@@ -62,84 +42,78 @@ export default function useUserCreateEditPopup({ handleClose, open, data, isSupe
       name: '',
       email: '',
       phone: '',
-      password: '',
-      role: '',
-      clinicId: '',
+      role: 'user',
     },
   });
 
   const {
     handleSubmit,
     reset,
+    setError,
     formState: { errors },
   } = methods;
 
   useEffect(() => {
     if (open) {
+      setErrorMsg('');
       if (data && (data._id || data.id)) {
         reset({
           name: data.name || '',
           email: data.email || '',
           phone: data.phone || '',
-          role: data.role || '',
-          clinicId: data.clinicId || '',
+          role: data.role || 'user',
         });
       } else {
         reset({
           name: '',
           email: '',
           phone: '',
-          password: '',
-          role: '',
-          clinicId: '',
+          role: 'user',
         });
       }
     }
   }, [open, data, reset]);
 
-  const onSubmit = handleSubmit((formValues) => {
+  const onSubmit = handleSubmit(async (formValues) => {
     setLoading(true);
+    setErrorMsg('');
 
     const userId = data?._id || data?.id;
 
- 
-    const payload = {
-      name: formValues.name,
-      email: formValues.email,
-      phone: formValues.phone,
-      role: formValues.role,
-    clinicId: isSuperAdmin ? formValues.clinicId : clinicId
-    };
-
-    (data
-      ? UserApiEndpoints.editUser({ _id: userId, ...payload })
-      : UserApiEndpoints.createUser({ ...payload, password: formValues.password })
-    )
-      .then(() => {
-        enqueueSnackbar(
-          data
-            ? t('users.form.user_updated_successfully')
-            : t('users.form.user_created_successfully')
-        );
-        handleClose();
-        queryClient.invalidateQueries({ queryKey: ['all-users'] });
-      })
-      .catch((error) => {
-        const errorMsg = error?.response?.data?.message || error?.message || t('common.toast_err');
-        enqueueSnackbar(errorMsg, { variant: 'error' });
-      })
-      .finally(() => {
-        setLoading(false);
+    try {
+      // 1. Update basic info (name, email, phone)
+      await UserApiEndpoints.updateUser(userId, {
+        name: formValues.name,
+        email: formValues.email,
+        phone: formValues.phone,
       });
+
+      // 2. If role changed and not current user, call role endpoint
+      if (formValues.role && formValues.role !== data?.role) {
+        if (!isCurrentUser) {
+          await UserApiEndpoints.changeUserRole(userId, formValues.role);
+        }
+      }
+
+      enqueueSnackbar('User updated successfully', { variant: 'success' });
+      queryClient.invalidateQueries({ queryKey: ['all-users'] });
+      queryClient.invalidateQueries({ queryKey: ['user-details', userId] });
+      handleClose();
+    } catch (error) {
+      const msg = handleApiError(error, setError);
+      setErrorMsg(msg);
+      enqueueSnackbar(msg, { variant: 'error' });
+    } finally {
+      setLoading(false);
+    }
   });
 
   return {
-    t,
     loading,
-    password,
+    errorMsg,
     methods,
     roleOptions,
-    clinicOptions,
+    isCurrentUser,
     errors,
     onSubmit,
   };

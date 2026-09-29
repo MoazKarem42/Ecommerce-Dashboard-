@@ -139,22 +139,33 @@ export function useNavData() {
     [t]
   );
 
+  const profileItem = useMemo(
+    () => ({
+      title: 'My Profile',
+      path: paths.dashboard.profile,
+      icon: ICONS.user,
+      iconActive: ICONS.user,
+    }),
+    []
+  );
+
   const data = useMemo(
     () => [
       {
-        subheader: t('mainMenu'),
+        subheader: t('mainMenu') || 'Main Menu',
         items: [
           {
-            title: t('navigation.homeDashboard') || t('navigation.dashboard'),
+            title: t('navigation.homeDashboard') || t('navigation.dashboard') || 'Dashboard',
             path: paths.dashboard.root,
             icon: ICONS.home,
             iconActive: ICONS.homeActive,
           },
           usersList,
+          profileItem,
         ],
       },
     ],
-    [t, usersList]
+    [t, usersList, profileItem]
   );
 
   return data;

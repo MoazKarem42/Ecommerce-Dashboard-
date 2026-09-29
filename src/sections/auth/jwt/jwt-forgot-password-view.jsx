@@ -2,46 +2,34 @@ import { yupResolver } from '@hookform/resolvers/yup';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import * as Yup from 'yup';
+
+import LoadingButton from '@mui/lab/LoadingButton';
 import Alert from '@mui/material/Alert';
 import Box from '@mui/material/Box';
-import Button from '@mui/material/Button';
 import InputAdornment from '@mui/material/InputAdornment';
 import Stack from '@mui/material/Stack';
-import { useTheme } from '@mui/material/styles';
 import Typography from '@mui/material/Typography';
 import { RouterLink } from 'src/routes/components';
 import { paths } from 'src/routes/paths';
 import { useRouter } from 'src/routes/hooks';
+import { useSnackbar } from 'notistack';
 
 import FormProvider, { RHFTextField } from 'src/components/hook-form';
 import Iconify from 'src/components/iconify';
-import {
-  buttonStyles,
-  formStackStyles,
-  loginLinkStyles,
-  LogoContainer,
-  LogoImage,
-  LogoText,
-  returnToLoginStyles,
-  Subtitle,
-  Title,
-} from './index';
 import AuthApiEndpoints from '@/services/auth/api';
-import { useSnackbar } from 'notistack';
-import { useTranslate } from '@/locales';
+import { handleApiError } from '@/utils/api-error';
+
+// ----------------------------------------------------------------------
 
 export default function JwtForgotPasswordView() {
-  const { t } = useTranslate();
-  const p = 'auth.forgot_password';
-
-  const theme = useTheme();
-  const [errorMsg, setErrorMsg] = useState('');
+  const router = useRouter();
   const { enqueueSnackbar } = useSnackbar();
+  const [errorMsg, setErrorMsg] = useState('');
 
   const Schema = Yup.object().shape({
     email: Yup.string()
-      .required(t(`${p}.errors.email_required`))
-      .email(t(`${p}.errors.invalid_email`)),
+      .required('Email is required')
+      .email('Must be a valid email address'),
   });
 
   const methods = useForm({
@@ -51,81 +39,83 @@ export default function JwtForgotPasswordView() {
     },
   });
 
-  const { handleSubmit } = methods;
-
-  const [loading, setLoading] = useState(false);
-  const router = useRouter();
+  const {
+    handleSubmit,
+    setError,
+    formState: { isSubmitting },
+  } = methods;
 
   const onSubmit = handleSubmit(async (formValues) => {
-    setLoading(true);
     setErrorMsg('');
-
     try {
-      const response = await AuthApiEndpoints.forgetPassword({ email: formValues.email });
-
-      enqueueSnackbar(t(`${p}.toast.otp_sent_successfully`), { variant: 'success' });
-      router.push(paths.auth.jwt.otp);
+      await AuthApiEndpoints.forgetPassword({ email: formValues.email });
+      enqueueSnackbar('OTP sent successfully to your email', { variant: 'success' });
+      router.push(`${paths.auth.jwt.otp}?email=${encodeURIComponent(formValues.email)}`);
     } catch (error) {
-      const errorMessage = error?.response?.data?.message || error.message || t('common.toast_err');
-      setErrorMsg(errorMessage);
-      enqueueSnackbar(errorMessage, { variant: 'error' });
-    } finally {
-      setLoading(false);
+      if (error?.response?.status === 403) {
+        setErrorMsg('This account is deactivated. Please contact support.');
+      } else {
+        const msg = handleApiError(error, setError);
+        setErrorMsg(msg);
+      }
     }
   });
 
   return (
-    <FormProvider methods={methods} onSubmit={onSubmit}>
-      <Stack spacing={2} sx={formStackStyles}>
-        <LogoContainer>
-          <LogoImage />
-          <LogoText>MedFlow</LogoText>
-        </LogoContainer>
+    <Box>
+      <FormProvider methods={methods} onSubmit={onSubmit}>
+        <Stack spacing={2.5}>
+          <Box sx={{ mb: 1 }}>
+            <Typography variant="h4">Forgot Password</Typography>
+            <Typography variant="body2" sx={{ color: 'text.secondary', mt: 0.5 }}>
+              Please enter the email address associated with your account and we will send you an OTP to reset your password.
+            </Typography>
+          </Box>
 
-        <Title>{t(`${p}.title`)}</Title>
-        <Subtitle>{t(`${p}.subtitle`)}</Subtitle>
+          {!!errorMsg && <Alert severity="error">{errorMsg}</Alert>}
 
-        {!!errorMsg && <Alert severity="error">{errorMsg}</Alert>}
+          <RHFTextField
+            name="email"
+            label="Email Address"
+            placeholder="example@domain.com"
+            InputProps={{
+              startAdornment: (
+                <InputAdornment position="start">
+                  <Iconify icon="eva:email-outline" />
+                </InputAdornment>
+              ),
+            }}
+          />
 
-        <RHFTextField
-          name="email"
-          label={t(`${p}.fields.email.label`)}
-          placeholder={t(`${p}.fields.email.placeholder`)}
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <Iconify icon="eva:email-outline" />
-              </InputAdornment>
-            ),
-          }}
-        />
+          <LoadingButton
+            fullWidth
+            size="large"
+            type="submit"
+            variant="contained"
+            loading={isSubmitting}
+          >
+            Send OTP
+          </LoadingButton>
 
-        <Button
-          type="submit"
-          fullWidth
-          variant="contained"
-          size="small"
-          disabled={loading}
-          sx={buttonStyles(theme)}
-        >
-          {t(`${p}.submit`)}
-        </Button>
-
-        <Box sx={returnToLoginStyles}>
-          <Typography variant="body2">
-            {t(`${p}.return_to`)}{' '}
+          <Box sx={{ textAlign: 'center', mt: 1 }}>
             <Typography
               component={RouterLink}
               href={paths.auth.jwt.login}
-              variant="body2"
-              color="primary"
-              sx={loginLinkStyles}
+              variant="subtitle2"
+              sx={{
+                color: 'primary.main',
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 0.5,
+              }}
             >
-              {t(`${p}.login_link`)}
+              <Iconify icon="eva:arrow-back-fill" width={16} />
+              Return to sign in
             </Typography>
-          </Typography>
-        </Box>
-      </Stack>
-    </FormProvider>
+          </Box>
+        </Stack>
+      </FormProvider>
+    </Box>
   );
 }

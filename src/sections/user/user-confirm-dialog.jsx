@@ -1,8 +1,7 @@
-//import from components
+import PropTypes from 'prop-types';
 import ConfirmDialog from 'src/components/custom-dialog/confirm-dialog';
 import LoadingButton from '@mui/lab/LoadingButton';
 import Iconify from 'src/components/iconify';
-import { useTranslate } from 'src/locales';
 
 export default function UsersConfirmDialogs({
   confirm,
@@ -12,8 +11,6 @@ export default function UsersConfirmDialogs({
   onDeactivate,
   onReactivate,
 }) {
-  const { t } = useTranslate();
-
   if (!confirm.type) return null;
 
   const commonProps = {
@@ -26,8 +23,8 @@ export default function UsersConfirmDialogs({
       return (
         <ConfirmDialog
           {...commonProps}
-          title={t('users.confirm.delete_title')}
-          content={t('users.confirm.delete_message')}
+          title="Permanently Delete User?"
+          content="Are you sure you want to delete this user? This is a permanent delete (hard delete) from the database and cannot be undone."
           icon={<Iconify icon="iconamoon:trash-light" width={24} />}
           action={
             <LoadingButton
@@ -37,7 +34,7 @@ export default function UsersConfirmDialogs({
               fullWidth
               onClick={onDelete}
             >
-              {t('users.confirm.yes_delete')}
+              Permanently Delete
             </LoadingButton>
           }
         />
@@ -47,8 +44,8 @@ export default function UsersConfirmDialogs({
       return (
         <ConfirmDialog
           {...commonProps}
-          title={t('users.confirm.deactivate_title')}
-          content={t('users.confirm.deactivate_message')}
+          title="Deactivate User"
+          content="Are you sure you want to deactivate this user account?"
           icon={<Iconify icon="mynaui:user-x" width={24} />}
           action={
             <LoadingButton
@@ -58,7 +55,7 @@ export default function UsersConfirmDialogs({
               fullWidth
               onClick={onDeactivate}
             >
-              {t('users.confirm.yes_deactivate')}
+              Deactivate
             </LoadingButton>
           }
         />
@@ -68,8 +65,8 @@ export default function UsersConfirmDialogs({
       return (
         <ConfirmDialog
           {...commonProps}
-          title={t('users.confirm.reactivate_title')}
-          content={t('users.confirm.reactivate_message')}
+          title="Reactivate User"
+          content="Are you sure you want to reactivate this user account?"
           icon={<Iconify icon="mynaui:user-check" width={24} />}
           action={
             <LoadingButton
@@ -79,7 +76,7 @@ export default function UsersConfirmDialogs({
               fullWidth
               onClick={onReactivate}
             >
-              {t('users.confirm.yes_reactivate')}
+              Reactivate
             </LoadingButton>
           }
         />
@@ -89,3 +86,12 @@ export default function UsersConfirmDialogs({
       return null;
   }
 }
+
+UsersConfirmDialogs.propTypes = {
+  confirm: PropTypes.object.isRequired,
+  closeConfirm: PropTypes.func.isRequired,
+  loading: PropTypes.bool,
+  onDelete: PropTypes.func,
+  onDeactivate: PropTypes.func,
+  onReactivate: PropTypes.func,
+};

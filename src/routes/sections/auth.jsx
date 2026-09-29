@@ -10,10 +10,10 @@ import { SplashScreen } from 'src/components/loading-screen';
 
 // JWT
 const JwtLoginPage = lazy(() => import('src/pages/auth/jwt/login'));
+const JwtRegisterPage = lazy(() => import('src/pages/auth/jwt/register'));
 const JwtForgotPasswordPage = lazy(() => import('src/pages/auth/jwt/forgot-password'));
-
 const JwtOtpPage = lazy(() => import('src/pages/auth/jwt/otp'));
-const JwtChangePasswordPage = lazy(() => import('src/pages/auth/jwt/change-password'));
+const JwtResetPasswordPage = lazy(() => import('src/pages/auth/jwt/reset-password'));
 
 const authJwt = {
   path: 'jwt',
@@ -34,6 +34,14 @@ const authJwt = {
       ),
     },
     {
+      path: 'register',
+      element: (
+        <AuthClassicLayout>
+          <JwtRegisterPage />
+        </AuthClassicLayout>
+      ),
+    },
+    {
       path: 'forgot-password',
       element: (
         <AuthClassicLayout>
@@ -50,10 +58,18 @@ const authJwt = {
       ),
     },
     {
+      path: 'reset-password',
+      element: (
+        <AuthClassicLayout>
+          <JwtResetPasswordPage />
+        </AuthClassicLayout>
+      ),
+    },
+    {
       path: 'change-password',
       element: (
         <AuthClassicLayout>
-          <JwtChangePasswordPage />
+          <JwtResetPasswordPage />
         </AuthClassicLayout>
       ),
     },

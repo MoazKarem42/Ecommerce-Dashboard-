@@ -1,130 +1,145 @@
 import { yupResolver } from '@hookform/resolvers/yup';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { useForm } from 'react-hook-form';
 import * as Yup from 'yup';
+
+import LoadingButton from '@mui/lab/LoadingButton';
 import Alert from '@mui/material/Alert';
-import Button from '@mui/material/Button';
+import Box from '@mui/material/Box';
 import InputAdornment from '@mui/material/InputAdornment';
 import Stack from '@mui/material/Stack';
-import { useTheme } from '@mui/material/styles';
+import Typography from '@mui/material/Typography';
+import { RouterLink } from 'src/routes/components';
+import { paths } from 'src/routes/paths';
+import { useRouter, useSearchParams } from 'src/routes/hooks';
+import { useSnackbar } from 'notistack';
+
 import FormProvider, { RHFTextField } from 'src/components/hook-form';
 import Iconify from 'src/components/iconify';
-import { useRouter } from 'src/routes/hooks';
-import Cookies from 'js-cookie';
-
-import {
-  buttonStyles,
-  formStackStyles,
-  LogoContainer,
-  LogoImage,
-  LogoText,
-  Subtitle,
-  Title,
-} from './index';
 import AuthApiEndpoints from '@/services/auth/api';
-import { useSnackbar } from 'notistack';
-import { paths } from '@/routes/paths';
-import { useTranslate } from '@/locales';
+import { handleApiError } from '@/utils/api-error';
+
+// ----------------------------------------------------------------------
 
 export default function JwtOtpView() {
-  const { t } = useTranslate();
-  const p = 'auth.otp';
-
-  const theme = useTheme();
+  const router = useRouter();
+  const searchParams = useSearchParams();
+  const emailParam = searchParams.get('email') || '';
+  const { enqueueSnackbar } = useSnackbar();
   const [errorMsg, setErrorMsg] = useState('');
 
   const Schema = Yup.object().shape({
     email: Yup.string()
-      .required(t(`${p}.errors.email_required`))
-      .email(t(`${p}.errors.invalid_email`)),
-    otp: Yup.string().required(t(`${p}.errors.otp_required`)),
+      .required('Email is required')
+      .email('Must be a valid email address'),
+    otp: Yup.string().required('OTP code is required'),
   });
 
   const methods = useForm({
     resolver: yupResolver(Schema),
     defaultValues: {
-      email: '',
+      email: emailParam,
       otp: '',
     },
   });
 
-  const { handleSubmit } = methods;
-  const { enqueueSnackbar } = useSnackbar();
-  const [loading, setLoading] = useState(false);
-  const router = useRouter();
+  const {
+    reset,
+    handleSubmit,
+    setError,
+    formState: { isSubmitting },
+  } = methods;
+
+  useEffect(() => {
+    if (emailParam) {
+      reset({ email: emailParam, otp: '' });
+    }
+  }, [emailParam, reset]);
 
   const onSubmit = handleSubmit(async (formValues) => {
-    setLoading(true);
     setErrorMsg('');
-
     try {
-      const response = await AuthApiEndpoints.verifyOtp({
+      await AuthApiEndpoints.verifyOtp({
         email: formValues.email,
         otp: formValues.otp,
       });
 
-      enqueueSnackbar(t(`${p}.toast.otp_added_successfully`), { variant: 'success' });
-
-      const token = response?.data?.token;
-      if (token) {
-        Cookies.set('access_token', token);
-        localStorage.setItem('token', token);
-      }
-
-      router.push(paths.auth.jwt.changePassword);
+      enqueueSnackbar('OTP verified successfully', { variant: 'success' });
+      router.push(`${paths.auth.jwt.resetPassword}?email=${encodeURIComponent(formValues.email)}`);
     } catch (error) {
-      const errorMessage = error?.response?.data?.message || error.message || t('common.toast_err');
-      setErrorMsg(errorMessage);
-      enqueueSnackbar(errorMessage, { variant: 'error' });
-    } finally {
-      setLoading(false);
+      const msg = handleApiError(error, setError);
+      setErrorMsg(msg);
     }
   });
 
   return (
-    <FormProvider methods={methods} onSubmit={onSubmit}>
-      <Stack spacing={2} sx={formStackStyles}>
-        <LogoContainer>
-          <LogoImage />
-          <LogoText>MedFlow</LogoText>
-        </LogoContainer>
+    <Box>
+      <FormProvider methods={methods} onSubmit={onSubmit}>
+        <Stack spacing={2.5}>
+          <Box sx={{ mb: 1 }}>
+            <Typography variant="h4">Verify OTP</Typography>
+            <Typography variant="body2" sx={{ color: 'text.secondary', mt: 0.5 }}>
+              Enter the OTP sent to your email to verify your request.
+            </Typography>
+          </Box>
 
-        <Title>{t(`${p}.title`)}</Title>
-        <Subtitle>{t(`${p}.subtitle`)}</Subtitle>
+          {!!errorMsg && <Alert severity="error">{errorMsg}</Alert>}
 
-        {!!errorMsg && <Alert severity="error">{errorMsg}</Alert>}
+          <RHFTextField
+            name="email"
+            label="Email Address"
+            placeholder="example@domain.com"
+            InputProps={{
+              startAdornment: (
+                <InputAdornment position="start">
+                  <Iconify icon="eva:email-outline" />
+                </InputAdornment>
+              ),
+            }}
+          />
 
-        <RHFTextField
-          name="email"
-          label={t(`${p}.fields.email.label`)}
-          placeholder={t(`${p}.fields.email.placeholder`)}
-          InputProps={{
-            startAdornment: (
-              <InputAdornment position="start">
-                <Iconify icon="eva:email-outline" />
-              </InputAdornment>
-            ),
-          }}
-        />
+          <RHFTextField
+            name="otp"
+            label="Verification Code (OTP)"
+            placeholder="Enter OTP code"
+            InputProps={{
+              startAdornment: (
+                <InputAdornment position="start">
+                  <Iconify icon="eva:shield-outline" />
+                </InputAdornment>
+              ),
+            }}
+          />
 
-        <RHFTextField
-          name="otp"
-          label={t(`${p}.fields.otp.label`)}
-          placeholder={t(`${p}.fields.otp.placeholder`)}
-          type="number"
-        />
+          <LoadingButton
+            fullWidth
+            size="large"
+            type="submit"
+            variant="contained"
+            loading={isSubmitting}
+          >
+            Verify OTP
+          </LoadingButton>
 
-        <Button
-          type="submit"
-          fullWidth
-          variant="contained"
-          size="small"
-          disabled={loading}
-          sx={buttonStyles(theme)}
-        >
-          {t(`${p}.submit`)}
-        </Button>
-      </Stack>
-    </FormProvider>
+          <Box sx={{ textAlign: 'center', mt: 1 }}>
+            <Typography
+              component={RouterLink}
+              href={paths.auth.jwt.forgotPassword}
+              variant="subtitle2"
+              sx={{
+                color: 'primary.main',
+                textDecoration: 'none',
+                display: 'inline-flex',
+                alignItems: 'center',
+                gap: 0.5,
+              }}
+            >
+              <Iconify icon="eva:arrow-back-fill" width={16} />
+              Resend or change email
+            </Typography>
+          </Box>
+        </Stack>
+      </FormProvider>
+    </Box>
   );
 }

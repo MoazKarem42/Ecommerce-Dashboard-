@@ -31,19 +31,15 @@ export default function AccountPopover() {
   // const { user } = useMockedUser();
 
   const OPTIONS = [
-  {
-    label: t("common.home"),
-    linkTo: "/",
-  },
-  // {
-  //   label: 'Profile',
-  //   linkTo: paths.dashboard.user.profile,
-  // },
-  // {
-  //   label: 'Settings',
-  //   linkTo: paths.dashboard.setting.root,
-  // },
-];
+    {
+      label: t("common.home") || "Home",
+      linkTo: "/",
+    },
+    {
+      label: "My Profile",
+      linkTo: paths.dashboard.profile,
+    },
+  ];
 
   const { logout,user } = useAuthContext();
 
@@ -87,7 +83,7 @@ export default function AccountPopover() {
         }}
       >
         <Avatar
-          src={user?.avatar}
+          src={user?.profileImg || user?.avatar}
           alt={user?.name}
           sx={{
             width: 36,
@@ -95,7 +91,7 @@ export default function AccountPopover() {
             border: (theme) => `solid 2px ${theme.palette.background.default}`,
           }}
         >
-          {user?.username?.charAt(0).toUpperCase()}
+          {(user?.name || user?.username || 'U')?.charAt(0).toUpperCase()}
         </Avatar>
       </IconButton>
 
@@ -106,7 +102,7 @@ export default function AccountPopover() {
       >
         <Box sx={{ p: 2, pb: 1.5 }}>
           <Typography variant="subtitle2" noWrap>
-            {user?.full_name ?? user?.username}
+            {user?.name ?? user?.full_name ?? user?.username ?? 'User'}
           </Typography>
 
           <Typography variant="body2" sx={{ color: "text.secondary" }} noWrap>

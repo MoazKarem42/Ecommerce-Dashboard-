@@ -1,4 +1,16 @@
 export const permissions = {
+  manager: {
+    users: {
+      view: 'can_view_users',
+      viewDetails: 'can_view_user_details',
+      create: 'can_create_user',
+      edit: 'can_update_user',
+      delete: 'can_delete_user',
+      changePassword: 'can_change_user_password',
+      deactivate: 'can_deactivate_user',
+      reactivate: 'can_reactivate_user',
+    },
+  },
   superadmin: {
     users: {
       view: 'can_view_users',

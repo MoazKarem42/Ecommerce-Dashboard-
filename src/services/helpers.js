@@ -1,132 +1,75 @@
 import axios from 'axios';
 import Cookies from 'js-cookie';
-import { queryClient } from 'src/utils/react-query';
 
 class HttpHelpers {
   constructor() {
-    this.userData = {}
+    this.userData = {};
+    const defaultUrl =
+      import.meta.env.VITE_PRODUCTION_DOMAIN ||
+      import.meta.env.VITE_API_URL ||
+      'https://backend-e-commerce-tawny.vercel.app/api';
+    this.setBaseUrl(defaultUrl);
   }
 
   setBaseUrl(apiBaseUrl) {
-    this.apiBaseUrl = apiBaseUrl;
+    if (!apiBaseUrl) return;
+    // Strip trailing slash
+    this.apiBaseUrl = apiBaseUrl.endsWith('/') ? apiBaseUrl.slice(0, -1) : apiBaseUrl;
     this.authenticatedAxios = axios.create({ baseURL: this.apiBaseUrl });
     this.unAuthenticatedAxios = axios.create({ baseURL: this.apiBaseUrl });
     this.addAuthenticationInterceptor();
     this.addUnAuthenticationInterceptor();
-    this.addExtraHeaders();
   }
 
   getAccessToken() {
-    return Cookies.get('access_token');
-  }
-
-  getRefreshToken() {
-    return Cookies.get('refresh_token');
+    return Cookies.get('access_token') || (typeof window !== 'undefined' ? localStorage.getItem('token') : null);
   }
 
   getLocale() {
-    return Cookies.get('lang');
+    return Cookies.get('lang') || 'en';
   }
 
   addExtraHeaders(headers) {
-    this.authenticatedAxios.defaults.headers.common = headers;
+    if (this.authenticatedAxios) {
+      this.authenticatedAxios.defaults.headers.common = {
+        ...this.authenticatedAxios.defaults.headers.common,
+        ...headers,
+      };
+    }
   }
+
   addAuthenticationInterceptor() {
     this.authenticatedAxios.interceptors.request.use(
       async (config) => {
-        const locale = await this.getLocale() || 'en';
+        const locale = this.getLocale() || 'en';
         config.headers['Accept-Language'] = locale;
-  
-        const accessToken = await this.getAccessToken();
+
+        const accessToken = this.getAccessToken();
         if (accessToken) {
           config.headers.Authorization = `Bearer ${accessToken}`;
         }
-  
+
         return config;
       },
-      async (error) => Promise.reject(error)
+      (error) => Promise.reject(error)
     );
-  
+
     this.authenticatedAxios.interceptors.response.use(
       (response) => response,
-      async (error) => {
-        const refreshToken = this.getRefreshToken();
-        // Only intercept 401s that need token refresh
-        if (error.response?.status === 401 && refreshToken) {
-          const originalRequest = error.config;
+      (error) => {
+        const status = error.response?.status;
+        const currentPath = typeof window !== 'undefined' ? window.location.pathname : '';
 
-          // Avoid infinite 401 / refresh loops on the same request
-          if (originalRequest?._authRetry) {
-            return Promise.reject(error);
-          }
-          originalRequest._authRetry = true;
-  
-          try {
-            const bodyFormData = new FormData();
-            bodyFormData.append('refresh', refreshToken);
-  
-            // Step 1: Refresh token
-            const refreshResponse = await axios.post(
-              // check if the api base url ends with a slash
-              this.apiBaseUrl + (this.apiBaseUrl.endsWith('/') ? '' : '/') + 'users/refresh/',
-              bodyFormData,
-              {
-                headers: { 'Content-Type': 'application/json' }
-              }
-            );
-
-            // if refresh token is not valid, redirect to login
-            if (refreshResponse.status === 401) {
-              window.location.pathname = 'auth/jwt/login';
-              return Promise.reject(error);
-            }
-  
-            const { access: newAccessToken, refresh: newRefreshToken } = refreshResponse.data;
-  
-            // Step 2: Save new tokens
-            Cookies.set('access_token', newAccessToken);
-            Cookies.set('refresh_token', newRefreshToken);
-  
-            // Step 3: Update Axios headers
-            axios.defaults.headers.common.Authorization = `Bearer ${newAccessToken}`;
-            originalRequest.headers.Authorization = `Bearer ${newAccessToken}`;
-  
-            // Step 4: Re-run the failed request on the same instance (baseURL, interceptors, etc.)
-            const retryResponse = await this.authenticatedAxios.request(originalRequest);
-  
-            // Ensure the retry returns proper data for React Query
-            const queryKey = originalRequest.params?.key ||
-                             originalRequest.key ||
-                             JSON.parse(originalRequest.data ?? {})?.key ||
-                             originalRequest.get('key');
-  
-            const locale = await this.getLocale() || 'en';
-  
-            // Step 5: Update cache manually so UI updates
-            if (queryKey) {
-              queryClient.setQueryData([queryKey, locale], retryResponse.data);
-            }
-  
-            // Step 6: Fulfill the original caller with the successful retry
-            return retryResponse;
-  
-          } catch (tokenError) {
-            console.log('tokenError', tokenError)
-            if (tokenError.response?.status === 401) {
-              window.location.pathname = 'auth/jwt/login';
-              Cookies.remove('access_token');
-              Cookies.remove('refresh_token');
-              return Promise.reject(error);
-            }
-            // window.location.pathname = 'auth/jwt/login';
-            return Promise.reject(tokenError);
+        // If unauthorized and not already on auth page, redirect to login
+        if (status === 401 && !currentPath.includes('/auth/')) {
+          Cookies.remove('access_token');
+          if (typeof window !== 'undefined') {
+            localStorage.removeItem('token');
+            localStorage.removeItem('user');
+            window.location.href = '/auth/jwt/login';
           }
         }
 
-        if (error.response?.status === 401 && !refreshToken)  {
-          window.location.pathname = 'auth/jwt/login';
-          return Promise.reject(error);
-        }
         return Promise.reject(error);
       }
     );
@@ -136,17 +79,12 @@ class HttpHelpers {
     this.unAuthenticatedAxios.interceptors.request.use(
       async (config) => {
         const locale = this.getLocale() || 'en';
-
         config.headers['Accept-Language'] = locale;
-        // config.headers['Strict-Transport-Security'] = 'Max-Age=31536000; includeSubDomains; preload';
-
-        // config.headers['Access-Control-Allow-Origin'] = '*';
-
         return config;
       },
       (error) => Promise.reject(error)
     );
   }
 }
-{/* eslint-disable */ }
+
 export default new HttpHelpers();

@@ -1,146 +1,187 @@
-// MUI Components
+import PropTypes from 'prop-types';
 import Box from '@mui/material/Box';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
 import Divider from '@mui/material/Divider';
-// import from components
+import Avatar from '@mui/material/Avatar';
+import Chip from '@mui/material/Chip';
+import Grid from '@mui/material/Grid';
+
 import PopupModal from 'src/components/base-popup-modal/popup-modal';
 import Iconify from 'src/components/iconify';
-import Image from 'src/components/image';
-import Status from 'src/components/status/Status';
-import { useTranslate } from 'src/locales';
-// style file
-import { userImageStyle } from './styles';
-
-// ----------------------------------------------------------------------
-
-function UserHeader({ avatar, name }) {
-  return avatar ? (
-    <Image src={avatar} sx={userImageStyle} />
-  ) : (
-    <Iconify icon="eva:person-fill" sx={userImageStyle} />
-  );
-}
 
 export default function UserDetailsInfoPopup({ handleClose, open, data = {} }) {
-  const { t } = useTranslate();
   const {
-    avatar,
+    _id,
     name,
+    slug,
     email,
     phone,
+    profileImg,
     role,
-    isActive,
-    branch,
-    lastLogin,
-    passwordChangedAt,
+    active,
+    wishList,
+    addresses,
     createdAt,
     updatedAt,
-  } = data;
+  } = data || {};
 
-  const statusLabel = isActive ? t('users.status.activated') : t('users.status.deactivated');
+  const isActive = Boolean(active ?? data?.isActive);
 
   const formatDate = (dateString) => {
-    if (!dateString) return '-';
-    return new Date(dateString).toLocaleString();
+    if (!dateString) return '—';
+    try {
+      return new Date(dateString).toLocaleString();
+    } catch {
+      return dateString;
+    }
   };
 
   return (
     <PopupModal
-      width="large"
-      title={t('users.details.title') || 'User Details'}
+      width="md"
+      title="User Details"
       handleClose={handleClose}
       open={open}
     >
-      <Stack spacing={2.5}>
+      <Stack spacing={3} sx={{ pt: 1 }}>
         {/* Header Section */}
         <Stack spacing={2} direction="row" alignItems="center">
-          <UserHeader avatar={avatar} name={name} />
+          <Avatar
+            src={profileImg || undefined}
+            alt={name}
+            sx={{ width: 64, height: 64, bgcolor: 'primary.lighter', color: 'primary.main', fontWeight: 700 }}
+          >
+            {name ? name.charAt(0).toUpperCase() : <Iconify icon="solar:user-bold" width={32} />}
+          </Avatar>
           <Box sx={{ flex: 1 }}>
-            <Typography variant="h6">{name || 'N/A'}</Typography>
-            <Typography
-              variant="body2"
-              color="textSecondary"
-              sx={{ textTransform: 'capitalize', fontWeight: 600 }}
-            >
-              {role || 'N/A'}
+            <Typography variant="h6">{name || '—'}</Typography>
+            <Typography variant="body2" color="text.secondary">
+              ID: {_id || '—'}
             </Typography>
-            <Status
-              status={isActive ? 'Activated' : 'Deactivated'}
-              labelStatus={statusLabel}
-              sx={{ height: 24, px: 1, mt: 1 }}
-            />
+            <Stack direction="row" spacing={1} sx={{ mt: 1 }}>
+              <Chip
+                label={role || 'user'}
+                size="small"
+                color={role === 'admin' ? 'primary' : role === 'manager' ? 'secondary' : 'default'}
+                sx={{ textTransform: 'capitalize', fontWeight: 600 }}
+              />
+              <Chip
+                label={isActive ? 'Active' : 'Deactivated'}
+                size="small"
+                variant="soft"
+                color={isActive ? 'success' : 'error'}
+                sx={{ fontWeight: 600 }}
+              />
+            </Stack>
           </Box>
         </Stack>
 
         <Divider />
 
-        {/* Detailed Information List */}
-        <Stack spacing={1.5}>
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.form.email') || 'Email'}:
+        {/* Detailed Information Grid */}
+        <Grid container spacing={2}>
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Email Address
             </Typography>
             <Typography variant="body2" fontWeight={500}>
-              {email || '-'}
+              {email || '—'}
             </Typography>
-          </Stack>
+          </Grid>
 
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.form.phone') || 'Phone'}:
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Phone Number
             </Typography>
             <Typography variant="body2" fontWeight={500}>
-              {phone || '-'}
+              {phone || '—'}
             </Typography>
-          </Stack>
+          </Grid>
 
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.details.branch') || 'Branch'}:
+          {slug && (
+            <Grid item xs={12} sm={6}>
+              <Typography variant="caption" color="text.secondary">
+                Slug
+              </Typography>
+              <Typography variant="body2" fontWeight={500}>
+                {slug}
+              </Typography>
+            </Grid>
+          )}
+
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Wishlist Items
             </Typography>
             <Typography variant="body2" fontWeight={500}>
-              {branch || 'N/A'}
+              {Array.isArray(wishList) ? wishList.length : 0} items
             </Typography>
-          </Stack>
+          </Grid>
 
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.details.last_login') || 'Last Login'}:
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Saved Addresses
             </Typography>
             <Typography variant="body2" fontWeight={500}>
-              {formatDate(lastLogin)}
+              {Array.isArray(addresses) ? addresses.length : 0} saved
             </Typography>
-          </Stack>
+          </Grid>
 
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.details.password_changed_at') || 'Password Changed At'}:
-            </Typography>
-            <Typography variant="body2" fontWeight={500}>
-              {formatDate(passwordChangedAt)}
-            </Typography>
-          </Stack>
-
-          <Stack direction="row" justifyContent="space-between">
-            <Typography variant="body2" color="text.secondary">
-              {t('users.details.created_at') || 'Created At'}:
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Created Date
             </Typography>
             <Typography variant="body2" fontWeight={500}>
               {formatDate(createdAt)}
             </Typography>
-          </Stack>
+          </Grid>
 
-          <Stack direction="row" justifyContent="space-between" mb={3}>
-            <Typography variant="body2" color="text.secondary">
-              {t('users.details.updated_at') || 'Updated At'}:
+          <Grid item xs={12} sm={6}>
+            <Typography variant="caption" color="text.secondary">
+              Last Updated
             </Typography>
             <Typography variant="body2" fontWeight={500}>
               {formatDate(updatedAt)}
             </Typography>
-          </Stack>
-        </Stack>
+          </Grid>
+        </Grid>
+
+        {Array.isArray(addresses) && addresses.length > 0 && (
+          <Box sx={{ mt: 2 }}>
+            <Typography variant="subtitle2" sx={{ mb: 1 }}>
+              Addresses
+            </Typography>
+            <Stack spacing={1}>
+              {addresses.map((addr, idx) => (
+                <Box
+                  key={addr._id || idx}
+                  sx={{
+                    p: 1.5,
+                    borderRadius: 1,
+                    bgcolor: 'background.neutral',
+                    border: '1px solid',
+                    borderColor: 'divider',
+                  }}
+                >
+                  <Typography variant="body2" fontWeight={600}>
+                    {addr.alias || `Address #${idx + 1}`}:
+                  </Typography>
+                  <Typography variant="caption" color="text.secondary">
+                    {[addr.details, addr.city, addr.postalCode, addr.phone].filter(Boolean).join(', ')}
+                  </Typography>
+                </Box>
+              ))}
+            </Stack>
+          </Box>
+        )}
       </Stack>
     </PopupModal>
   );
 }
+
+UserDetailsInfoPopup.propTypes = {
+  handleClose: PropTypes.func.isRequired,
+  open: PropTypes.bool.isRequired,
+  data: PropTypes.object,
+};

@@ -3,7 +3,11 @@ import { useTranslate } from 'src/locales';
 
 export default function useUserCard({ row }) {
   const { t } = useTranslate();
-  const { name, email, role, avatar, isActive } = row;
+  const name = row.name || '';
+  const email = row.email || '';
+  const role = row.role || 'user';
+  const avatar = row.profileImg || row.avatar || '';
+  const isActive = Boolean(row.active ?? row.isActive);
 
   const [anchorEl, setAnchorEl] = useState(null);
   const [mousePos, setMousePos] = useState(null);
@@ -27,7 +31,7 @@ export default function useUserCard({ row }) {
     setMousePos(null);
   };
 
-  const statusLabel = isActive ? t('users.status.activated') : t('users.status.deactivated');
+  const statusLabel = isActive ? 'Active' : 'Deactivated';
 
   return {
     t,

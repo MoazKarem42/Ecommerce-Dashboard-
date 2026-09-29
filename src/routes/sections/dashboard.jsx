@@ -1,16 +1,16 @@
 import { lazy, Suspense } from 'react';
-import { Outlet, Navigate } from 'react-router-dom';
+import { Outlet } from 'react-router-dom';
 
 import { AuthGuard } from 'src/auth/guard';
-import PrivateRoute from 'src/components/private-route';
 import DashboardLayout from 'src/layouts/dashboard';
-
 import { LoadingScreen } from 'src/components/loading-screen';
 
 // ----------------------------------------------------------------------
 
 const HomeDashboardPage = lazy(() => import('src/pages/dashboard/home-dashboard/list'));
 const UserListPage = lazy(() => import('src/pages/dashboard/user/list'));
+const UserViewPage = lazy(() => import('src/pages/dashboard/user/view'));
+const UserProfilePage = lazy(() => import('src/pages/dashboard/user/profile'));
 
 // ----------------------------------------------------------------------
 
@@ -31,19 +31,22 @@ export const dashboardRoutes = [
         element: <HomeDashboardPage />,
         index: true,
       },
-
       {
         path: 'users',
         children: [
           {
-            element: (
-              <PrivateRoute feature="users" action="view">
-                <UserListPage />
-              </PrivateRoute>
-            ),
+            element: <UserListPage />,
             index: true,
           },
+          {
+            path: ':id',
+            element: <UserViewPage />,
+          },
         ],
+      },
+      {
+        path: 'profile',
+        element: <UserProfilePage />,
       },
     ],
   },

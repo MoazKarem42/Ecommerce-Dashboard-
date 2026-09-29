@@ -1,35 +1,53 @@
 import HttpHelpers from '../helpers';
 
 const UserApiEndpoints = {
-  getAllUsers: (params) =>
-    HttpHelpers.authenticatedAxios.get('users', { params }).then((response) => response.data),
+  // 10. List all users
+  getAllUsers: (params) => {
+    const cleanParams = {};
+    if (params?.page) cleanParams.page = params.page;
+    if (params?.limit) cleanParams.limit = params.limit;
+    if (params?.search) cleanParams.search = params.search;
 
-  createUser: (dataObj) => HttpHelpers.authenticatedAxios.post('users', dataObj),
-
-  editUser: (dataObj) => {
-    const userId = dataObj._id || dataObj.id;
-    return HttpHelpers.authenticatedAxios.patch(`users/${userId}`, dataObj);
+    return HttpHelpers.authenticatedAxios
+      .get('/admin/users', { params: cleanParams })
+      .then((response) => response.data);
   },
 
-  deactivateUser: (dataObj) => {
-    const userId = dataObj._id || dataObj.id;
-    return HttpHelpers.authenticatedAxios.patch(`users/${userId}/deactivate`, dataObj);
+  // 11. View one user
+  getUserById: (userId) =>
+    HttpHelpers.authenticatedAxios
+      .get(`/admin/users/${userId}`)
+      .then((response) => response.data),
+
+  // 12. Update a user's basic info
+  updateUser: (userId, data) => {
+    const payload = {};
+    if (data.name !== undefined) payload.name = data.name;
+    if (data.email !== undefined) payload.email = data.email;
+    if (data.phone !== undefined) payload.phone = data.phone;
+
+    return HttpHelpers.authenticatedAxios
+      .patch(`/admin/users/${userId}`, payload)
+      .then((response) => response.data);
   },
 
-  reactivateUser: (dataObj) => {
-    const userId = dataObj._id || dataObj.id;
-    return HttpHelpers.authenticatedAxios.patch(`users/${userId}/reactivate`, dataObj);
-  },
+  // 13. Change a user's role
+  changeUserRole: (userId, role) =>
+    HttpHelpers.authenticatedAxios
+      .patch(`/admin/users/${userId}/role`, { role })
+      .then((response) => response.data),
 
-  deleteUser: (dataObj) => {
-    const userId = dataObj._id || dataObj.id;
-    return HttpHelpers.authenticatedAxios.delete(`users/${userId}`);
-  },
+  // 14. Delete a user (hard delete)
+  deleteUser: (userId) =>
+    HttpHelpers.authenticatedAxios
+      .delete(`/admin/users/${userId}`)
+      .then((response) => response.data),
 
-  changePassword: (dataObj) => {
-    const userId = dataObj._id || dataObj.id;
-    return HttpHelpers.authenticatedAxios.patch(`users/${userId}/change-password`, dataObj);
-  },
+  // Optional: Update active status if supported
+  updateUserStatus: (userId, active) =>
+    HttpHelpers.authenticatedAxios
+      .patch(`/admin/users/${userId}`, { active })
+      .then((response) => response.data),
 };
 
 export default UserApiEndpoints;

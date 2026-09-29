@@ -1,32 +1,27 @@
-// from mui
+import PropTypes from 'prop-types';
 import Avatar from '@mui/material/Avatar';
 import TableCell from '@mui/material/TableCell';
 import TableRow from '@mui/material/TableRow';
-// from libs
-import PropTypes from 'prop-types';
-// from components
-import LoaderOverlay from 'src/components/shared/LoaderOverlay';
-import Status from 'src/components/status/Status';
+import Select from '@mui/material/Select';
+import MenuItem from '@mui/material/MenuItem';
+import Tooltip from '@mui/material/Tooltip';
+import Chip from '@mui/material/Chip';
+import CircularProgress from '@mui/material/CircularProgress';
+import Box from '@mui/material/Box';
+
 import Iconify from 'src/components/iconify';
+import LoaderOverlay from 'src/components/shared/LoaderOverlay';
 import UseDropdownActions from '../../user-dropdown-actions';
 import useUserTableRow from '../../hooks/use-table-row';
-import { usePermission } from 'src/hooks/use-permission';
 
 export default function UserTableRow({
   row,
   selected,
   onEdit,
   onViewDetails,
-  onPassword,
-  onDeactivate,
   onDelete,
-  onReactivate,
 }) {
-  const { haveAccess } = usePermission('users');
-  const canViewDetails = haveAccess('viewDetails');
-
   const {
-    t,
     name,
     avatar,
     email,
@@ -34,25 +29,52 @@ export default function UserTableRow({
     role,
     isActive,
     loading,
+    roleChanging,
+    isCurrentUser,
     anchorEl,
     mousePos,
     handleContextMenu,
     handleIconClick,
     handleClose,
-    statusLabel,
+    handleRoleChange,
   } = useUserTableRow({ row });
+
+  const roleControl = (
+    <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
+      <Select
+        size="small"
+        value={role}
+        disabled={isCurrentUser || roleChanging}
+        onChange={(e) => handleRoleChange(e.target.value)}
+        sx={{
+          minWidth: 100,
+          height: 32,
+          fontSize: '0.8125rem',
+          fontWeight: 600,
+          textTransform: 'capitalize',
+          borderRadius: 1,
+        }}
+      >
+        <MenuItem value="user">User</MenuItem>
+        <MenuItem value="admin">Admin</MenuItem>
+        <MenuItem value="manager">Manager</MenuItem>
+      </Select>
+      {roleChanging && <CircularProgress size={16} />}
+    </Box>
+  );
 
   return (
     <>
       {loading && <LoaderOverlay />}
       <TableRow onContextMenu={handleContextMenu} hover selected={selected}>
+        {/* User column (Avatar + Name) */}
         <TableCell
-          sx={{ display: 'flex', alignItems: 'center', cursor: canViewDetails ? 'pointer' : 'default' }}
-          onClick={canViewDetails ? () => onViewDetails(row) : undefined}
+          sx={{ display: 'flex', alignItems: 'center', cursor: 'pointer' }}
+          onClick={() => onViewDetails?.(row)}
         >
           <Avatar
             alt={name}
-            src={typeof avatar === 'string' ? avatar : undefined}
+            src={avatar || undefined}
             sx={{
               mr: 2,
               width: 36,
@@ -60,38 +82,58 @@ export default function UserTableRow({
               borderRadius: 1,
               bgcolor: 'primary.lighter',
               color: 'primary.main',
+              fontWeight: 600,
             }}
           >
-            <Iconify icon="solar:user-bold" width={20} />
+            {name ? name.charAt(0).toUpperCase() : <Iconify icon="solar:user-bold" width={20} />}
           </Avatar>
-          {name || "~"}
+          <Box sx={{ typography: 'subtitle2', cursor: 'pointer' }}>
+            {name || '—'}
+            {isCurrentUser && (
+              <Chip label="You" size="small" color="primary" sx={{ ml: 1, height: 18, fontSize: '0.65rem' }} />
+            )}
+          </Box>
         </TableCell>
-        <TableCell>{email || "~"}</TableCell>
-        <TableCell>{phone || "~"}</TableCell>
-        <TableCell>{role || "~"}</TableCell>
 
+        {/* Email */}
+        <TableCell>{email || '—'}</TableCell>
+
+        {/* Phone */}
+        <TableCell>{phone || '—'}</TableCell>
+
+        {/* Role Control */}
         <TableCell>
-          <Status
-            status={isActive ? t('common.activated') : t('common.deactivated')}
-            labelStatus={statusLabel}
+          {isCurrentUser ? (
+            <Tooltip title="You cannot change your own role" arrow>
+              <span>{roleControl}</span>
+            </Tooltip>
+          ) : (
+            roleControl
+          )}
+        </TableCell>
+
+        {/* Status */}
+        <TableCell>
+          <Chip
+            size="small"
+            variant="soft"
+            color={isActive ? 'success' : 'error'}
+            label={isActive ? 'Active' : 'Deactivated'}
+            sx={{ fontWeight: 600 }}
           />
         </TableCell>
 
+        {/* Actions Dropdown */}
         <TableCell align="right">
           <UseDropdownActions
-            {...{
-              row,
-              onEdit,
-              onViewDetails,
-              onPassword,
-              onDeactivate,
-              onDelete,
-              onReactivate,
-              anchorEl,
-              mousePos,
-              handleIconClick,
-              handleClose,
-            }}
+            row={row}
+            onEdit={onEdit}
+            onViewDetails={onViewDetails}
+            onDelete={onDelete}
+            anchorEl={anchorEl}
+            mousePos={mousePos}
+            handleIconClick={handleIconClick}
+            handleClose={handleClose}
           />
         </TableCell>
       </TableRow>
@@ -104,8 +146,5 @@ UserTableRow.propTypes = {
   selected: PropTypes.bool,
   onEdit: PropTypes.func,
   onViewDetails: PropTypes.func,
-  onPassword: PropTypes.func,
-  onDeactivate: PropTypes.func,
   onDelete: PropTypes.func,
-  onReactivate: PropTypes.func,
 };

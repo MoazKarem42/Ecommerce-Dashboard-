@@ -3,12 +3,14 @@ import Cookies from 'js-cookie';
 
 import AuthApiEndpoints from './api';
 
-export function useGetProfileData(language) {
-  const token = Cookies.get('access_token');
+export function useGetProfileData() {
+  const token =
+    Cookies.get('access_token') ||
+    (typeof window !== 'undefined' ? localStorage.getItem('token') : null);
 
   return useQuery({
-    queryKey: ['profile-data', language],
-    queryFn: () => AuthApiEndpoints.getProfileData('profile-data'),
+    queryKey: ['profile-data'],
+    queryFn: () => AuthApiEndpoints.getProfileData(),
     enabled: !!token,
   });
 }

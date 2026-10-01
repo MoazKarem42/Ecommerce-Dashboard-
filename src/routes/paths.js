@@ -34,6 +34,18 @@ export const paths = {
       profile: '/profile',
       details: (id) => `/users/${id}`,
     },
+    brands: {
+      root: '/brands',
+    },
+    brand: {
+      root: '/brands',
+    },
+    categories: {
+      root: '/categories',
+    },
+    category: {
+      root: '/categories',
+    },
     profile: '/profile',
   },
 };

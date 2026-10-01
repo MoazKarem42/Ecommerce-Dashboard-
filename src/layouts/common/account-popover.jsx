@@ -18,6 +18,7 @@ import { varHover } from "src/components/animate";
 import CustomPopover, { usePopover } from "src/components/custom-popover";
 import { useSnackbar } from "src/components/snackbar";
 import { useTranslate } from "@/locales";
+import { paths } from "@/routes/paths";
 
 // ----------------------------------------------------------------------
 

@@ -147,7 +147,7 @@ export default function LoginForm({ sx = {}, ...other }) {
             color="primary"
             type="submit"
             variant="contained"
-            size="large"
+            size="small"
             loading={isSubmitting}
           >
             Sign In

@@ -46,9 +46,14 @@
     "offers_list": "Offers List",
     "accounting": "Accounting",
     "settings": "Settings",
-    "account_settings": "Account Settings"
+    "account_settings": "Account Settings",
+    "brands": "Brands",
+    "categories": "Categories",
+    "sub_categories": "Sub-Categories"
   },
   "pages": {
+    "brand_list_title": "Dashboard: Brand List",
+    "category_list_title": "Dashboard: Category List",
     "home_dashboard_title": "Dashboard: Overview",
     "app_title": "CRM Dashboard: App",
     "branch_list_title": "Dashboard: Branch List",
@@ -1978,5 +1983,137 @@
         "password_changed_successfully": "Password Changed successfully"
       }
     }
+  },
+
+  "brands": {
+    "title": "Brand Management",
+    "add_brand": "Add Brand",
+    "edit_brand": "Edit Brand",
+    "brand_details": "Brand Details",
+    "search_placeholder": "Search brands by name...",
+    "not_found": "No brands found",
+    "delete_title": "Permanently Delete Brand?",
+    "delete_content": "Are you sure you want to delete this brand? This action is permanent and cannot be undone.",
+    "delete_confirm": "Permanently Delete",
+    "table": {
+      "brand": "Brand",
+      "slug": "Slug",
+      "created_at": "Created Date",
+      "actions": "Actions"
+    },
+    "fields": {
+      "name": "Brand Name",
+      "name_placeholder": "Enter brand name (2-50 characters)",
+      "image": "Brand Image",
+      "image_upload_help": "Drop or select brand image (optional)",
+      "remove_image": "Remove image",
+      "slug": "Slug",
+      "created_at": "Created At",
+      "updated_at": "Last Updated"
+    },
+    "validation": {
+      "name_required": "Brand name is required",
+      "name_min": "Brand name must be at least 2 characters",
+      "name_max": "Brand name cannot exceed 50 characters"
+    },
+    "toasts": {
+      "created_success": "Brand created successfully",
+      "updated_success": "Brand updated successfully",
+      "deleted_success": "Brand deleted successfully"
+    }
+  },
+
+  "categories": {
+    "title": "Category Management",
+    "add_category": "Add Category",
+    "edit_category": "Edit Category",
+    "category_details": "Category Details",
+    "search_placeholder": "Search categories by name...",
+    "not_found": "No categories found",
+    "delete_title": "Permanently Delete Category?",
+    "delete_content": "Are you sure you want to delete this category? This action is permanent and cannot be undone.",
+    "delete_confirm": "Permanently Delete",
+    "tabs": {
+      "categories": "Categories",
+      "sub_categories": "Sub-Categories"
+    },
+    "table": {
+      "category": "Category",
+      "slug": "Slug",
+      "created_at": "Created Date",
+      "actions": "Actions"
+    },
+    "fields": {
+      "name": "Category Name",
+      "name_placeholder": "Enter category name (2-50 characters)",
+      "image": "Category Image",
+      "image_upload_help": "Drop or select category image (optional)",
+      "remove_image": "Remove image",
+      "slug": "Slug",
+      "created_at": "Created At",
+      "updated_at": "Last Updated"
+    },
+    "validation": {
+      "name_required": "Category name is required",
+      "name_min": "Category name must be at least 2 characters",
+      "name_max": "Category name cannot exceed 50 characters"
+    },
+    "toasts": {
+      "created_success": "Category created successfully",
+      "updated_success": "Category updated successfully",
+      "deleted_success": "Category deleted successfully"
+    }
+  },
+
+  "sub_categories": {
+    "title": "Sub-Categories",
+    "add_sub_category": "Add Sub-Category",
+    "edit_sub_category": "Edit Sub-Category",
+    "sub_category_details": "Sub-Category Details",
+    "search_placeholder": "Search sub-categories by name...",
+    "not_found": "No sub-categories found",
+    "delete_title": "Permanently Delete Sub-Category?",
+    "delete_content": "Are you sure you want to delete this sub-category? This action is permanent and cannot be undone.",
+    "delete_confirm": "Permanently Delete",
+    "all_categories": "All Categories",
+    "filter_by_category": "Filter by Category",
+    "table": {
+      "sub_category": "Sub-Category",
+      "parent_category": "Category",
+      "slug": "Slug",
+      "actions": "Actions"
+    },
+    "fields": {
+      "name": "Sub-Category Name",
+      "name_placeholder": "Enter sub-category name",
+      "category": "Category",
+      "category_placeholder": "Select parent category",
+      "slug": "Slug"
+    },
+    "validation": {
+      "name_required": "Sub-category name is required",
+      "name_min": "Sub-category name must be at least 2 characters",
+      "category_required": "Parent category is required"
+    },
+    "toasts": {
+      "created_success": "Sub-category created successfully",
+      "updated_success": "Sub-category updated successfully",
+      "deleted_success": "Sub-category deleted successfully"
+    }
+  },
+
+  "common": {
+    "cancel": "Cancel",
+    "save_changes": "Save Changes",
+    "create": "Create",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view_details": "View Details",
+    "close": "Close",
+    "load_more": "Load More",
+    "all": "All",
+    "actions": "Actions",
+    "id": "ID"
   }
 }
+

@@ -119,8 +119,10 @@ const ICONS = {
   contentPublish: iconName('mdi:publish'),
   contentPublishActive: iconName('mdi:publish'),
 
-  accounting: iconName('material-symbols-light:finance-mode-rounded'),
-  accountingActive: iconName('material-symbols:finance-mode-rounded'),
+  brands: iconName('solar:tag-outline'),
+  brandsActive: iconName('solar:tag-bold'),
+  categories: iconName('solar:folder-with-files-outline'),
+  categoriesActive: iconName('solar:folder-with-files-bold'),
 };
 
 // ----------------------------------------------------------------------
@@ -135,6 +137,26 @@ export function useNavData() {
       path: paths.dashboard.users.root,
       icon: ICONS.users,
       iconActive: ICONS.usersActive,
+    }),
+    [t]
+  );
+
+  const brandsList = useMemo(
+    () => ({
+      title: t('navigation.brands'),
+      path: paths.dashboard.brands.root,
+      icon: ICONS.brands,
+      iconActive: ICONS.brandsActive,
+    }),
+    [t]
+  );
+
+  const categoriesList = useMemo(
+    () => ({
+      title: t('navigation.categories'),
+      path: paths.dashboard.categories.root,
+      icon: ICONS.categories,
+      iconActive: ICONS.categoriesActive,
     }),
     [t]
   );
@@ -160,12 +182,14 @@ export function useNavData() {
             icon: ICONS.home,
             iconActive: ICONS.homeActive,
           },
+          categoriesList,
+          brandsList,
           usersList,
           profileItem,
         ],
       },
     ],
-    [t, usersList, profileItem]
+    [t, categoriesList, brandsList, usersList, profileItem]
   );
 
   return data;

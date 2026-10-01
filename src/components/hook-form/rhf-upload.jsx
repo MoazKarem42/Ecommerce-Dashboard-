@@ -34,71 +34,97 @@ RHFUploadAvatar.propTypes = {
   name: PropTypes.string,
 };
 
+export { UploadBox } from '../upload';
+
 // ----------------------------------------------------------------------
 
-export function RHFUploadBox({ name, value, sx, ...other }) {
+export function RHFUploadBox({ name, value, onRemove, sx, helperText, ...other }) {
   const { control } = useFormContext();
   return (
     <Controller
       name={name}
       control={control}
-      render={({ field, fieldState: { error } }) => (
-        <Box
-          display="flex"
-          justifyContent="center"
-          alignItems="center"
-          width="100%"
-          sx={{
-            borderRadius: 1,
-            minHeight: 150,
-            bgcolor: (theme) => alpha(theme.palette.grey[500], 0.08),
-            border: (theme) => `dashed 1px ${alpha(theme.palette.grey[500], 0.16)}`,
-            backgroundImage: () => `url(${value?.preview ?? value ?? field.value?.preview})`,
-            backgroundSize: 'cover',
-            backgroundPosition: 'center',
-            position: 'relative',
-            overflow: 'hidden',
-            '&:after': {
-              content: '""',
-              position: 'absolute',
-              inset: 0,
-              width: '100%',
-              height: '100%',
-              bgcolor: 'rgba(0,0,0,0.2)',
-              zIndex: 1,
-              opacity: 0,
-              transition: 'opacity 0.3s ease-in-out',
-            },
-            '&:hover': {
-              '&:after': {
-                opacity: 1,
-              },
-              '& >div': {
-                opacity: 1,
-              },
-            },
-            ...sx,
-          }}
-        >
-          <Box
-            sx={{
-              zIndex: 2,
-              opacity: field.value?.preview && 0,
-              transition: 'opacity 0.3s ease-in-out',
-            }}
-          >
-            <UploadBox file={field.value} error={!!error} {...other} />
+      render={({ field, fieldState: { error } }) => {
+        const previewUrl =
+          value?.preview ||
+          (typeof value === 'string' && value ? value : null) ||
+          field.value?.preview ||
+          (typeof field.value === 'string' && field.value ? field.value : null);
+
+        const hasError = !!error;
+
+        return (
+          <Box sx={{ width: '100%' }}>
+            <Box
+              display="flex"
+              justifyContent="center"
+              alignItems="center"
+              width="100%"
+              sx={{
+                borderRadius: 1,
+                minHeight: 160,
+                bgcolor: (theme) => alpha(theme.palette.grey[500], 0.08),
+                border: (theme) =>
+                  `dashed 1px ${hasError ? theme.palette.error.main : alpha(theme.palette.grey[500], 0.2)}`,
+                backgroundImage: previewUrl ? `url("${previewUrl}")` : 'none',
+                backgroundSize: 'contain',
+                backgroundRepeat: 'no-repeat',
+                backgroundPosition: 'center',
+                position: 'relative',
+                overflow: 'hidden',
+                ...(previewUrl && {
+                  '&:after': {
+                    content: '""',
+                    position: 'absolute',
+                    inset: 0,
+                    width: '100%',
+                    height: '100%',
+                    bgcolor: 'rgba(0,0,0,0.3)',
+                    zIndex: 1,
+                    opacity: 0,
+                    transition: 'opacity 0.3s ease-in-out',
+                  },
+                  '&:hover': {
+                    '&:after': {
+                      opacity: 1,
+                    },
+                    '& > div': {
+                      opacity: 1,
+                    },
+                  },
+                }),
+                ...sx,
+              }}
+            >
+              <Box
+                sx={{
+                  zIndex: 2,
+                  opacity: previewUrl ? 0 : 1,
+                  transition: 'opacity 0.3s ease-in-out',
+                }}
+              >
+                <UploadBox file={field.value} error={hasError} {...other} />
+              </Box>
+            </Box>
+
+            {(hasError || helperText) && (
+              <FormHelperText error={hasError} sx={{ px: 2, textAlign: 'center', mt: 0.5 }}>
+                {error ? error.message : helperText}
+              </FormHelperText>
+            )}
           </Box>
-        </Box>
-      )}
+        );
+      }}
     />
   );
 }
 
 RHFUploadBox.propTypes = {
   name: PropTypes.string,
-  value: PropTypes.string,
+  value: PropTypes.any,
+  onRemove: PropTypes.func,
   sx: PropTypes.object,
+  helperText: PropTypes.string,
 };
 
 // ----------------------------------------------------------------------

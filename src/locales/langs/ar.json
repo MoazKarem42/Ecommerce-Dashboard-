@@ -46,9 +46,14 @@
     "offers_list": "قائمة العروض",
     "accounting": "المحاسبة",
     "settings": "الإعدادات",
-    "account_settings": "إعدادات الحساب"
+    "account_settings": "إعدادات الحساب",
+    "brands": "العلامات التجارية",
+    "categories": "الأقسام",
+    "sub_categories": "الأقسام الفرعية"
   },
   "pages": {
+    "brand_list_title": "لوحة التحكم: قائمة العلامات التجارية",
+    "category_list_title": "لوحة التحكم: قائمة الأقسام",
     "home_dashboard_title": "لوحة التحكم: نظرة عامة",
     "app_title": "لوحة تحكم CRM: الرئيسية",
     "branch_list_title": "لوحة التحكم: قائمة الفروع",
@@ -1975,5 +1980,137 @@
         "password_changed_successfully": "تم تغيير كلمة المرور بنجاح"
       }
     }
+  },
+
+  "brands": {
+    "title": "إدارة العلامات التجارية",
+    "add_brand": "إضافة علامة تجارية",
+    "edit_brand": "تعديل العلامة التجارية",
+    "brand_details": "تفاصيل العلامة التجارية",
+    "search_placeholder": "البحث عن العلامات التجارية بالاسم...",
+    "not_found": "لم يتم العثور على علامات تجارية",
+    "delete_title": "حذف العلامة التجارية نهائياً؟",
+    "delete_content": "هل أنت متأكد من رغبتك في حذف هذه العلامة التجارية؟ هذا الإجراء نهائي ولا يمكن التراجع عنه.",
+    "delete_confirm": "حذف نهائي",
+    "table": {
+      "brand": "العلامة التجارية",
+      "slug": "الاسم اللطيف",
+      "created_at": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "fields": {
+      "name": "اسم العلامة التجارية",
+      "name_placeholder": "أدخل اسم العلامة التجارية (2-50 حرفاً)",
+      "image": "صورة العلامة التجارية",
+      "image_upload_help": "اسحب أو اختر صورة العلامة التجارية (اختياري)",
+      "remove_image": "إزالة الصورة",
+      "slug": "الاسم اللطيف",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "آخر تحديث"
+    },
+    "validation": {
+      "name_required": "اسم العلامة التجارية مطلوب",
+      "name_min": "يجب أن يتكون اسم العلامة التجارية من حرفين على الأقل",
+      "name_max": "لا يمكن أن يتجاوز اسم العلامة التجارية 50 حرفاً"
+    },
+    "toasts": {
+      "created_success": "تم إنشاء العلامة التجارية بنجاح",
+      "updated_success": "تم تحديث العلامة التجارية بنجاح",
+      "deleted_success": "تم حذف العلامة التجارية بنجاح"
+    }
+  },
+
+  "categories": {
+    "title": "إدارة الأقسام",
+    "add_category": "إضافة قسم",
+    "edit_category": "تعديل القسم",
+    "category_details": "تفاصيل القسم",
+    "search_placeholder": "البحث عن الأقسام بالاسم...",
+    "not_found": "لم يتم العثور على أقسام",
+    "delete_title": "حذف القسم نهائياً؟",
+    "delete_content": "هل أنت متأكد من رغبتك في حذف هذا القسم؟ هذا الإجراء نهائي ولا يمكن التراجع عنه.",
+    "delete_confirm": "حذف نهائي",
+    "tabs": {
+      "categories": "الأقسام",
+      "sub_categories": "الأقسام الفرعية"
+    },
+    "table": {
+      "category": "القسم",
+      "slug": "الاسم اللطيف",
+      "created_at": "تاريخ الإنشاء",
+      "actions": "الإجراءات"
+    },
+    "fields": {
+      "name": "اسم القسم",
+      "name_placeholder": "أدخل اسم القسم (2-50 حرفاً)",
+      "image": "صورة القسم",
+      "image_upload_help": "اسحب أو اختر صورة القسم (اختياري)",
+      "remove_image": "إزالة الصورة",
+      "slug": "الاسم اللطيف",
+      "created_at": "تاريخ الإنشاء",
+      "updated_at": "آخر تحديث"
+    },
+    "validation": {
+      "name_required": "اسم القسم مطلوب",
+      "name_min": "يجب أن يتكون اسم القسم من حرفين على الأقل",
+      "name_max": "لا يمكن أن يتجاوز اسم القسم 50 حرفاً"
+    },
+    "toasts": {
+      "created_success": "تم إنشاء القسم بنجاح",
+      "updated_success": "تم تحديث القسم بنجاح",
+      "deleted_success": "تم حذف القسم بنجاح"
+    }
+  },
+
+  "sub_categories": {
+    "title": "الأقسام الفرعية",
+    "add_sub_category": "إضافة قسم فرعي",
+    "edit_sub_category": "تعديل القسم الفرعي",
+    "sub_category_details": "تفاصيل القسم الفرعي",
+    "search_placeholder": "البحث عن الأقسام الفرعية بالاسم...",
+    "not_found": "لم يتم العثور على أقسام فرعية",
+    "delete_title": "حذف القسم الفرعي نهائياً؟",
+    "delete_content": "هل أنت متأكد من رغبتك في حذف هذا القسم الفرعي؟ هذا الإجراء نهائي ولا يمكن التراجع عنه.",
+    "delete_confirm": "حذف نهائي",
+    "all_categories": "جميع الأقسام",
+    "filter_by_category": "تصفية حسب القسم",
+    "table": {
+      "sub_category": "القسم الفرعي",
+      "parent_category": "القسم الرئيسي",
+      "slug": "الاسم اللطيف",
+      "actions": "الإجراءات"
+    },
+    "fields": {
+      "name": "اسم القسم الفرعي",
+      "name_placeholder": "أدخل اسم القسم الفرعي",
+      "category": "القسم الرئيسي",
+      "category_placeholder": "اختر القسم الرئيسي",
+      "slug": "الاسم اللطيف"
+    },
+    "validation": {
+      "name_required": "اسم القسم الفرعي مطلوب",
+      "name_min": "يجب أن يتكون اسم القسم الفرعي من حرفين على الأقل",
+      "category_required": "القسم الرئيسي مطلوب"
+    },
+    "toasts": {
+      "created_success": "تم إنشاء القسم الفرعي بنجاح",
+      "updated_success": "تم تحديث القسم الفرعي بنجاح",
+      "deleted_success": "تم حذف القسم الفرعي بنجاح"
+    }
+  },
+
+  "common": {
+    "cancel": "إلغاء",
+    "save_changes": "حفظ التغييرات",
+    "create": "إنشـاء",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "view_details": "عرض التفاصيل",
+    "close": "إغلاق",
+    "load_more": "تحميل المزيد",
+    "all": "الكل",
+    "actions": "الإجراءات",
+    "id": "المعرّف"
   }
 }
+

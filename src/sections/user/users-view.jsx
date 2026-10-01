@@ -12,6 +12,7 @@ import UsersListView from './view/users-list-view';
 import UsersPopups from './users-popup';
 import UsersConfirmDialogs from './user-confirm-dialog';
 import { useUsersView } from './hooks/use-users-view';
+import { Button } from '@mui/material';
 
 // ----------------------------------------------------------------------
 
@@ -41,11 +42,16 @@ export default function UsersView() {
 
   return (
     <Container maxWidth={settings.themeStretch ? false : 'lg'}>
-      <PageHeader
-        title="User Management"
-        rightSection={<ViewToggle view={view} setView={setView} />}
-      />
+      <Stack alignItems="flex-start" direction="row" justifyContent="space-between">
+        <PageHeader title="User Management" />
 
+        <Stack direction="row" spacing={2} alignItems="center">
+          <ViewToggle view={view} setView={setView} />
+          {/* <Button variant="contained" onClick={() => openModal('create')} sx={{ width: '100px' }}>
+            Add User
+          </Button> */}
+        </Stack>
+      </Stack>
       <Box my={3} sx={{ width: '100%', height: '1px', bgcolor: 'divider' }} />
 
       <Stack direction="row" justifyContent="space-between" alignItems="center" mb={3}>

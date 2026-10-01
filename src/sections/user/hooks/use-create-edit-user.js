@@ -81,14 +81,12 @@ export default function useUserCreateEditPopup({ handleClose, open, data }) {
     const userId = data?._id || data?.id;
 
     try {
-      // 1. Update basic info (name, email, phone)
       await UserApiEndpoints.updateUser(userId, {
         name: formValues.name,
         email: formValues.email,
         phone: formValues.phone,
       });
 
-      // 2. If role changed and not current user, call role endpoint
       if (formValues.role && formValues.role !== data?.role) {
         if (!isCurrentUser) {
           await UserApiEndpoints.changeUserRole(userId, formValues.role);

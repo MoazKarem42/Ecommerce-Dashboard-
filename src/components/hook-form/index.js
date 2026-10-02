@@ -14,3 +14,4 @@ export { default as RHFTextField } from './rhf-text-field';
 export { default as RHFAutocomplete } from './rhf-autocomplete';
 export { default as RHFWeekdayToggle } from './rhf-toggle-days';
 export { default as RHFDate } from './rfh-input-date';
+export { default as RHFTagInput } from './rhf-tag-input';

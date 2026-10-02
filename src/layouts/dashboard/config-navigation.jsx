@@ -123,6 +123,8 @@ const ICONS = {
   brandsActive: iconName('solar:tag-bold'),
   categories: iconName('solar:folder-with-files-outline'),
   categoriesActive: iconName('solar:folder-with-files-bold'),
+  products: iconName('solar:box-outline'),
+  productsActive: iconName('solar:box-bold'),
 };
 
 // ----------------------------------------------------------------------
@@ -130,6 +132,16 @@ const ICONS = {
 export function useNavData() {
   const { t } = useTranslate();
   const { user } = useAuthContext();
+
+  const productsList = useMemo(
+    () => ({
+      title: t('navigation.products') || 'Products',
+      path: paths.dashboard.products.root,
+      icon: ICONS.products,
+      iconActive: ICONS.productsActive,
+    }),
+    [t]
+  );
 
   const usersList = useMemo(
     () => ({
@@ -182,6 +194,7 @@ export function useNavData() {
             icon: ICONS.home,
             iconActive: ICONS.homeActive,
           },
+          productsList,
           categoriesList,
           brandsList,
           usersList,
@@ -189,7 +202,7 @@ export function useNavData() {
         ],
       },
     ],
-    [t, categoriesList, brandsList, usersList, profileItem]
+    [t, productsList, categoriesList, brandsList, usersList, profileItem]
   );
 
   return data;

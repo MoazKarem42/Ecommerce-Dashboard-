@@ -46,6 +46,12 @@ export const paths = {
     category: {
       root: '/categories',
     },
+    products: {
+      root: '/products',
+    },
+    product: {
+      root: '/products',
+    },
     profile: '/profile',
   },
 };

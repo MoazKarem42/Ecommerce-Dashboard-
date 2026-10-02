@@ -50,9 +50,11 @@
     "brands": "العلامات التجارية",
     "categories": "الأقسام",
     "sub_categories": "الأقسام الفرعية",
-    "products": "المنتجات"
+    "products": "المنتجات",
+    "orders": "الطلبات"
   },
   "pages": {
+    "order_list_title": "لوحة التحكم: قائمة الطلبات",
     "product_list_title": "لوحة التحكم: قائمة المنتجات",
     "brand_list_title": "لوحة التحكم: قائمة العلامات التجارية",
     "category_list_title": "لوحة التحكم: قائمة الأقسام",
@@ -2193,6 +2195,91 @@
       "created_success": "تم إنشاء المنتج بنجاح",
       "updated_success": "تم تحديث المنتج بنجاح",
       "deleted_success": "تم حذف المنتج بنجاح"
+    }
+  },
+
+  "orders": {
+    "title": "إدارة الطلبات",
+    "order_details": "تفاصيل الطلب",
+    "not_found": "لم يتم العثور على طلبات",
+    "search_placeholder": "البحث بالعميل، البريد الإلكتروني، رقم الطلب، أو المدينة...",
+    "deliver_title": "تحديد الطلب كمُسلَّم؟",
+    "deliver_content": "هل أنت متأكد من رغبتك في تحديد هذا الطلب كمُسلَّم؟ بالنسبة للدفع عند الاستلام، سيتم أيضاً تأكيد استلام المبلغ.",
+    "deliver_confirm": "تحديد كمُسلَّم",
+    "cancel_title": "إلغاء الطلب؟",
+    "cancel_content": "هل أنت متأكد من رغبتك في إلغاء هذا الطلب؟ لا يمكن التراجع عن هذا الإجراء.",
+    "cancel_confirm": "إلغاء الطلب",
+    "status": {
+      "all": "جميع الطلبات",
+      "pending": "قيد التوصيل",
+      "delivered": "تم التوصيل",
+      "not_delivered": "لم يتم التوصيل",
+      "paid": "تم الدفع",
+      "unpaid": "غير مدفوع",
+      "cancelled": "ملغي",
+      "active": "نشط"
+    },
+    "filters": {
+      "all": "الكل",
+      "delivery_status": "حالة التوصيل",
+      "payment_status": "حالة الدفع",
+      "cancellation_status": "حالة الإلغاء",
+      "clear_filters": "إعادة ضبط الفلاتر",
+      "only_delivered": "تم التوصيل",
+      "only_not_delivered": "لم يتم التوصيل",
+      "only_paid": "تم الدفع",
+      "only_unpaid": "غير مدفوع",
+      "only_cancelled": "ملغي",
+      "only_active": "نشط (غير ملغي)"
+    },
+    "table": {
+      "order_id": "رقم الطلب",
+      "customer": "العميل",
+      "items": "المنتجات",
+      "total": "الإجمالي",
+      "payment": "الدفع",
+      "delivery": "التوصيل",
+      "status": "الحالة",
+      "date": "التاريخ",
+      "actions": "الإجراءات"
+    },
+    "details": {
+      "customer_info": "بيانات العميل",
+      "customer_name": "اسم العميل",
+      "customer_email": "البريد الإلكتروني",
+      "customer_phone": "رقم الهاتف",
+      "shipping_address": "عنوان الشحن",
+      "address_details": "تفاصيل العنوان",
+      "city": "المدينة",
+      "postal_code": "الرمز البريدي",
+      "phone": "الهاتف",
+      "order_items": "منتجات الطلب",
+      "product": "المنتج",
+      "unit_price": "سعر الوحدة",
+      "quantity": "الكمية",
+      "line_total": "الإجمالي",
+      "color": "اللون",
+      "order_summary": "ملخص الطلب",
+      "subtotal": "مجموع المنتجات",
+      "tax": "الضريبة",
+      "shipping": "رسوم الشحن",
+      "total_price": "السعر الإجمالي للطلب",
+      "payment_method": "طريقة الدفع",
+      "cash_on_delivery": "الدفع عند الاستلام",
+      "card_payment": "بطاقة ائتمان",
+      "timestamps": "الخط الزمني للطلب",
+      "created_at": "تاريخ الطلب",
+      "paid_at": "تاريخ الدفع",
+      "delivered_at": "تاريخ التوصيل",
+      "cancelled_at": "تاريخ الإلغاء",
+      "not_yet": "ليس بعد",
+      "items_count": "منتجات",
+      "mark_as_delivered": "تحديد كمُسلَّم",
+      "cancel_order": "إلغاء الطلب"
+    },
+    "toasts": {
+      "deliver_success": "تم تحديد الطلب كمُسلَّم بنجاح",
+      "cancel_success": "تم إلغاء الطلب بنجاح"
     }
   },
 

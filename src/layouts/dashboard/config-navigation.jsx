@@ -125,6 +125,8 @@ const ICONS = {
   categoriesActive: iconName('solar:folder-with-files-bold'),
   products: iconName('solar:box-outline'),
   productsActive: iconName('solar:box-bold'),
+  orders: iconName('solar:bill-list-outline'),
+  ordersActive: iconName('solar:bill-list-bold'),
 };
 
 // ----------------------------------------------------------------------
@@ -132,6 +134,16 @@ const ICONS = {
 export function useNavData() {
   const { t } = useTranslate();
   const { user } = useAuthContext();
+
+  const ordersList = useMemo(
+    () => ({
+      title: t('navigation.orders') || 'Orders',
+      path: paths.dashboard.orders.root,
+      icon: ICONS.orders,
+      iconActive: ICONS.ordersActive,
+    }),
+    [t]
+  );
 
   const productsList = useMemo(
     () => ({
@@ -194,6 +206,7 @@ export function useNavData() {
             icon: ICONS.home,
             iconActive: ICONS.homeActive,
           },
+          ordersList,
           productsList,
           categoriesList,
           brandsList,
@@ -202,7 +215,7 @@ export function useNavData() {
         ],
       },
     ],
-    [t, productsList, categoriesList, brandsList, usersList, profileItem]
+    [t, ordersList, productsList, categoriesList, brandsList, usersList, profileItem]
   );
 
   return data;

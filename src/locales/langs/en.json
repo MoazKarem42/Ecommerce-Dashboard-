@@ -50,9 +50,11 @@
     "brands": "Brands",
     "categories": "Categories",
     "sub_categories": "Sub-Categories",
-    "products": "Products"
+    "products": "Products",
+    "orders": "Orders"
   },
   "pages": {
+    "order_list_title": "Dashboard: Order List",
     "product_list_title": "Dashboard: Product List",
     "brand_list_title": "Dashboard: Brand List",
     "category_list_title": "Dashboard: Category List",
@@ -2196,6 +2198,91 @@
       "created_success": "Product created successfully",
       "updated_success": "Product updated successfully",
       "deleted_success": "Product deleted successfully"
+    }
+  },
+
+  "orders": {
+    "title": "Order Management",
+    "order_details": "Order Details",
+    "not_found": "No orders found",
+    "search_placeholder": "Search by customer, email, order ID, or city...",
+    "deliver_title": "Mark Order as Delivered?",
+    "deliver_content": "Are you sure you want to mark this order as delivered? For cash orders, this also confirms payment has been received.",
+    "deliver_confirm": "Mark as Delivered",
+    "cancel_title": "Cancel Order?",
+    "cancel_content": "Are you sure you want to cancel this order? This action cannot be reversed.",
+    "cancel_confirm": "Cancel Order",
+    "status": {
+      "all": "All Orders",
+      "pending": "Pending Delivery",
+      "delivered": "Delivered",
+      "not_delivered": "Not Delivered",
+      "paid": "Paid",
+      "unpaid": "Unpaid",
+      "cancelled": "Cancelled",
+      "active": "Active"
+    },
+    "filters": {
+      "all": "All",
+      "delivery_status": "Delivery Status",
+      "payment_status": "Payment Status",
+      "cancellation_status": "Cancellation Status",
+      "clear_filters": "Clear Filters",
+      "only_delivered": "Delivered",
+      "only_not_delivered": "Not Delivered",
+      "only_paid": "Paid",
+      "only_unpaid": "Unpaid",
+      "only_cancelled": "Cancelled",
+      "only_active": "Active (Not Cancelled)"
+    },
+    "table": {
+      "order_id": "Order ID",
+      "customer": "Customer",
+      "items": "Items",
+      "total": "Total Price",
+      "payment": "Payment",
+      "delivery": "Delivery",
+      "status": "Status",
+      "date": "Date",
+      "actions": "Actions"
+    },
+    "details": {
+      "customer_info": "Customer Information",
+      "customer_name": "Customer Name",
+      "customer_email": "Customer Email",
+      "customer_phone": "Customer Phone",
+      "shipping_address": "Shipping Address",
+      "address_details": "Address Details",
+      "city": "City",
+      "postal_code": "Postal Code",
+      "phone": "Phone",
+      "order_items": "Order Items",
+      "product": "Product",
+      "unit_price": "Unit Price",
+      "quantity": "Quantity",
+      "line_total": "Total",
+      "color": "Color",
+      "order_summary": "Order Summary",
+      "subtotal": "Items Subtotal",
+      "tax": "Tax",
+      "shipping": "Shipping Fee",
+      "total_price": "Total Order Price",
+      "payment_method": "Payment Method",
+      "cash_on_delivery": "Cash on Delivery",
+      "card_payment": "Card Payment",
+      "timestamps": "Order Timeline",
+      "created_at": "Placed At",
+      "paid_at": "Paid At",
+      "delivered_at": "Delivered At",
+      "cancelled_at": "Cancelled At",
+      "not_yet": "Not yet",
+      "items_count": "items",
+      "mark_as_delivered": "Mark as Delivered",
+      "cancel_order": "Cancel Order"
+    },
+    "toasts": {
+      "deliver_success": "Order marked as delivered successfully",
+      "cancel_success": "Order cancelled successfully"
     }
   },
 

@@ -14,6 +14,7 @@ const UserProfilePage = lazy(() => import('src/pages/dashboard/user/profile'));
 const BrandListPage = lazy(() => import('src/pages/dashboard/brand/list'));
 const CategoryListPage = lazy(() => import('src/pages/dashboard/category/list'));
 const ProductListPage = lazy(() => import('src/pages/dashboard/product/list'));
+const OrderListPage = lazy(() => import('src/pages/dashboard/order/list'));
 
 // ----------------------------------------------------------------------
 
@@ -45,6 +46,10 @@ export const dashboardRoutes = [
       {
         path: 'products',
         element: <ProductListPage />,
+      },
+      {
+        path: 'orders',
+        element: <OrderListPage />,
       },
       {
         path: 'users',

@@ -1,15 +1,12 @@
 import PropTypes from 'prop-types';
-import { useState, useEffect } from 'react';
+import { useMemo, useEffect } from 'react';
+import { useForm } from 'react-hook-form';
 import Button from '@mui/material/Button';
 import Stack from '@mui/material/Stack';
 import Typography from '@mui/material/Typography';
-import Grid from '@mui/material/Grid';
-import FormControl from '@mui/material/FormControl';
-import InputLabel from '@mui/material/InputLabel';
-import Select from '@mui/material/Select';
-import MenuItem from '@mui/material/MenuItem';
 
 import PopupModal from 'src/components/base-popup-modal/popup-modal';
+import FormProvider, { RHFSelect } from 'src/components/hook-form';
 import { useTranslate } from 'src/locales';
 
 export default function OrderFilterPopup({
@@ -22,38 +19,62 @@ export default function OrderFilterPopup({
 }) {
   const { t } = useTranslate();
 
-  const [localFilters, setLocalFilters] = useState({
-    isDelivered: filters?.isDelivered ?? '',
-    isPaid: filters?.isPaid ?? '',
-    isCancelled: filters?.isCancelled ?? '',
+  const deliveryOptions = useMemo(
+    () => [
+      { value: '', label: t('orders.filters.all') || 'All' },
+      { value: 'true', label: t('orders.filters.only_delivered') || 'Delivered' },
+      { value: 'false', label: t('orders.filters.only_not_delivered') || 'Not Delivered' },
+    ],
+    [t]
+  );
+
+  const paymentOptions = useMemo(
+    () => [
+      { value: '', label: t('orders.filters.all') || 'All' },
+      { value: 'true', label: t('orders.filters.only_paid') || 'Paid' },
+      { value: 'false', label: t('orders.filters.only_unpaid') || 'Unpaid' },
+    ],
+    [t]
+  );
+
+  const cancellationOptions = useMemo(
+    () => [
+      { value: '', label: t('orders.filters.all') || 'All' },
+      { value: 'false', label: t('orders.filters.only_active') || 'Active (Not Cancelled)' },
+      { value: 'true', label: t('orders.filters.only_cancelled') || 'Cancelled' },
+    ],
+    [t]
+  );
+
+  const methods = useForm({
+    defaultValues: {
+      isDelivered: filters?.isDelivered ?? '',
+      isPaid: filters?.isPaid ?? '',
+      isCancelled: filters?.isCancelled ?? '',
+    },
   });
+
+  const { reset, handleSubmit } = methods;
 
   useEffect(() => {
     if (open) {
-      setLocalFilters({
+      reset({
         isDelivered: filters?.isDelivered ?? '',
         isPaid: filters?.isPaid ?? '',
         isCancelled: filters?.isCancelled ?? '',
       });
     }
-  }, [open, filters]);
+  }, [open, filters, reset]);
 
-  const handleChange = (key, value) => {
-    setLocalFilters((prev) => ({
-      ...prev,
-      [key]: value,
-    }));
-  };
-
-  const handleApply = () => {
-    Object.entries(localFilters).forEach(([key, val]) => {
-      onFilterChange?.(key, val);
-    });
+  const onSubmit = handleSubmit((formValues) => {
+    onFilterChange?.('isDelivered', formValues.isDelivered ?? '');
+    onFilterChange?.('isPaid', formValues.isPaid ?? '');
+    onFilterChange?.('isCancelled', formValues.isCancelled ?? '');
     handleClose();
-  };
+  });
 
   const handleClearAll = () => {
-    setLocalFilters({
+    reset({
       isDelivered: '',
       isPaid: '',
       isCancelled: '',
@@ -63,9 +84,9 @@ export default function OrderFilterPopup({
   };
 
   const hasDraftOrActiveFilters = Boolean(
-    localFilters.isDelivered !== '' ||
-    localFilters.isPaid !== '' ||
-    localFilters.isCancelled !== '' ||
+    filters?.isDelivered !== '' ||
+    filters?.isPaid !== '' ||
+    filters?.isCancelled !== '' ||
     hasActiveFilters
   );
 
@@ -88,71 +109,42 @@ export default function OrderFilterPopup({
         ) : null
       }
     >
-      <Grid container spacing={2.5} sx={{ mt: 0.5 }}>
-        {/* Delivery Status Select */}
-        <Grid item xs={12} sm={4}>
-          <FormControl fullWidth size="medium">
-            <InputLabel>{t('orders.filters.delivery_status') || 'Delivery Status'}</InputLabel>
-            <Select
-              value={localFilters.isDelivered}
-              label={t('orders.filters.delivery_status') || 'Delivery Status'}
-              onChange={(e) => handleChange('isDelivered', e.target.value)}
-            >
-              <MenuItem value="">
-                <em>{t('orders.filters.all') || 'All'}</em>
-              </MenuItem>
-              <MenuItem value="true">{t('orders.filters.only_delivered') || 'Delivered'}</MenuItem>
-              <MenuItem value="false">{t('orders.filters.only_not_delivered') || 'Not Delivered'}</MenuItem>
-            </Select>
-          </FormControl>
-        </Grid>
+      <FormProvider methods={methods} onSubmit={onSubmit}>
+        <Stack spacing={2} mt={1}>
+          <RHFSelect
+            name="isDelivered"
+            label={t('orders.filters.delivery_status') || 'Delivery Status'}
+            placeholder={t('orders.filters.all') || 'All'}
+            options={deliveryOptions}
+            noSearch
+          />
 
-        {/* Payment Status Select */}
-        <Grid item xs={12} sm={4}>
-          <FormControl fullWidth size="medium">
-            <InputLabel>{t('orders.filters.payment_status') || 'Payment Status'}</InputLabel>
-            <Select
-              value={localFilters.isPaid}
-              label={t('orders.filters.payment_status') || 'Payment Status'}
-              onChange={(e) => handleChange('isPaid', e.target.value)}
-            >
-              <MenuItem value="">
-                <em>{t('orders.filters.all') || 'All'}</em>
-              </MenuItem>
-              <MenuItem value="true">{t('orders.filters.only_paid') || 'Paid'}</MenuItem>
-              <MenuItem value="false">{t('orders.filters.only_unpaid') || 'Unpaid'}</MenuItem>
-            </Select>
-          </FormControl>
-        </Grid>
+          <RHFSelect
+            name="isPaid"
+            label={t('orders.filters.payment_status') || 'Payment Status'}
+            placeholder={t('orders.filters.all') || 'All'}
+            options={paymentOptions}
+            noSearch
+          />
 
-        {/* Cancellation Status Select */}
-        <Grid item xs={12} sm={4}>
-          <FormControl fullWidth size="medium">
-            <InputLabel>{t('orders.filters.cancellation_status') || 'Cancellation Status'}</InputLabel>
-            <Select
-              value={localFilters.isCancelled}
-              label={t('orders.filters.cancellation_status') || 'Cancellation Status'}
-              onChange={(e) => handleChange('isCancelled', e.target.value)}
-            >
-              <MenuItem value="">
-                <em>{t('orders.filters.all') || 'All'}</em>
-              </MenuItem>
-              <MenuItem value="false">{t('orders.filters.only_active') || 'Active (Not Cancelled)'}</MenuItem>
-              <MenuItem value="true">{t('orders.filters.only_cancelled') || 'Cancelled'}</MenuItem>
-            </Select>
-          </FormControl>
-        </Grid>
-      </Grid>
+          <RHFSelect
+            name="isCancelled"
+            label={t('orders.filters.cancellation_status') || 'Cancellation Status'}
+            placeholder={t('orders.filters.all') || 'All'}
+            options={cancellationOptions}
+            noSearch
+          />
+        </Stack>
 
-      {/* Action Buttons */}
-      <Stack direction="row" gap={2} my={3} pt={2} justifyContent="flex-end">
-        <Button onClick={handleClose} variant="outlined" color="inherit">
-          {t('common.cancel') || 'Cancel'}
-        </Button>
-        <Button onClick={handleApply} variant="contained" color="primary">
-          {t('orders.filters.apply_filters') || 'Apply Filter'}
-        </Button>
-      </Stack>
+        <Stack direction="row" gap={2} my={3} pt={4} justifyContent="end">
+          <Button onClick={handleClose} variant="outlined" type="button">
+            {t('common.cancel') || 'Cancel'}
+          </Button>
+          <Button variant="contained" type="submit">
+            {t('orders.filters.apply_filters') || 'Apply Filter'}
+          </Button>
+        </Stack>
+      </FormProvider>
     </PopupModal>
   );
 }

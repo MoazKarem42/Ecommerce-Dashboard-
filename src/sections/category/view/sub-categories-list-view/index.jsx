@@ -2,11 +2,6 @@ import PropTypes from 'prop-types';
 import Table from '@mui/material/Table';
 import TableBody from '@mui/material/TableBody';
 import TableContainer from '@mui/material/TableContainer';
-import Stack from '@mui/material/Stack';
-import FormControl from '@mui/material/FormControl';
-import InputLabel from '@mui/material/InputLabel';
-import Select from '@mui/material/Select';
-import MenuItem from '@mui/material/MenuItem';
 
 import Scrollbar from 'src/components/scrollbar';
 import {
@@ -39,35 +34,11 @@ export default function SubCategoriesListView(props) {
     tableData,
     denseHeight,
     subCategoriesData,
-    categoriesList,
     categoryMap,
-    categoryFilter,
-    onCategoryFilterChange,
   } = useSubCategoryList(props);
 
   return (
     <>
-      {/* Category Filter dropdown */}
-      <Stack direction="row" spacing={2} mb={3} alignItems="center">
-        <FormControl size="small" sx={{ minWidth: 220 }}>
-          <InputLabel>{t('sub_categories.filter_by_category') || 'Filter by Category'}</InputLabel>
-          <Select
-            value={categoryFilter || ''}
-            label={t('sub_categories.filter_by_category') || 'Filter by Category'}
-            onChange={(e) => onCategoryFilterChange(e.target.value)}
-          >
-            <MenuItem value="">
-              <em>{t('sub_categories.all_categories') || 'All Categories'}</em>
-            </MenuItem>
-            {categoriesList.map((cat) => (
-              <MenuItem key={cat._id || cat.id} value={cat._id || cat.id}>
-                {cat.name}
-              </MenuItem>
-            ))}
-          </Select>
-        </FormControl>
-      </Stack>
-
       <TableContainer sx={{ position: 'relative', overflow: 'unset' }}>
         <Scrollbar>
           <Table size={dense ? 'small' : 'medium'} sx={{ minWidth: 700 }}>

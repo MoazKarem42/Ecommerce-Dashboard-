@@ -87,7 +87,7 @@ export function createHeaderStyles(theme) {
     textAlign: 'center',
     verticalAlign: 'middle',
     letterSpacing: '0.08em',
-    color: theme.palette.mode === 'dark' ? pallet.common.white : pallet.text.primary,
+    color: "#ed1d24",
     marginLeft: '8px',
     [theme.breakpoints.down('sm')]: {
       whiteSpace: 'normal',

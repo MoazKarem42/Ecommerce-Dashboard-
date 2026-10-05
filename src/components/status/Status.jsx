@@ -189,7 +189,7 @@ export default function Status({ status, statusLabel, colorStyle, sx, isDropdown
         ...computedStyle,
         width: 'fit-content',
         p: '.08rem .5rem',
-        minWidth:'120px',
+        minWidth: '120px',
         borderRadius: '6px',
         border: '1px solid currentColor',
         cursor: isDropdown ? 'pointer' : 'default',

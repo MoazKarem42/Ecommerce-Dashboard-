@@ -8,6 +8,7 @@ import Tab from '@mui/material/Tab';
 import ViewToggle from 'src/components/view-toggle';
 import PageHeader from '@/components/shared/page-header';
 import SearchField from '@/components/shared/search-field';
+import FilterBtn from 'src/components/shared/filter-btn';
 import Iconify from 'src/components/iconify';
 import { useSettingsContext } from 'src/components/settings';
 
@@ -23,6 +24,7 @@ export default function CategoriesView() {
   const {
     t,
     currentTab,
+    setCurrentTab,
     handleChangeTab,
     view,
     setView,
@@ -43,6 +45,17 @@ export default function CategoriesView() {
     deleteSubCategoryHandler,
   } = useCategoriesView();
 
+  const handleApplyCategoryFilter = (catId) => {
+    setSelectedCategoryFilter(catId);
+    if (currentTab !== 'sub_categories') {
+      setCurrentTab('sub_categories');
+    }
+  };
+
+  const handleClearCategoryFilter = () => {
+    setSelectedCategoryFilter('');
+  };
+
   return (
     <Container maxWidth={settings.themeStretch ? false : 'lg'}>
       {/* Top Header */}
@@ -57,6 +70,7 @@ export default function CategoriesView() {
               variant="contained"
               startIcon={<Iconify icon="mingcute:add-line" />}
               onClick={() => openModal('create_category')}
+              sx={{ width: '150px' }}
             >
               {t('categories.add_category') || 'Add Category'}
             </Button>
@@ -65,6 +79,7 @@ export default function CategoriesView() {
               variant="contained"
               startIcon={<Iconify icon="mingcute:add-line" />}
               onClick={() => openModal('create_sub_category')}
+              sx={{ width: '150px' }}
             >
               {t('sub_categories.add_sub_category') || 'Add Sub-Category'}
             </Button>
@@ -96,7 +111,7 @@ export default function CategoriesView() {
         />
       </Tabs>
 
-      {/* Search Bar */}
+      {/* Search Bar & Filter */}
       <Stack direction="row" justifyContent="space-between" alignItems="center" my={3}>
         <SearchField
           searchValue={searchValue}
@@ -108,6 +123,8 @@ export default function CategoriesView() {
           }
           sx={{ width: { xs: '100%', sm: 350 } }}
         />
+
+        <FilterBtn onClick={() => openModal('filter')} />
       </Stack>
 
       {/* Views */}
@@ -147,6 +164,9 @@ export default function CategoriesView() {
         modal={modal}
         closeModal={closeModal}
         defaultCategoryId={selectedCategoryFilter}
+        selectedCategoryFilter={selectedCategoryFilter}
+        onCategoryFilterChange={handleApplyCategoryFilter}
+        onClearCategoryFilter={handleClearCategoryFilter}
       />
 
       {/* Confirm Dialogs */}

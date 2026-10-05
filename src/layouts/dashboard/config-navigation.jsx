@@ -185,16 +185,6 @@ export function useNavData() {
     [t]
   );
 
-  const profileItem = useMemo(
-    () => ({
-      title: 'My Profile',
-      path: paths.dashboard.profile,
-      icon: ICONS.user,
-      iconActive: ICONS.user,
-    }),
-    []
-  );
-
   const data = useMemo(
     () => [
       {
@@ -211,11 +201,10 @@ export function useNavData() {
           categoriesList,
           brandsList,
           usersList,
-          profileItem,
         ],
       },
     ],
-    [t, ordersList, productsList, categoriesList, brandsList, usersList, profileItem]
+    [t, ordersList, productsList, categoriesList, brandsList, usersList]
   );
 
   return data;

@@ -101,7 +101,7 @@ function Header({ onOpenNav }) {
             sx={{
                 display: { xs: 'none', sm: 'block' }
               }}
-            >MedFlow</headerStyles.LogoText>
+            > Store</headerStyles.LogoText>
           </headerStyles.LogoBlock>
 
           <Box sx={{ flexGrow: 1 }} />

@@ -46,6 +46,7 @@ export default function BrandsView() {
             variant="contained"
             startIcon={<Iconify icon="mingcute:add-line" />}
             onClick={() => openModal('create')}
+            sx={{ width: '150px' }}
           >
             {t('brands.add_brand') || 'Add Brand'}
           </Button>

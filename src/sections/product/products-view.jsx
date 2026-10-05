@@ -6,12 +6,12 @@ import Button from '@mui/material/Button';
 import ViewToggle from 'src/components/view-toggle';
 import PageHeader from '@/components/shared/page-header';
 import SearchField from '@/components/shared/search-field';
+import FilterBtn from 'src/components/shared/filter-btn';
 import Iconify from 'src/components/iconify';
 import { useSettingsContext } from 'src/components/settings';
 
 import ProductsListView from './view/products-list-view';
 import ProductsGridView from './view/products-grid-view';
-import ProductFilters from './product-filters';
 import ProductsPopups from './products-popup';
 import ProductConfirmDialogs from './product-confirm-dialog';
 import useProductsView from 'src/hooks/products/use-products-view';
@@ -60,23 +60,23 @@ export default function ProductsView() {
 
       <Box my={3} sx={{ width: '100%', height: '1px', bgcolor: 'divider' }} />
 
-      {/* Search Bar */}
-      <Stack direction="row" justifyContent="space-between" alignItems="center" mb={2}>
+      {/* Search Bar & Filter Button */}
+      <Stack
+        direction="row"
+        justifyContent="space-between"
+        alignItems="center"
+        mb={3}
+        flexWrap="wrap"
+        gap={2}
+      >
         <SearchField
           searchValue={searchValue}
           onSearchChange={(e) => setSearchValue(e.target.value)}
           placeholder={t('products.search_placeholder') || 'Search products by title...'}
           sx={{ width: { xs: '100%', sm: 350 } }}
         />
+        <FilterBtn onClick={() => openModal('filter')} />
       </Stack>
-
-      {/* Filter Controls (Category, Brand, Price Range, Clear) */}
-      <ProductFilters
-        filters={filters}
-        onFilterChange={handleFilterChange}
-        onClearFilters={handleClearFilters}
-        hasActiveFilters={hasActiveFilters}
-      />
 
       {/* Views */}
       {view === 'list' ? (
@@ -100,8 +100,15 @@ export default function ProductsView() {
         />
       )}
 
-      {/* Popups (Create / Edit / Details) */}
-      <ProductsPopups modal={modal} closeModal={closeModal} />
+      {/* Popups (Create / Edit / Details / Filter) */}
+      <ProductsPopups
+        modal={modal}
+        closeModal={closeModal}
+        filters={filters}
+        onFilterChange={handleFilterChange}
+        onClearFilters={handleClearFilters}
+        hasActiveFilters={hasActiveFilters}
+      />
 
       {/* Confirm Dialogs */}
       <ProductConfirmDialogs

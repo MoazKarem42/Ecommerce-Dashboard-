@@ -19,7 +19,7 @@ const UserCreateEditPopup = ({ handleClose, open, data }) => {
 
   return (
     <PopupModal
-      width="md"
+      width="large"
       title="Edit User"
       handleClose={handleClose}
       open={open}

@@ -25,7 +25,7 @@ export default function CategoryDetailsPopup({ handleClose, open, data = {} }) {
 
   return (
     <PopupModal
-      width="sm"
+      width="large"
       title={t('categories.category_details') || 'Category Details'}
       handleClose={handleClose}
       open={open}

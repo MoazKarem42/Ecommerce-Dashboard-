@@ -31,7 +31,7 @@ const CategoryCreateEditPopup = ({ handleClose, open, data }) => {
 
   return (
     <PopupModal
-      width="sm"
+      width="large"
       title={
         isEdit
           ? t('categories.edit_category') || 'Edit Category'

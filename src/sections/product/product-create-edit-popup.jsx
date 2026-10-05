@@ -45,7 +45,7 @@ const ProductCreateEditPopup = ({ handleClose, open, data }) => {
 
   return (
     <PopupModal
-      width="md"
+      width="large"
       title={
         isEdit
           ? t('products.edit_product') || 'Edit Product'

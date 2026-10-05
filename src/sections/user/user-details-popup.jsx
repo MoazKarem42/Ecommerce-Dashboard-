@@ -39,7 +39,7 @@ export default function UserDetailsInfoPopup({ handleClose, open, data = {} }) {
 
   return (
     <PopupModal
-      width="md"
+      width="large"
       title="User Details"
       handleClose={handleClose}
       open={open}

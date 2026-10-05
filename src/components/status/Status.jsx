@@ -89,6 +89,7 @@ export default function Status({ status, statusLabel, colorStyle, sx, isDropdown
         };
 
       case 'completed':
+      case 'delivered':
       case 'approved':
       case 'follow_up':
         return {

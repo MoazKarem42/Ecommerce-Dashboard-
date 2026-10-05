@@ -7,14 +7,16 @@ import Divider from '@mui/material/Divider';
 
 import Iconify from 'src/components/iconify';
 import { mainCardStyle } from 'src/shared';
-import OrderDropdownActions from '../../order-dropdown-actions';
 import useOrderCard from 'src/hooks/orders/use-order-card';
+import OrderDropdownActions from '../../order-dropdown-actions';
+import OrderStatusDropdown from '../../order-status-dropdown';
 
 const OrderCard = ({
   row,
   onViewDetails,
   onDeliver,
   onCancel,
+  onUpdateStatus,
 }) => {
   const {
     _id,
@@ -87,14 +89,8 @@ const OrderCard = ({
       </Stack>
 
       {/* Status Chips */}
-      <Stack direction="row" spacing={0.75} mt={1.5} flexWrap="wrap">
-        {isCancelled ? (
-          <Chip size="small" label="Cancelled" color="error" variant="filled" />
-        ) : isDelivered ? (
-          <Chip size="small" label="Delivered" color="success" variant="filled" />
-        ) : (
-          <Chip size="small" label="Pending" color="warning" variant="filled" />
-        )}
+      <Stack direction="row" spacing={0.75} mt={1.5} alignItems="center" flexWrap="wrap" gap={0.75}>
+        <OrderStatusDropdown row={row} onUpdateStatus={onUpdateStatus} />
 
         <Chip
           size="small"
@@ -144,6 +140,7 @@ OrderCard.propTypes = {
   onViewDetails: PropTypes.func,
   onDeliver: PropTypes.func,
   onCancel: PropTypes.func,
+  onUpdateStatus: PropTypes.func,
 };
 
 export default OrderCard;

@@ -17,7 +17,7 @@ import OrderTableRow from './order-table-row';
 import useOrderList from 'src/hooks/orders/use-order-list';
 
 export default function OrdersListView(props) {
-  const { onViewDetails, onDeliver, onCancel } = props;
+  const { onViewDetails, onDeliver, onCancel, onUpdateStatus } = props;
 
   const {
     t,
@@ -66,6 +66,7 @@ export default function OrdersListView(props) {
                         onViewDetails={onViewDetails}
                         onDeliver={onDeliver}
                         onCancel={onCancel}
+                        onUpdateStatus={onUpdateStatus}
                       />
                     ))}
                 </>
@@ -107,4 +108,5 @@ OrdersListView.propTypes = {
   onViewDetails: PropTypes.func,
   onDeliver: PropTypes.func,
   onCancel: PropTypes.func,
+  onUpdateStatus: PropTypes.func,
 };

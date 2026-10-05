@@ -8,6 +8,7 @@ import Stack from '@mui/material/Stack';
 
 import useOrderTableRow from 'src/hooks/orders/use-table-row';
 import OrderDropdownActions from '../../order-dropdown-actions';
+import OrderStatusDropdown from '../../order-status-dropdown';
 
 export default function OrderTableRow({
   row,
@@ -15,6 +16,7 @@ export default function OrderTableRow({
   onViewDetails,
   onDeliver,
   onCancel,
+  onUpdateStatus,
 }) {
   const {
     _id,
@@ -105,15 +107,9 @@ export default function OrderTableRow({
         />
       </TableCell>
 
-      {/* Overall Status */}
+      {/* Overall Status (Interactive Status Dropdown) */}
       <TableCell>
-        {isCancelled ? (
-          <Chip size="small" label="Cancelled" color="error" variant="filled" />
-        ) : isDelivered ? (
-          <Chip size="small" label="Completed" color="success" variant="filled" />
-        ) : (
-          <Chip size="small" label="In Progress" color="info" variant="filled" />
-        )}
+        <OrderStatusDropdown row={row} onUpdateStatus={onUpdateStatus} />
       </TableCell>
 
       {/* Created Date */}
@@ -146,4 +142,5 @@ OrderTableRow.propTypes = {
   onViewDetails: PropTypes.func,
   onDeliver: PropTypes.func,
   onCancel: PropTypes.func,
+  onUpdateStatus: PropTypes.func,
 };

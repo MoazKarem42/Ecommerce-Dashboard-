@@ -2279,7 +2279,8 @@
     },
     "toasts": {
       "deliver_success": "تم تحديد الطلب كمُسلَّم بنجاح",
-      "cancel_success": "تم إلغاء الطلب بنجاح"
+      "cancel_success": "تم إلغاء الطلب بنجاح",
+      "status_updated": "تم تحديث حالة الطلب بنجاح"
     }
   },
 

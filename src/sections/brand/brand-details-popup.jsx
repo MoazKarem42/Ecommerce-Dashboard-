@@ -26,7 +26,7 @@ export default function BrandDetailsPopup({ handleClose, open, data = {} }) {
 
   return (
     <PopupModal
-      width="sm"
+      width="large"
       title={t('brands.brand_details') || 'Brand Details'}
       handleClose={handleClose}
       open={open}

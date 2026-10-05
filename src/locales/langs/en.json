@@ -2282,7 +2282,8 @@
     },
     "toasts": {
       "deliver_success": "Order marked as delivered successfully",
-      "cancel_success": "Order cancelled successfully"
+      "cancel_success": "Order cancelled successfully",
+      "status_updated": "Order status updated successfully"
     }
   },
 

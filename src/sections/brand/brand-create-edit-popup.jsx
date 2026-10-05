@@ -31,7 +31,7 @@ const BrandCreateEditPopup = ({ handleClose, open, data }) => {
 
   return (
     <PopupModal
-      width="sm"
+      width="large"
       title={
         isEdit
           ? t('brands.edit_brand') || 'Edit Brand'

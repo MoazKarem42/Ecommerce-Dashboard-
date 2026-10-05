@@ -27,7 +27,7 @@ const SubCategoryCreateEditPopup = ({ handleClose, open, data, defaultCategoryId
 
   return (
     <PopupModal
-      width="sm"
+      width="large"
       title={
         isEdit
           ? t('sub_categories.edit_sub_category') || 'Edit Sub-Category'

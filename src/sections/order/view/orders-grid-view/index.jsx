@@ -17,6 +17,7 @@ const OrdersGridView = ({
   onViewDetails,
   onDeliver,
   onCancel,
+  onUpdateStatus,
 }) => {
   const theme = useTheme();
 
@@ -55,6 +56,7 @@ const OrdersGridView = ({
                 onViewDetails={onViewDetails}
                 onDeliver={onDeliver}
                 onCancel={onCancel}
+                onUpdateStatus={onUpdateStatus}
               />
             </Grid>
           ))}
@@ -94,6 +96,7 @@ OrdersGridView.propTypes = {
   onViewDetails: PropTypes.func,
   onDeliver: PropTypes.func,
   onCancel: PropTypes.func,
+  onUpdateStatus: PropTypes.func,
 };
 
 export default OrdersGridView;

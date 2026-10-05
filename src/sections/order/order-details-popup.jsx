@@ -17,6 +17,7 @@ import TableContainer from '@mui/material/TableContainer';
 import Paper from '@mui/material/Paper';
 
 import PopupModal from 'src/components/base-popup-modal/popup-modal';
+import Status from 'src/components/status/Status';
 import Iconify from 'src/components/iconify';
 import useOrderDetails from 'src/hooks/orders/use-order-details';
 
@@ -54,7 +55,7 @@ export default function OrderDetailsPopup({
 
   return (
     <PopupModal
-      width="md"
+      width="large"
       title={`${t('orders.order_details') || 'Order Details'} #${_id ? _id.slice(-6).toUpperCase() : ''}`}
       handleClose={handleClose}
       open={open}
@@ -86,30 +87,19 @@ export default function OrderDetailsPopup({
               </Typography>
             </Box>
 
-            <Stack direction="row" spacing={1} flexWrap="wrap">
-              {/* Cancellation status */}
-              {isCancelled ? (
-                <Chip
-                  size="small"
-                  label={t('orders.status.cancelled') || 'Cancelled'}
-                  color="error"
-                  variant="filled"
-                />
-              ) : isDelivered ? (
-                <Chip
-                  size="small"
-                  label={t('orders.status.delivered') || 'Delivered'}
-                  color="success"
-                  variant="filled"
-                />
-              ) : (
-                <Chip
-                  size="small"
-                  label={t('orders.status.pending') || 'Pending'}
-                  color="warning"
-                  variant="filled"
-                />
-              )}
+            <Stack direction="row" spacing={1} alignItems="center" flexWrap="wrap">
+              {/* Order Status */}
+              <Status
+                status={isCancelled ? 'cancelled' : isDelivered ? 'delivered' : 'pending'}
+                statusLabel={
+                  isCancelled
+                    ? t('orders.status.cancelled') || 'Cancelled'
+                    : isDelivered
+                      ? t('orders.status.delivered') || 'Delivered'
+                      : t('orders.status.pending') || 'Pending'
+                }
+                isDropdown={false}
+              />
 
               {/* Payment status */}
               <Chip

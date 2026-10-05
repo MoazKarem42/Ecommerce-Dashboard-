@@ -7,7 +7,7 @@ export default function PopupModal({
   open,
   children,
   sx,
-  width,
+  width = 'large',
   title,
   noPadding,
   replacedWithCloseBtn,

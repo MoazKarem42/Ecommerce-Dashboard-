@@ -1,0 +1,44 @@
+import { useState } from 'react';
+
+export default function useAboutTableRow({ row }) {
+  const [anchorEl, setAnchorEl] = useState(null);
+  const [mousePos, setMousePos] = useState(null);
+
+  const handleContextMenu = (e) => {
+    e.preventDefault();
+    setMousePos({
+      mouseX: e.clientX,
+      mouseY: e.clientY,
+    });
+    setAnchorEl(null);
+  };
+
+  const handleIconClick = (e) => {
+    setAnchorEl(e.currentTarget);
+    setMousePos(null);
+  };
+
+  const handleClose = () => {
+    setAnchorEl(null);
+    setMousePos(null);
+  };
+
+  const _id = row?._id || '';
+  const title = row?.title || '';
+  const description = row?.description || '';
+  const createdAt = row?.createdAt || '';
+  const updatedAt = row?.updatedAt || '';
+
+  return {
+    _id,
+    title,
+    description,
+    createdAt,
+    updatedAt,
+    anchorEl,
+    mousePos,
+    handleContextMenu,
+    handleIconClick,
+    handleClose,
+  };
+}

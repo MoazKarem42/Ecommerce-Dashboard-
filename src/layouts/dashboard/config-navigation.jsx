@@ -127,6 +127,10 @@ const ICONS = {
   productsActive: iconName('solar:box-bold'),
   orders: iconName('solar:bill-list-outline'),
   ordersActive: iconName('solar:bill-list-bold'),
+  about: iconName('solar:info-circle-outline'),
+  aboutActive: iconName('solar:info-circle-bold'),
+  contact: iconName('solar:letter-outline'),
+  contactActive: iconName('solar:letter-bold'),
 };
 
 // ----------------------------------------------------------------------
@@ -185,6 +189,36 @@ export function useNavData() {
     [t]
   );
 
+  const aboutList = useMemo(
+    () => ({
+      title: t('navigation.about') || 'About Us',
+      path: paths.dashboard.about.root,
+      icon: ICONS.about,
+      iconActive: ICONS.aboutActive,
+    }),
+    [t]
+  );
+
+  const contactList = useMemo(
+    () => ({
+      title: t('navigation.contact') || 'Contact Messages',
+      path: paths.dashboard.contact.root,
+      icon: ICONS.contact,
+      iconActive: ICONS.contactActive,
+    }),
+    [t]
+  );
+
+  const settingsList = useMemo(
+    () => ({
+      title: t('navigation.settings') || 'Store Settings',
+      path: paths.dashboard.settings.root,
+      icon: ICONS.settings,
+      iconActive: ICONS.settingsActive,
+    }),
+    [t]
+  );
+
   const data = useMemo(
     () => [
       {
@@ -201,10 +235,13 @@ export function useNavData() {
           categoriesList,
           brandsList,
           usersList,
+          aboutList,
+          contactList,
+          settingsList,
         ],
       },
     ],
-    [t, ordersList, productsList, categoriesList, brandsList, usersList]
+    [t, ordersList, productsList, categoriesList, brandsList, usersList, aboutList, contactList, settingsList]
   );
 
   return data;

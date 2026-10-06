@@ -52,6 +52,7 @@ export default function ProductsView() {
             variant="contained"
             startIcon={<Iconify icon="mingcute:add-line" />}
             onClick={() => openModal('create')}
+                        sx={{ width: '150px' }}
             
           >
             {t('products.add_product') || 'Add Product'}

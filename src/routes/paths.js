@@ -58,6 +58,21 @@ export const paths = {
     order: {
       root: '/orders',
     },
+    about: {
+      root: '/about',
+    },
+    contacts: {
+      root: '/contact',
+    },
+    contact: {
+      root: '/contact',
+    },
+    settings: {
+      root: '/settings',
+    },
+    setting: {
+      root: '/settings',
+    },
     profile: '/profile',
   },
 };

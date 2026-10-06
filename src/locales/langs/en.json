@@ -51,13 +51,18 @@
     "categories": "Categories",
     "sub_categories": "Sub-Categories",
     "products": "Products",
-    "orders": "Orders"
+    "orders": "Orders",
+    "about": "About Us",
+    "contact": "Contact Messages"
   },
   "pages": {
     "order_list_title": "Dashboard: Order List",
     "product_list_title": "Dashboard: Product List",
     "brand_list_title": "Dashboard: Brand List",
     "category_list_title": "Dashboard: Category List",
+    "about_list_title": "Dashboard: About Us",
+    "contact_list_title": "Dashboard: Contact Messages",
+    "settings_title": "Dashboard: Store Settings",
     "home_dashboard_title": "Dashboard: Overview",
     "app_title": "CRM Dashboard: App",
     "branch_list_title": "Dashboard: Branch List",
@@ -2284,6 +2289,156 @@
       "deliver_success": "Order marked as delivered successfully",
       "cancel_success": "Order cancelled successfully",
       "status_updated": "Order status updated successfully"
+    }
+  },
+
+  "about": {
+    "title": "About Page Management",
+    "sections_count": "Sections",
+    "add_about": "Add Document",
+    "edit_about": "Edit About Document",
+    "about_details": "About Document Details",
+    "batch_replace": "Batch Replace All",
+    "batch_title": "Batch Replace All 3 About Documents",
+    "batch_info": "This operation replaces all 3 About documents simultaneously with the values below.",
+    "section_1": "Section 1",
+    "section_2": "Section 2",
+    "section_3": "Section 3",
+    "max_reached_tip": "Maximum of 3 About documents reached. Edit existing documents or use Batch Replace.",
+    "search_placeholder": "Search sections by title or description...",
+    "not_found": "No about documents found",
+    "delete_title": "Delete About Document?",
+    "delete_content": "Are you sure you want to delete this About document? This action cannot be undone.",
+    "fields": {
+      "title": "Section Title",
+      "title_placeholder": "e.g. About Our Store, Our Mission, Our Vision",
+      "description": "Section Description",
+      "description_placeholder": "Enter full description...",
+      "created_at": "Created Date",
+      "updated_at": "Last Updated"
+    },
+    "validation": {
+      "title_required": "Section title is required",
+      "title_min": "Title must be at least 2 characters",
+      "title_max": "Title cannot exceed 120 characters",
+      "description_required": "Description is required",
+      "description_min": "Description must be at least 5 characters",
+      "description_max": "Description cannot exceed 2000 characters"
+    },
+    "toasts": {
+      "created_success": "About document created successfully",
+      "updated_success": "About document updated successfully",
+      "deleted_success": "About document deleted successfully",
+      "batch_success": "All 3 About sections updated successfully"
+    }
+  },
+
+  "contacts": {
+    "title": "Contact Messages",
+    "new_message": "New Message",
+    "message_details": "Contact Message Details",
+    "reply": "Reply / Update",
+    "reply_title": "Reply & Update Message Status",
+    "re_message_from": "Inquiry from",
+    "save_reply": "Save Reply & Status",
+    "send_reply": "Reply / Update",
+    "edit_reply": "Edit Reply",
+    "admin_reply": "Admin Reply",
+    "linked_account": "Linked User Account",
+    "read_status": "Read Status",
+    "all_read": "All Messages",
+    "unread_only": "Unread Only",
+    "read_only": "Read Only",
+    "read": "Read",
+    "unread": "Unread",
+    "submit_message": "Submit Message",
+    "search_placeholder": "Search by sender, email, subject, or message...",
+    "not_found": "No contact messages found",
+    "delete_title": "Delete Contact Message?",
+    "delete_content": "Are you sure you want to delete this contact message? This action cannot be undone.",
+    "status": {
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "resolved": "Resolved"
+    },
+    "tabs": {
+      "all": "All Messages",
+      "pending": "Pending",
+      "in_progress": "In Progress",
+      "resolved": "Resolved"
+    },
+    "table": {
+      "sender": "Sender",
+      "subject": "Subject & Message",
+      "status": "Status",
+      "read_status": "Read Status",
+      "date": "Date"
+    },
+    "fields": {
+      "sender_name": "Sender Name",
+      "email": "Email Address",
+      "phone": "Phone Number",
+      "subject": "Subject",
+      "message": "Message Content",
+      "status": "Status",
+      "reply": "Admin Reply",
+      "reply_placeholder": "Write your reply or resolution details...",
+      "date": "Received Date"
+    },
+    "validation": {
+      "name_required": "Sender name is required",
+      "name_min": "Name must be at least 2 characters",
+      "email_required": "Email address is required",
+      "email_invalid": "Invalid email address",
+      "phone_required": "Phone number is required",
+      "subject_required": "Subject is required",
+      "subject_min": "Subject must be at least 3 characters",
+      "message_required": "Message is required",
+      "message_min": "Message must be at least 5 characters",
+      "status_required": "Status is required",
+      "reply_required": "Reply message is required",
+      "reply_min": "Reply must be at least 2 characters"
+    },
+    "toasts": {
+      "created_success": "Contact message submitted successfully",
+      "reply_sent": "Reply saved and sent successfully",
+      "status_updated": "Status updated successfully",
+      "deleted_success": "Contact message deleted successfully"
+    }
+  },
+
+  "settings": {
+    "title": "Store Settings",
+    "reset_btn": "Reset to Defaults",
+    "reset_title": "Reset Store Settings to Default?",
+    "reset_content": "Are you sure you want to restore the default store information? All customized phone, email, address, and operating hours will be reset to factory defaults.",
+    "reset_confirm": "Reset to Defaults",
+    "contact_info_title": "Store Contact Information",
+    "contact_info_desc": "Public contact details shown to customers across invoices, store header, and contact pages.",
+    "hours_title": "Business Days & Operating Hours",
+    "hours_desc": "Define the store opening days and working schedule for customer assistance.",
+    "store_preview": "Store Information Preview",
+    "live_preview": "Live preview as seen by public shoppers",
+    "fields": {
+      "email": "Store Support Email",
+      "phone": "Customer Care Phone",
+      "address": "Store Physical Address",
+      "store_days": "Operating Days",
+      "working_hours": "Working Hours",
+      "last_updated": "Last Updated"
+    },
+    "validation": {
+      "email_required": "Store email is required",
+      "email_invalid": "Invalid email address",
+      "phone_required": "Phone number is required",
+      "address_required": "Physical address is required",
+      "address_min": "Address must be at least 3 characters",
+      "store_days_required": "Operating days are required",
+      "working_hours_required": "Working hours are required"
+    },
+    "toasts": {
+      "saved_success": "Store settings updated successfully",
+      "reset_success": "Settings reset to default successfully"
     }
   },
 

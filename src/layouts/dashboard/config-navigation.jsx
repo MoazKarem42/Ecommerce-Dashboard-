@@ -127,6 +127,8 @@ const ICONS = {
   productsActive: iconName('solar:box-bold'),
   orders: iconName('solar:bill-list-outline'),
   ordersActive: iconName('solar:bill-list-bold'),
+  coupons: iconName('solar:ticket-sale-outline'),
+  couponsActive: iconName('solar:ticket-sale-bold'),
   about: iconName('solar:info-circle-outline'),
   aboutActive: iconName('solar:info-circle-bold'),
   contact: iconName('solar:letter-outline'),
@@ -175,6 +177,16 @@ export function useNavData() {
       path: paths.dashboard.brands.root,
       icon: ICONS.brands,
       iconActive: ICONS.brandsActive,
+    }),
+    [t]
+  );
+
+  const couponsList = useMemo(
+    () => ({
+      title: t('navigation.coupons') || 'Coupons',
+      path: paths.dashboard.coupons.root,
+      icon: ICONS.coupons,
+      iconActive: ICONS.couponsActive,
     }),
     [t]
   );
@@ -234,6 +246,7 @@ export function useNavData() {
           productsList,
           categoriesList,
           brandsList,
+          couponsList,
           usersList,
           aboutList,
           contactList,
@@ -241,7 +254,7 @@ export function useNavData() {
         ],
       },
     ],
-    [t, ordersList, productsList, categoriesList, brandsList, usersList, aboutList, contactList, settingsList]
+    [t, ordersList, productsList, categoriesList, brandsList, couponsList, usersList, aboutList, contactList, settingsList]
   );
 
   return data;

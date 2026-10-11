@@ -58,6 +58,14 @@ export const paths = {
     order: {
       root: '/orders',
     },
+    coupons: {
+      root: '/coupons',
+      details: (id) => `/coupons/${id}`,
+    },
+    coupon: {
+      root: '/coupons',
+      details: (id) => `/coupons/${id}`,
+    },
     about: {
       root: '/about',
     },

@@ -15,6 +15,7 @@ const BrandListPage = lazy(() => import('src/pages/dashboard/brand/list'));
 const CategoryListPage = lazy(() => import('src/pages/dashboard/category/list'));
 const ProductListPage = lazy(() => import('src/pages/dashboard/product/list'));
 const OrderListPage = lazy(() => import('src/pages/dashboard/order/list'));
+const CouponListPage = lazy(() => import('src/pages/dashboard/coupon/list'));
 const AboutListPage = lazy(() => import('src/pages/dashboard/about/list'));
 const ContactListPage = lazy(() => import('src/pages/dashboard/contact/list'));
 const SettingsPage = lazy(() => import('src/pages/dashboard/settings/view'));
@@ -53,6 +54,19 @@ export const dashboardRoutes = [
       {
         path: 'orders',
         element: <OrderListPage />,
+      },
+      {
+        path: 'coupons',
+        children: [
+          {
+            element: <CouponListPage />,
+            index: true,
+          },
+          {
+            path: ':id',
+            element: <CouponListPage />,
+          },
+        ],
       },
       {
         path: 'about',

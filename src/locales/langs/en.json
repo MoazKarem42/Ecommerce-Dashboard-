@@ -53,7 +53,8 @@
     "products": "Products",
     "orders": "Orders",
     "about": "About Us",
-    "contact": "Contact Messages"
+    "contact": "Contact Messages",
+    "coupons": "Coupons"
   },
   "pages": {
     "order_list_title": "Dashboard: Order List",
@@ -105,7 +106,8 @@
     "ads_management_campaigns_title": "Dashboard: Ads Management - Campaigns",
     "ads_management_campaign_details_title": "Dashboard: Ads Management - Campaign Details - Ad Sets",
     "ads_management_ads_title": "Dashboard: Ads Management - Campaign Details - Ad Sets - Ads",
-    "ads_management_meta_leads_title": "Dashboard: Ads Management - Campaign Details - Ad Sets - Ads - Meta Leads"
+    "ads_management_meta_leads_title": "Dashboard: Ads Management - Campaign Details - Ad Sets - Ads - Meta Leads",
+    "coupon_list_title": "Dashboard: Coupon List"
   },
   "table_pagination": {
     "show": "Show",
@@ -350,7 +352,6 @@
       "assign_to_group": "Assign to group",
       "change_password": "Change Password"
     },
-
     "confirm": {
       "delete_title": "Delete Confirmation",
       "delete_message": "Are you sure want to delete this user?",
@@ -525,8 +526,8 @@
       "phone": "Phone",
       "address": "Address",
       "working_hours": "Working Hours",
-      "working_days": "Working Days" ,
-      "status":"Status"
+      "working_days": "Working Days",
+      "status": "Status"
     },
     "filter_popup": {
       "title": "Filter Branches",
@@ -699,12 +700,10 @@
       "working_hours": "Working Hours",
       "status": "Status",
       "created_at": "Created At",
-      "updated_at": "Updated At" ,
-    
-  "back_to_doctors": "Back to Doctors",
-  "professional_info": "Professional Information",
-  "contact_info": "Contact Information"
-
+      "updated_at": "Updated At",
+      "back_to_doctors": "Back to Doctors",
+      "professional_info": "Professional Information",
+      "contact_info": "Contact Information"
     },
     "days": {
       "saturday": "Saturday",
@@ -1013,7 +1012,6 @@
       "other": "Other"
     }
   },
-
   "prescriptions": {
     "title": "Prescriptions",
     "new_prescription": "New Prescription",
@@ -1121,7 +1119,6 @@
       "open_chat": "Open WhatsApp Chat"
     }
   },
-
   "reminders": {
     "title": "Reminders & Follow-ups",
     "new_reminder": "Add Reminder",
@@ -1189,7 +1186,6 @@
       "whatsapp_sent": "WhatsApp reminder sent successfully"
     }
   },
-
   "medical_records": {
     "title": "Medical Records",
     "new_record": "New Medical Record",
@@ -1330,7 +1326,6 @@
       "updated_at": "Updated At"
     }
   },
-
   "services": {
     "title": "Services",
     "new_service": "New Service",
@@ -1440,7 +1435,6 @@
       "close": "Close"
     }
   },
-
   "invoices": {
     "title": "Invoices",
     "new_invoice": "New Invoice",
@@ -1579,7 +1573,6 @@
       "close": "Close"
     }
   },
-
   "payments": {
     "title": "Payments",
     "new_payment": "New Payment",
@@ -1697,7 +1690,6 @@
       "close": "Close"
     }
   },
-
   "expenses": {
     "title": "Expenses",
     "new_expense": "New Expense",
@@ -1840,65 +1832,19 @@
       "close": "Close"
     }
   },
-
   "common": {
-    "darkMode": "Dark Mode",
-    "activated": "Activated",
-    "deactivated": "Deactivated",
-    "uploaded":"Uploaded",
-    "uploading":"Uploading",
-    "view":"View Details" ,
-"edit":"Edit" ,
-"status":"Status" ,
-"close":"Close" ,
-"total":"Total",
-    "currency":"EGP",
     "cancel": "Cancel",
-    "save": "Save",
-    "update": "Update",
-    "logout": "Logout",
-    "home": "Home",
-    "mark_read": "Mark as read",
-    "mark_all_read": "Mark all as read",
-    "notifications": "Notifications",
-    "unread": "unread",
-    "all_read": "All caught up",
-    "no_notifications": "No notifications",
-    "no_notifications_desc": "You have no notifications at this time.",
-    "all_notifications_marked_read": "All notifications marked as read",
-    "failed_to_mark_all_read": "Failed to mark all as read",
-    "toast_create_template": "Template created successfully",
-    "preview": "Preview",
-    "upload": "Upload File",
     "save_changes": "Save Changes",
-    "filter": "Filter",
-    "clear": "Clear",
-    "delete": "Delete",
-    "add": "Add",
-    "yes_delete": "Yes, Delete",
-    "delete_confirmation": "Delete Confirmation",
-    "delete_confirm_message": "Are you sure want to delete?",
-    "something_went_wrong": "Something went wrong!!",
-    "check_form_fields": "Please check the form fields",
-    "required_field": "This field is required",
-    "email_required": "Email is required",
-    "email_invalid": "Email must be a valid email address",
-    "password_min_length": "Password must contain at least 8 characters",
     "create": "Create",
-    "refresh": "Refresh",
-    "retry": "Retry",
-    "open_actions": "Open actions",
+    "edit": "Edit",
+    "delete": "Delete",
+    "view_details": "View Details",
+    "close": "Close",
     "load_more": "Load More",
-    "toast_err": "Something went wrong , check the form fields ",
-    "search_placeholder": "Search...",
-    "or": "OR",
-    "created_at": "Created At ",
-    "field_req": "This field is required",
-    "no_templates_found": "No templates found",
-    "min_2_chars": "Must be at least 2 characters",
-    "max_100_chars": "Must be at most 100 characters"
+    "all": "All",
+    "actions": "Actions",
+    "id": "ID"
   },
-
   "auth": {
     "login": {
       "page_title": "Jwt : Login",
@@ -1942,7 +1888,6 @@
         "otp_sent_successfully": "Otp Sent successfully"
       }
     },
-
     "otp": {
       "page_title": "Jwt : Otp",
       "title": "Otp",
@@ -1967,7 +1912,6 @@
         "otp_added_successfully": "Otp added successfully"
       }
     },
-
     "change_password": {
       "page_title": "Jwt : Change Password",
       "title": "Change Password",
@@ -1993,7 +1937,6 @@
       }
     }
   },
-
   "brands": {
     "title": "Brand Management",
     "add_brand": "Add Brand",
@@ -2031,7 +1974,6 @@
       "deleted_success": "Brand deleted successfully"
     }
   },
-
   "categories": {
     "title": "Category Management",
     "add_category": "Add Category",
@@ -2073,7 +2015,6 @@
       "deleted_success": "Category deleted successfully"
     }
   },
-
   "sub_categories": {
     "title": "Sub-Categories",
     "add_sub_category": "Add Sub-Category",
@@ -2110,7 +2051,6 @@
       "deleted_success": "Sub-category deleted successfully"
     }
   },
-
   "products": {
     "title": "Product Management",
     "add_product": "Add Product",
@@ -2205,7 +2145,6 @@
       "deleted_success": "Product deleted successfully"
     }
   },
-
   "orders": {
     "title": "Order Management",
     "order_details": "Order Details",
@@ -2291,7 +2230,6 @@
       "status_updated": "Order status updated successfully"
     }
   },
-
   "about": {
     "title": "About Page Management",
     "sections_count": "Sections",
@@ -2332,7 +2270,6 @@
       "batch_success": "All 3 About sections updated successfully"
     }
   },
-
   "contacts": {
     "title": "Contact Messages",
     "new_message": "New Message",
@@ -2406,7 +2343,6 @@
       "deleted_success": "Contact message deleted successfully"
     }
   },
-
   "settings": {
     "title": "Store Settings",
     "reset_btn": "Reset to Defaults",
@@ -2441,19 +2377,74 @@
       "reset_success": "Settings reset to default successfully"
     }
   },
-
-  "common": {
-    "cancel": "Cancel",
-    "save_changes": "Save Changes",
-    "create": "Create",
-    "edit": "Edit",
-    "delete": "Delete",
-    "view_details": "View Details",
-    "close": "Close",
-    "load_more": "Load More",
-    "all": "All",
-    "actions": "Actions",
-    "id": "ID"
+  "coupons": {
+    "title": "Coupon Management",
+    "add_coupon": "Add Coupon",
+    "edit_coupon": "Edit Coupon",
+    "search_placeholder": "Search coupons by name...",
+    "not_found": "No coupons found matching your search",
+    "table": {
+      "name": "Coupon Code",
+      "discount": "Discount",
+      "expire": "Expiry Date",
+      "status": "Status",
+      "created_at": "Created Date",
+      "actions": "Actions"
+    },
+    "status": {
+      "active": "Active",
+      "expires_soon": "Expires soon",
+      "expired": "Expired"
+    },
+    "fields": {
+      "name": "Coupon Code",
+      "name_placeholder": "e.g. SAVE20",
+      "name_help": "Must be 2-50 characters, saved in uppercase",
+      "discount": "Discount Percentage",
+      "discount_placeholder": "e.g. 20",
+      "discount_help": "Percentage between 0 and 100",
+      "expire": "Expiry Date",
+      "expire_placeholder": "Select expiry date",
+      "expire_help": "Valid through 23:59:59 of selected date"
+    },
+    "validation": {
+      "name_required": "Coupon name is required",
+      "name_min": "Name must be at least 2 characters",
+      "name_max": "Name must be less than 50 characters",
+      "discount_required": "Discount is required",
+      "discount_number": "Discount must be a valid number",
+      "discount_min": "Discount must be between 0 and 100",
+      "discount_max": "Discount must be between 0 and 100",
+      "expire_required": "Expiry date is required",
+      "expire_future": "Expiry date must be in the future"
+    },
+    "dialogs": {
+      "delete_title": "Permanently Delete Coupon?",
+      "delete_content": "Are you sure you want to permanently delete this coupon? Customers whose carts currently have this coupon applied will lose the discount when their cart is recalculated. This action cannot be undone.",
+      "delete_confirm": "Permanently Delete",
+      "delete_warning": "Warning: Permanent action affecting active shopping carts"
+    },
+    "empty": {
+      "title": "No coupons yet",
+      "description": "Create promotional coupons to offer discounts to your customers.",
+      "cta": "Create your first coupon"
+    },
+    "pagination": {
+      "page": "Page {{page}}",
+      "previous": "Previous",
+      "next": "Next"
+    },
+    "errors": {
+      "duplicate_name": "A coupon with this name already exists",
+      "already_exists": "This coupon already exists",
+      "invalid_id": "Invalid coupon ID",
+      "not_found": "Coupon not found"
+    },
+    "toasts": {
+      "created_success": "Coupon created successfully",
+      "updated_success": "Coupon updated successfully",
+      "deleted_success": "Coupon deleted successfully",
+      "no_changes": "No changes were made"
+    }
   }
 }
-
